@@ -1,2 +1,2 @@
-- [Подключение библиотеки](https://github.com/admiral-team/admiralui-ios/wiki/Подключение-репозитория)
-- [Контрибьютерам](https://github.com/admiral-team/admiralui-ios/wiki/Контрибьютерам)
+- [Repository setup](https://github.com/admiral-team/admiralui-ios/wiki/Подключение-репозитория)
+- [Contributors](https://github.com/admiral-team/admiralui-ios/wiki/Контрибьютерам)
