@@ -1,15 +1,15 @@
-## Настройка и подключение
-Примеры подключения библиотеки, используя разные менеджеры зависимостей находятся в папке:
+## Setup and connection
+Examples of connecting the library using different dependency managers are located in the folder:
 ```
 Examples/
 ```
 
 ### Swift Package Manager
-#### Через UI Xcode:
+#### By UI Xcode:
 ```
 File -> Swift Packages -> Add Package Dependency
 ```
-#### Через Package.swift:
+#### Package.swift:
 ```
 dependencies: [
     .package(url: “repo_path”, .upToNextMajor(from: “version”))
@@ -17,41 +17,41 @@ dependencies: [
 ```  
 
 ### CocoaPods
-1. Добавить в Podfile:
-* Для UIKit:
+1. Add to Podfile:
+* UIKit:
 ```
 pod 'AdmiralTheme', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 pod 'AdmiralUIResources', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 pod 'AdmiralUIKit', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 ```
-* Для SwiftUI:
+* SwiftUI:
 ```
 pod 'AdmiralTheme', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 pod 'AdmiralUIResources', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 pod 'AdmiralSwiftUI', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 ```
-* Для SwiftUI и UIKit:
+* SwiftUI and UIKit:
 ```
 pod 'AdmiralTheme', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 pod 'AdmiralUIResources', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 pod 'AdmiralSwiftUI', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 pod 'AdmiralSwiftUI', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'branch_name'
 ```
-2. Выполнить в терминале команду:
+2. Run command in terminal:
 ```
 pod install
 ```
 
 ### Carthage
-1. Добавить в Cartfile:
+1. Add to Cartfile:
 ```
 git "repo_path" "branch_name"
 ```
-2. Выполнить в терминале команду (обновления или сборки):
+2. Run command in terminal (updates or builds):
 ```
 carthage update --platform iOS --use-xcframeworks
 ```
-3. Вручную добавить фреймворк в проект Xcode:
+3. Manually add framework to Xcode project:
 ```
 Targets -> General -> Frameworks, Libraries and Embedded Content -> Carthage/Build/AdmiralUI.xcframework
 ```
