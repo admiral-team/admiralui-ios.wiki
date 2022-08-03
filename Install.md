@@ -1,5 +1,5 @@
-## Setup and connection
-Examples of connecting the library using different dependency managers are located in the folder:
+## Setup examples
+The examples of linked Admiral library are located in the folder:
 ```
 Examples/
 ```
