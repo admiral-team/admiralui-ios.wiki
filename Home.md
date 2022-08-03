@@ -1,2 +1,2 @@
 - [Repository setup](https://github.com/admiral-team/admiralui-ios/wiki/Repository-setup)
-- [Contribution](https://github.com/admiral-team/admiralui-ios/wiki/Contributors)
+- [Contribution](https://github.com/admiral-team/admiralui-ios/wiki/Contribution)
