@@ -1,1 +1,1 @@
-## AdmiralSwiftUI Documentation
+Documentation
