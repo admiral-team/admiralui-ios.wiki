@@ -1,1 +1,1 @@
-[LinearPageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-LinerPageControll)
+- [LinearPageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-LinerPageControll)
