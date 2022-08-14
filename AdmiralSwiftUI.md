@@ -1,1 +1,2 @@
 - [Controls](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls)
+- [Views] (https://github.com/admiral-team/admiralui-ios/wiki/AdmiraSwiftUI-Views)
