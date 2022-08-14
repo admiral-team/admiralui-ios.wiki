@@ -8,3 +8,4 @@
 - [ToolBar](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-ToolBar)
 - [InputNumber](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-InputNumber)
 - [CheckBox](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-CheckBox)
+- [RadioControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-RadioControl)
