@@ -5,3 +5,4 @@
 - [MapButtonStyle](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-MapButtonStyle)
 - [TagControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-TagControl)
 - [PrimaryLinkControlStyle](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-PrimaryLinkControlStyle)
+- [ToolBar](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-ToolBar)
