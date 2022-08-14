@@ -11,3 +11,4 @@
 - [RadioControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-RadioControl)
 - [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-CirclePageControlStyle)
 - [Switcher](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-Switch)
+- [CodeInputControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls-CodeInputControl)
