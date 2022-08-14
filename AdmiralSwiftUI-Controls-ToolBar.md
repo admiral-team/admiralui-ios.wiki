@@ -47,6 +47,7 @@ You can create a ToolBarItem by specifying the following parameters in the initi
 
 ## Live Example
 To run live demo with `ToolBar` open Xcode and run project with Example target. Then in the main page open Page -> ToolBar:
+
 <img src = "https://user-images.githubusercontent.com/100690555/184542895-fe5b9387-b1e9-4cfe-a2f2-00362d627e74.png" width="400" height="700"/>
 <img src = "https://user-images.githubusercontent.com/100690555/184542845-9063a7c0-a358-44d5-9890-9e1c35e3b5ec.png" width="400" height="700"/>
 
