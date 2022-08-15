@@ -1,1 +1,2 @@
 - [AlertView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Views-AlertView)
+- [ErrorView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Views-ErrorView)
