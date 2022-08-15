@@ -5,3 +5,4 @@
 - [Chat](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat)
 - [ToastView](https://github.com/admiral-team/admiralui-ios/wiki/ToastView)
 - [PinCodeKeyboard](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-PinCodeKeyboard)
+- [ActivityIndicator](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftIU-ActivityIndicator)
