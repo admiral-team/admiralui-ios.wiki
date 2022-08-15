@@ -4,3 +4,4 @@
 - [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI)
 - [Contribution](https://github.com/admiral-team/admiralui-ios/wiki/Contribution)
 - [ActivityIndicator](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftIU-ActivityIndicator)
+- [Chat](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat)
