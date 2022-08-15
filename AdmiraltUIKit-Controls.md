@@ -1,10 +1,14 @@
 * [LinearPageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-LinerPageControll)
-* https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControlStyle
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* [CirclePageControlStyle](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControlStyle)
+* [PinButtonStyle](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-PinButtonStyle)
+* [SeveralPinButtonStyle](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-SeveralPinButtonStyle)
+* [MapButtonStyle](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-MapButtonStyle)
+* [TagControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-TagControl)
+* [PrimaryLinkControlStyle](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-PrimaryLinkControlStyle)
+* [ToolBar](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-ToolBar)
+* [InputNumber](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-InputNumber)
+* [CheckBox](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CheckBox)
+* [RadioControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-RadioControl)
+* [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControlStyle)
+* [Switcher](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Switch)
+* [CodeInputControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CodeInputControl)
