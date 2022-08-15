@@ -1,1 +1,1 @@
-AdmiralSwiftUI/Chat
+- [TextOperationView](https://github.com/admiral-team/admiralui-ios/wiki/AmdiralSwiftUI-Chat-TextOperationView)
