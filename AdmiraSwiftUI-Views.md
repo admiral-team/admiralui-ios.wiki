@@ -8,3 +8,4 @@
 - [ActivityIndicator](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftIU-ActivityIndicator)
 - [ZToastNotificationsView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-ZToastNotificationsView)
 - [BadgeView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-BadgeView)
+- [ZeroScreenView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-ZeroScreenView)
