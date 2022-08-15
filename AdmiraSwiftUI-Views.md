@@ -6,3 +6,4 @@
 - [ToastView](https://github.com/admiral-team/admiralui-ios/wiki/ToastView)
 - [PinCodeKeyboard](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-PinCodeKeyboard)
 - [ActivityIndicator](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftIU-ActivityIndicator)
+- [ZToastNotificationsView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-ZToastNotificationsView)
