@@ -1,2 +1,3 @@
 - [TextOperationView](https://github.com/admiral-team/admiralui-ios/wiki/AmdiralSwiftUI-Chat-TextOperationView)
 - [ProgressView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-ProgressView)
+- [UploadImageView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-UploadImageView)
