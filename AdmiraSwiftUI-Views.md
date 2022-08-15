@@ -3,3 +3,4 @@
 - [CheckboxTextbuttonView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-CheckboxTextbuttonView)
 - [InfoAgreementView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-InfoAgreementView)
 - [Chat](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat)
+- [ToastView](https://github.com/admiral-team/admiralui-ios/wiki/ToastView)
