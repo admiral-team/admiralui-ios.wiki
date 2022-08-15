@@ -5,3 +5,4 @@
 - [UploadDocumentView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-UploadDocumentView)
 - [UploadDocumentGrid](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-UploadDocumentGrid)
 - [ChatBubbleView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-ChatBubbleView)
+- [ChatInput](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-ChatInput)
