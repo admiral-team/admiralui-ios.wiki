@@ -2,3 +2,4 @@
 - [ProgressView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-ProgressView)
 - [UploadImageView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-UploadImageView)
 - [UploadingImageGrid](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-UploadingImageGrid)
+- [UploadDocumentView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-UploadDocumentView)
