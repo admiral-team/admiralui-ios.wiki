@@ -9,6 +9,6 @@
 * [InputNumber](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-InputNumber)
 * [CheckBox](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CheckBox)
 * [RadioControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-RadioControl)
-* [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControlStyle)
+* [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons)
 * [Switcher](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Switch)
 * [CodeInputControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CodeInputControl)
