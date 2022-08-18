@@ -1,1 +1,1 @@
-* [Paragraph]https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-TextBlock-Paragraph
+* [Paragraph](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-TextBlock-Paragraph)
