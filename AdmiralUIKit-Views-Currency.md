@@ -24,7 +24,7 @@ CurrencyCellType - The style of currency cell. Can be: arrowUp (cell with ArrowD
 ```
 
 ## Live Example
-To run live demo with `Currency` open Xcode and run project with Example target. Then in the main page open Page Views/CurrencyView:
+To run live demo with `Currency` open Xcode and run project with Example target. Then in the main page open Currency/CurrencyView:
 
 ## Contribution
 
