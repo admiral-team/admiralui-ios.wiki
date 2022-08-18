@@ -25,7 +25,7 @@ You can create a CurrencyView with the zero frame rectangle by specifying the fo
 ```
 
 ## Live Example
-To run live demo with `PinButtonStyle` open Xcode and run project with Example target. Then in the main page open Page Controls/PinButtonStyle:
+To run live demo with `LinerPageControll` open Xcode and run project with Example target. Then in the main page open Page Controls/LinerPageControll:
 
 ## Contribution
 
