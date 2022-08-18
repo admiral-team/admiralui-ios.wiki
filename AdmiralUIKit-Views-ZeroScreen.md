@@ -1,7 +1,7 @@
 ## Overview
 `ZeroScreenView` - the component is used to attract the user's attention as a message. A view with title, subtitle and image.
 
-##Code
+## Code
 ```
 ZeroScreenView(
                 image: Asset.Onboarding.one.image,
