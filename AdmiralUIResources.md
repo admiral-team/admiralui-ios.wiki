@@ -4,3 +4,5 @@
 ## FontPalette
 ### AFont
 Базовый класс шрифта. Содержит публичные параметры доступные для инициализации.
+<img width="377" alt="Снимок экрана 2022-08-22 в 13 42 07" src="https://user-images.githubusercontent.com/66259778/185903829-db8852bd-7938-4500-9cce-d472c10aee3a.png">
+
