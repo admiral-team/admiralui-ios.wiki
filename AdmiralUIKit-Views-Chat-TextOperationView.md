@@ -30,6 +30,7 @@ style: TextOperationViewStyle - The style of TextOperationView.
 
 ## Live Example
 To run live demo with `TextOperationView ` open Xcode and run project with Example target. Then in the Chat -> TextOperationView 
+
 <img src = "https://user-images.githubusercontent.com/100690555/184585237-883788a3-16b6-48e7-95c8-89caa0a46867.png" width="400" height="650"/>
 <img src = "https://user-images.githubusercontent.com/100690555/184585246-0d906386-9697-4f0e-a09d-a0f01d7777d7.png" width="400" height="650"/>
 
