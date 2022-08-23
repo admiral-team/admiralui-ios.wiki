@@ -23,9 +23,19 @@ FontPalette содержит публичные свойства цветов д
 
 ## ColorPalette
 Набор цветов для компонентов библиотек AdmiralUIKit и AdmiralSwiftUI.
+<br>
+ColorPalette содержит два статических свойства которое содержат ColorPalette в вариантах для темной и светлой темы 
 ### AColor
 Базовый класс цветоа. AColor содержит три доступных инициализатора.<br>
 Первый позволяет проинициализировать объект с помощью параметров rgb. Скриншот:
 <img width="726" alt="Снимок экрана 2022-08-23 в 10 58 17" src="https://user-images.githubusercontent.com/66259778/186105141-fadbfaf7-75ec-4a3c-ba8f-11475e40344b.png">
+<br>
 Второй с помощью параметра Hex. Скриншот:
-
+<img width="922" alt="Снимок экрана 2022-08-23 в 11 09 13" src="https://user-images.githubusercontent.com/66259778/186106577-4938875d-be1f-48f8-9a42-8e8a4c81950d.png">
+<br>
+Третий с помощью UIColor. Скриншот:
+<img width="603" alt="Снимок экрана 2022-08-23 в 11 10 05" src="https://user-images.githubusercontent.com/66259778/186106772-68be95da-83e3-4399-ae30-3cea76469c5e.png">
+<br>
+Публичная функция withAlpha позволяет получить AColor с прозрачностью заданной в параметре функции alpha: CGFloat.
+### ColorPaletteStyle 
+Публичный enum с параметрами light, dark
