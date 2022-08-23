@@ -3,6 +3,7 @@
 
 ## FontPalette
 Набор шрифтов для компонентов библиотек AdmiralUIKit и AdmiralSwiftUI.
+
 ### AFont
 Базовый класс шрифта. Публичные параметры доступные для инициализации показаны на скриншоте ниже:
 <br>
@@ -25,6 +26,7 @@ FontPalette содержит публичные свойства цветов д
 Набор цветов для компонентов библиотек AdmiralUIKit и AdmiralSwiftUI.
 <br>
 ColorPalette содержит два статических свойства которое содержат ColorPalette в вариантах для темной и светлой темы 
+
 ### AColor
 Базовый класс цветоа. AColor содержит три доступных инициализатора.<br>
 Первый позволяет проинициализировать объект с помощью параметров rgb. Скриншот:
@@ -39,6 +41,7 @@ ColorPalette содержит два статических свойства к�
 Публичная функция withAlpha позволяет получить AColor с прозрачностью заданной в параметре функции alpha: CGFloat.
 ### ColorPaletteStyle 
 Публичный enum с параметрами light, dark
+
 ## Asset
 Enum содержащий наборы картинок по категориям: Category, Communication, Documents, Finance, Location, Redact, Security, Service, System
 <br>
@@ -48,3 +51,10 @@ Enum содержащий наборы картинок по категория�
 <img width="536" alt="Снимок экрана 2022-08-23 в 15 28 29" src="https://user-images.githubusercontent.com/66259778/186159687-3baff232-61a6-4333-a155-9a4919dd9cf3.png">
 <img width="457" alt="Снимок экрана 2022-08-23 в 15 35 58" src="https://user-images.githubusercontent.com/66259778/186159746-61fdc567-5389-44fd-bde3-7fc742067041.png">
 
+## AssetSymbol
+Enum содержащий наборы символов по категориям: System, Service, Security, Location, Finance, Documents, Communication, Category
+<br>
+Каждая картинка представлена в двух видах: Outline и Solid
+<br>
+Пример создания изображения из Assets для SwiftUI
+<img width="362" alt="Снимок экрана 2022-08-23 в 15 42 07" src="https://user-images.githubusercontent.com/66259778/186160781-e45861bc-277a-4f0a-9f32-9f3e567046b3.png">
