@@ -1,2 +1,2 @@
-* [ProgressView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-ProgressView-ProgressView)
-* [CircularTrackView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-ProgressView-CircularTrackView)
+* [ProgressView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-Loading-ProgressView)
+* [CircularTrackView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-Loading-CircularTrackView)
