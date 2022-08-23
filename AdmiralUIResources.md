@@ -2,6 +2,7 @@
 Библиотека ресурсов состоящая из наборов шрифтов - FontPalette, цветов - ColorPalette и изображений - Assets, Symbols. Библиотека используется как часть библиотек AdmiralUIKit и AdmiralSwiftUI.
 
 ## FontPalette
+Набор шрифтов для компонентов библиотек AdmiralUIKit и AdmiralSwiftUI.
 ### AFont
 Базовый класс шрифта. Публичные параметры доступные для инициализации показаны на скриншоте ниже:
 <br>
@@ -20,4 +21,11 @@ FontPalette содержит публичные свойства цветов д
 <br>
 <img width="1197" alt="Снимок экрана 2022-08-22 в 14 57 57" src="https://user-images.githubusercontent.com/66259778/185916070-9c39731f-fc5b-40d9-9c78-665a7f341671.png">
 
+## ColorPalette
+Набор цветов для компонентов библиотек AdmiralUIKit и AdmiralSwiftUI.
+### AColor
+Базовый класс цветоа. AColor содержит три доступных инициализатора.<br>
+Первый позволяет проинициализировать объект с помощью параметров rgb. Скриншот:
+<img width="726" alt="Снимок экрана 2022-08-23 в 10 58 17" src="https://user-images.githubusercontent.com/66259778/186105141-fadbfaf7-75ec-4a3c-ba8f-11475e40344b.png">
+Второй с помощью параметра Hex. Скриншот:
 
