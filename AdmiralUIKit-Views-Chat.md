@@ -1,6 +1,7 @@
 * [UploadImageView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-UploadImageView)
 * [ProgressView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-ProgressView)
 * [UploadDocumentView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-UploadDocumentView)
+* [UploadingImageGrid](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-UploadingImageGrid)
 * [TextOperationView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-TextOperationView)
 * [ChatBubbleView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-ChatBubbleView)
 * [ChatInput](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-ChatInput)
