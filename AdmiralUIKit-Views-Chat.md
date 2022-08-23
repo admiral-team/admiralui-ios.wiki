@@ -1,5 +1,5 @@
 * [TextOperationView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-TextOperationView) 
-* [ProgressView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-ProgressView)
+* [Loading](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-ProgressView)
 * [UploadImageView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-UploadImageView)
 * [UploadingImageGrid](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-UploadingImageGrid)
 * [UploadDocumentView](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Views-Chat-UploadDocumentView)
