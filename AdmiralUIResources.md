@@ -10,7 +10,6 @@
 AFont содержит публичные вычисляемые свойства: 
 <br>
 _uiFont_ - возвращает UIFont для UIKit  
-<br>
 _swiftUIFont_ - возвращает uiFont для SwiftUI  
 <br>
 
