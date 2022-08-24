@@ -23,7 +23,7 @@ You can create a button with PrimaryLinkControlStyle specifying the following pa
 ```
 
 ## Live Example
-To run live demo with `PrimaryLinkControlStyle` open Xcode and run project with Example target. Then in the main page open Page Controls/PrimaryLinkControlStyle:
+To run live demo with `PrimaryLinkControlStyle` open Xcode and run project with Example target. Then in the main page open Views/CalendarView:
 
 ## Contribution
 
