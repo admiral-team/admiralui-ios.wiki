@@ -14,7 +14,7 @@ You can create a GhostButton with the zero frame rectangle by specifying the fol
 ```
 
 ## Live Example
-To run live demo with `MapButtonStyle ` open Xcode and run project with Example target. Then in the main page open Page Controls/MapButtonStyle:
+To run live demo with `MapButtonStyle ` open Xcode and run project with Example target. Then in the main page open Page Controls/GhostButton:
 
 ## Contribution
 
