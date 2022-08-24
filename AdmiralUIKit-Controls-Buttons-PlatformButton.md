@@ -17,7 +17,7 @@ You can add accessibilityIdentifier (a string that identifies the element) in Pl
 ```
 
 ## Live Example
-To run live demo with `MapButtonStyle ` open Xcode and run project with Example target. Then in the main page open Page Controls/MapButtonStyle:
+To run live demo with `MapButtonStyle ` open Xcode and run project with Example target. Then in the main page open Page Controls/PlatformButton:
 
 ## Contribution
 
