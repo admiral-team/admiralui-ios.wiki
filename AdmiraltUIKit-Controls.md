@@ -9,6 +9,7 @@
 * [TagControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-TagControl)
 * [InputNumber](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-InputNumber)
 * [CodeInputNumber](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-CodeInputNumber)
+* [FeedbackInput](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-FeedbackInput)
 * [ToolBar](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-ToolBar)
 * [CheckBox](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CheckBox)
 * [RadioControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-RadioControl)
