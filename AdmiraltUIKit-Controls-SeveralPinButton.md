@@ -10,6 +10,7 @@ button.style = .medium
 You can create a SeveralPinButtonStyle by specifying the following parameters in the initializer:
 
 ```
+Initializer parameters:
 - style - the size. The image is used to set the icon of the element
 ```
 
