@@ -4,3 +4,5 @@
 * [PlatformButton](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons-PlatformButton)
 * [SecondaryButton](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons-SecondaryButton)
 * [PrimaryButton](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons-PrimaryButton)
+* [TwoTitleGhostButton](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons-TwoTittleGhostButton)
+* [TwoTitleButton](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons-TwoTitleButton)
