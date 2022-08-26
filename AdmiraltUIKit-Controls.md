@@ -6,7 +6,6 @@
 * [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons)
 * [PageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-PageControl)
 * [LinearPageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-LinerPageControll)
-* [CirclePageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControll)
 * [TagControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-TagControl)
 * [ToolBar](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-ToolBar)
 * [InputNumber](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-InputNumber)
