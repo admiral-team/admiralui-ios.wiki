@@ -3,6 +3,7 @@
 * [MapButton](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-MapButton)
 * [Slider](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-Slider)
 * [Switcher](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Switch)
+* [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons)
 * [LinearPageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-LinerPageControll)
 * [CirclePageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControll)
 * [TagControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-TagControl)
@@ -10,5 +11,4 @@
 * [InputNumber](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-InputNumber)
 * [CheckBox](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CheckBox)
 * [RadioControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-RadioControl)
-* [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons)
 * [CodeInputControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CodeInputControl)
