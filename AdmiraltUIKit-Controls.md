@@ -1,3 +1,4 @@
+* [SeveralPinButton](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-SeveralPinButton)
 * [LinearPageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-LinerPageControll)
 * [CirclePageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControll)
 * [TagControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-TagControl)
