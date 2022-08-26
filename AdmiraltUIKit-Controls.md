@@ -4,6 +4,7 @@
 * [Slider](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-Slider)
 * [Switcher](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Switch)
 * [Buttons](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-Buttons)
+* [PageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-PageControl)
 * [LinearPageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-LinerPageControll)
 * [CirclePageControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CirclePageControll)
 * [TagControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-TagControl)
