@@ -12,5 +12,4 @@
 * [FeedbackInput](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-FeedbackInput)
 * [ToolBar](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-ToolBar)
 * [CheckBox](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CheckBox)
-* [RadioControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-RadioControl)
-* [CodeInputControl](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit-Controls-CodeInputControl)
+* [Tab](https://github.com/admiral-team/admiralui-ios/wiki/AdmiraltUIKit-Controls-Tab)
