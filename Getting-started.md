@@ -1,3 +1,12 @@
+## Overview:
+AdmiralUI - is a library that helps to build user interfaces
+
+## Learn how to install AdmiralUI and use:
+You can install AdmiralUI with following package managers:
+- SPM
+- CocoaPods
+- Carthage
+
 ### Swift Package Manager
 #### By UI Xcode:
 ```
