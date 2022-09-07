@@ -1,8 +1,11 @@
 ## Usage
 
-After installing you can use AdmiralUI Components in your project. 
+After installing you can use AdmiralUI Components in your project.
+Read more information about:
+- [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI)
+- [AdmiralUIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit)
 
-### UIKit example:
+### SwiftUI usage example:
 
 ```
 import SwiftUI
@@ -16,6 +19,46 @@ struct ContentView: View {
         TwoTitlePrimaryButton(leftText: "08.06.20 — 14.08.20", rightText: "Select", action: {})
     }
    
+}
+```
+
+### UIKit usage example:
+
+```
+import UIKit
+import AdmiralUIKit
+
+final class ViewContoller: UIViewController {
+
+    // MARK: - Private Properties
+
+    private let switchControl = CustomSwitch()
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        addSubViews()
+        setupUI()
+        configureSwitches()
+    }
+
+    // MARK: - Private Methods
+
+    private func addSubViews() {
+        view.addSubview(switchControl)
+    }
+
+    private func setupUI() {
+        switchControl.isOn = true
+    }
+
+    private func configureSwitches() {
+        switchControl.addTarget(self, action: #selector(changeSwitch(_:)), for: .valueChanged)
+    }
+
+    @objc private func changeSwitch(_ switchView: UISwitch) {
+        switchControl.isOn = switchView.isOn
+    }
+
 }
 ```
 
