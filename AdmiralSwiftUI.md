@@ -1,6 +1,6 @@
 ## Overview:
 
-`AdmiralSwiftUI` - the library that contains a number of visual components for `SwiftUI` application. 
+`AdmiralSwiftUI` - the library that contains a number of visual components for `SwiftUI` apps. 
 
 **All components are divided by two groups**:
 - [Controls](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls)
