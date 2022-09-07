@@ -1,5 +1,5 @@
 ## Overview:
-AdmiralUI - is a library that helps to build user interfaces
+AdmiralUI - is a ready-made set of user interface elements.
 
 ## Learn how to install AdmiralUI and use:
 You can install AdmiralUI by following package managers:
