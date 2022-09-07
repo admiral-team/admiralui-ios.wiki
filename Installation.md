@@ -1,9 +1,3 @@
-## Setup examples
-The examples of linked Admiral library are located in the folder:
-```
-Examples/
-```
-
 ### Swift Package Manager
 #### By UI Xcode:
 ```
@@ -54,4 +48,10 @@ carthage update --platform iOS --use-xcframeworks
 3. Manually add framework to Xcode project:
 ```
 Targets -> General -> Frameworks, Libraries and Embedded Content -> Carthage/Build/AdmiralUI.xcframework
+```
+
+## Setup examples
+The examples of linked Admiral library are located in the folder:
+```
+Examples/
 ```
