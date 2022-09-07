@@ -15,7 +15,7 @@ File -> Swift Packages -> Add Package Dependency
 #### Package.swift:
 ```
 dependencies: [
-    .package(url: “repo_path”, .upToNextMajor(from: “version”))
+    .package(url: “https://github.com/admiral-team/admiralui-ios.git”, .upToNextMajor(from: “version”))
 ]
 ```  
 
