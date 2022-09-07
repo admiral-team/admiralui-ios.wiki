@@ -1,5 +1,5 @@
 # Learn how to install AdmiralUI
-You can install AdmiralUI by following package managers:
+You can install `AdmiralUI` by following package managers:
 - `SPM`
 - `CocoaPods`
 - `Carthage`
