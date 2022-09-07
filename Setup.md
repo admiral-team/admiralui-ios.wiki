@@ -60,5 +60,6 @@ final class ViewContoller: UIViewController {
 ## Read more about components:
 - [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI)
 - [AdmiralUIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit)
+- [AdmiralUIResources](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIResources)
 
 
