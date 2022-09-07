@@ -59,8 +59,3 @@ carthage update --platform iOS --use-xcframeworks
 Targets -> General -> Frameworks, Libraries and Embedded Content -> Carthage/Build/AdmiralUI.xcframework
 ```
 
-## Setup examples
-The examples of linked Admiral library are located in the folder:
-```
-Examples/
-```
