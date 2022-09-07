@@ -1,12 +1,12 @@
 ## Usage
 
-After installing you can use AdmiralUI Components in your project.
-Read more information about:
+After [installing](https://github.com/admiral-team/admiralui-ios/wiki/Installation) you can use `AdmiralUI` in your project.
+
+## Read more about components:
 - [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI)
 - [AdmiralUIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit)
 
 ### SwiftUI usage example:
-
 ```
 import SwiftUI
 import AdmiralSwiftUI
@@ -23,7 +23,6 @@ struct ContentView: View {
 ```
 
 ### UIKit usage example:
-
 ```
 import UIKit
 import AdmiralUIKit
