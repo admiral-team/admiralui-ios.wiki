@@ -1,11 +1,8 @@
-## Overview:
-`AdmiralUI` - is a ready-made set of user interface elements.
-
-## Learn how to install AdmiralUI and use:
+# Learn how to install AdmiralUI
 You can install AdmiralUI by following package managers:
-- SPM
-- CocoaPods
-- Carthage
+- `SPM`
+- `CocoaPods`
+- `Carthage`
 
 ### Swift Package Manager
 #### By UI Xcode:
