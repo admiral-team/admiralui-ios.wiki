@@ -3,7 +3,7 @@
 After [installing](https://github.com/admiral-team/admiralui-ios/wiki/Installation) you can use `AdmiralUI`. 
 All you need is to import `AdmiralUIKit`, `AdmiralSwiftUI`, `AdmiralUIRessources` or `AdmiralTheme` in your project and start to use. 
 
-### SwiftUI usage example:
+### SwiftUI example:
 ```
 import SwiftUI
 import AdmiralSwiftUI
@@ -19,7 +19,7 @@ struct ContentView: View {
 }
 ```
 
-### UIKit usage example:
+### UIKit example:
 ```
 import UIKit
 import AdmiralUIKit
