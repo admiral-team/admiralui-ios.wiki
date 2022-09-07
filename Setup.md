@@ -1,10 +1,7 @@
 ## Usage
 
-After [installing](https://github.com/admiral-team/admiralui-ios/wiki/Installation) you can use `AdmiralUI` in your project.
-
-## Read more about components:
-- [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI)
-- [AdmiralUIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit)
+After [installing](https://github.com/admiral-team/admiralui-ios/wiki/Installation) you can use `AdmiralUI`. 
+All you need is to import `AdmiralUIKit`, `AdmiralSwiftUI`, `AdmiralUIRessources` or `AdmiralTheme` in your project and start to use. 
 
 ### SwiftUI usage example:
 ```
@@ -60,5 +57,9 @@ final class ViewContoller: UIViewController {
 
 }
 ```
+
+## Read more about components:
+- [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI)
+- [AdmiralUIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit)
 
 
