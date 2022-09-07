@@ -48,7 +48,7 @@ pod install
 ### Carthage
 1. Add to Cartfile:
 ```
-git "repo_path" "branch_name"
+git "https://github.com/admiral-team/admiralui-ios.git" "main"
 ```
 2. Run command in terminal (updates or builds):
 ```
