@@ -1,6 +1,7 @@
+Plan:
+- What is AdmiralTheme
 - Visual Schemes
-- Themezation 
-- SwiftUISchemeProvider
-- UIKitSchemeProvider
-- Appearance 
 - Creating custom Schemes
+- Themezation 
+- Providers
+- Appearance 
