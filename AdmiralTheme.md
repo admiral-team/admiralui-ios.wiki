@@ -1,11 +1,13 @@
+## Overview
+
 **AdmiralTheme** - the framework that corresponds to change color app theme and visual settings of components like fonts, colors and other parameters
 
 All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
-Every scheme conform to `AppThemeScheme` _protocol_ that used in ThemeProviders which controls resetting a scheme when application calling a theme change. <br>
-In other words:<br>
+Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders` which controls resetting a scheme when application calling a theme change. <br>
+
+## Schemes:
 
 <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
-
 
 Lets look at example: <br>
 ```
@@ -36,7 +38,13 @@ public struct CustomSwitchScheme: AppThemeScheme  {
 }
 ```
 
-**1)You can use default scheme of component. Just import control or view from `AdmiralSwiftUI` or `AdmiralUIKit` and use it.**
+* `AppThemeScheme` - the public protocol that accepts `AppTheme` which gives an access to **ColorPalette** and **FontPalette**
+* `AppTheme` - the public class that has **ColorPalette**, **FontPalette** and access to current app theme(**Light, Dark, SMELight, SMEDark**) 
+* `AFont` - the public class that present a font with options like name, family, size, letterSpacing and textStyle. 
+* `AColor` - the public struct that present a color with available information to use it in `AdmiralSwiftUI` or `AdmiralUIKit`
+
+
+**1) You can use default scheme of component. Just import control or view from `AdmiralSwiftUI` or `AdmiralUIKit` and use it.**
 ```
 import SwiftUI
 import AdmiralSwiftUI
