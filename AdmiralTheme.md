@@ -1,4 +1,6 @@
 - Visual Schemes
+- Themezation 
 - SwiftUISchemeProvider
 - UIKitSchemeProvider
 - Appearance 
+- Creating custom Schemes
