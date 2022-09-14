@@ -57,22 +57,29 @@
 </table>
 <table>
     <tr>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Cells</a></center>
+        <td width = "200" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Cells</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190225565-50da4383-9d2a-4295-b3a1-e5c5250456b1.svg"/>
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Bar</a></center>
+        <td width = "200" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Bar</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190225777-5b9f4e20-2a9e-4489-936b-b7052793fe92.svg"/>
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Text blocks</a></center>
+        <td width = "200" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Text blocks</a></p>      
+            <img src="https://user-images.githubusercontent.com/100690555/190226074-d4b941c5-a3f0-4018-96af-935bbe1884a3.svg"/>
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Small informers</a></center>
+        <td width = "200" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Small informers</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Big informers</a></center>
+        <td width = "200" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Big informers</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190226265-fd4f1be5-f507-4d50-a592-1cef00658535.svg"/>
         </td>
     </tr>
+</table>
+<table>
     <tr>
         <td width = "200" height = "200" align="center" valign="center">
             <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toast Notification</a></center>
