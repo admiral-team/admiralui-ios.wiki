@@ -1,7 +1,157 @@
 ## Overview:
 `AdmiralSwiftUI` - the library that contains a number of visual components for `SwiftUI` apps. <br>
 
-<img width="900" alt="Снимок экрана 2022-09-08 в 18 51 40" src="https://user-images.githubusercontent.com/100690555/189168157-954941bf-35b1-4112-90cd-d51ec15ca6f9.png">
+<table>
+    <tr>
+        <td width = "200" align="center">
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Buttons</a><br/><br/><br/>
+            <img src="https://user-images.githubusercontent.com/100690555/190205993-e9e0da2c-17fb-4841-8e09-ab94e926b527.svg" />           
+        </td>
+        <td width = "200" align="center">
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Standart Text Field</a><br/><br/>
+            <img src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
+        </td>
+        <td width = "200" align="center">
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Text Field</a>
+            <img src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 
+        </td>
+        <td width = "200" height = "150" align="center" valign="center">
+               <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Slider</a>
+               <img src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
+        </td>
+        <td width = "200" height = "150" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Slider</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Login vs OTP</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">CardNumber</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Pincode</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Feedback</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Number</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Cells</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Bar</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Text blocks</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Small informers</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Big informers</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toast Notification</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Static Notification</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Notification</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Chips</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Tags</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Badge</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Spinner</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Link</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Page Control - Circle</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Page Control - Linear</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">RadioButton</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">CheckBox</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Switch</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Standart tab</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Logo Tab</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Icon Tab</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Informer Tab</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Outline Slider Tab</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Underline Slider Tab</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Bottom navigation</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toolbar</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Vertical Calendar</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Horizontal Calendar</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Shimmer</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Bottom-sheet</a></center>
+        </td>
+    </tr>
+    <tr>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Alert & Onboarding</a></center>
+        </td>
+        <td width = "200" height = "200" align="center" valign="center">
+            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Chat components</a></center>
+        </td>
+    </tr>
+</table>
+<img src="https://user-images.githubusercontent.com/100690555/189168157-954941bf-35b1-4112-90cd-d51ec15ca6f9.png" />
 
 **All components are divided by two groups**:
 - [Controls](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls)
