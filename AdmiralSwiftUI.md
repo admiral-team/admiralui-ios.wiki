@@ -3,24 +3,26 @@
 
 <table>
     <tr>
-        <td width = "200" align="center">
-            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Buttons</a><br/><br/><br/>
+        <td width = "200" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Buttons</a></p>
+            <br/>
             <img src="https://user-images.githubusercontent.com/100690555/190205993-e9e0da2c-17fb-4841-8e09-ab94e926b527.svg" />           
         </td>
-        <td width = "200" align="center">
+        <td width = "200" align="center" valign="top">
             <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Standart Text Field</a><br/><br/>
             <img src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
         </td>
-        <td width = "200" align="center">
-            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Text Field</a>
+        <td width = "200" align="center" valign="top">
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Text Field</a><br/><br/>
             <img src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 
         </td>
-        <td width = "200" height = "150" align="center" valign="center">
-               <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Slider</a>
-               <img src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
+        <td width = "200" align="center" valign="top">
+             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Slider</a><br/></p>
+             <img src="https://user-images.githubusercontent.com/100690555/190218873-70092b87-a1f8-427c-b9ed-5109ce5653f9.svg"/> 
         </td>
-        <td width = "200" height = "150" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Slider</a></center>
+        <td width = "200" align="center" valign="top">
+           <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Slider</a></p>
+           <img src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
         </td>
     </tr>
     <tr>
