@@ -25,23 +25,37 @@
            <img src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
         </td>
     </tr>
+</table>
+<table>
     <tr>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Login vs OTP</a></center>
+        <td width = "200" height = "140" align="center" valign="top">
+           <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Login vs OTP</a></br></br></p>
+           </br>
+           <img src="https://user-images.githubusercontent.com/100690555/190220586-a722bad1-e871-4634-b4ce-0d81a3fd6a52.svg"/> 
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">CardNumber</a></center>
+        <td width = "200" height = "140" align="center" valign="top">
+           <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">CardNumber</a></br></p>
+           </br>
+           <img src="https://user-images.githubusercontent.com/100690555/190223123-b60d0f8a-59de-49c7-9d11-b3444c070b68.svg"/> 
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Pincode</a></center>
+        <td width = "200" height = "140" align="center" valign="top">
+           <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Pincode</a></br></p>
+           </br>
+           <img src="https://user-images.githubusercontent.com/100690555/190223308-7f000a2c-d23e-4f5d-9ec9-b01a618ebbb9.svg"/> 
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Feedback</a></center>
+        <td width = "200" height = "140" align="center" valign="top">
+           <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Feedback</a></br></p>
+           </br>
+           <img src="https://user-images.githubusercontent.com/100690555/190223553-6959550c-c970-4510-bbf6-f8524893d259.svg"/> 
         </td>
-        <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Number</a></center>
+        <td width = "200" height = "140" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Number</a></br></p>
+            </br>
+            <img src="https://user-images.githubusercontent.com/100690555/190223640-4b8c9c87-b603-4d51-a3fe-c7f8c3dca196.svg"/>
         </td>
     </tr>
+</table>
+<table>
     <tr>
         <td width = "200" height = "200" align="center" valign="center">
             <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Cells</a></center>
