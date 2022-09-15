@@ -155,20 +155,27 @@
     <tr>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Icon Tab</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190435123-22a40519-1936-486d-86ac-d1b6bfe0627a.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Informer Tab</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190435210-a891be26-4750-461d-ae75-3a0f593a7f4a.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Outline Slider Tab</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190435347-da5f51f9-b24e-4600-bd01-ad75952faa90.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Underline Slider Tab</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Bottom navigation</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190435516-be1923e0-2327-4346-9f2d-b45fd8fee2da.svg"/>
         </td>
     </tr>
+</table>
+<table>
     <tr>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toolbar</a></p>
