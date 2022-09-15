@@ -82,19 +82,24 @@
 <table>
     <tr>
         <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toast Notification</a></center>
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toast Notification</a>
+            <img src="https://user-images.githubusercontent.com/100690555/190428086-75d66931-6883-4496-8cbb-c52b0bae1956.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Static Notification</a></center>
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Static Notification</a>
+            <img src="https://user-images.githubusercontent.com/100690555/190428317-2105d857-0860-4dca-86b6-08821a28dcef.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Notification</a></center>
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Notification</a>
+            <img src="https://user-images.githubusercontent.com/100690555/190428471-99ed3210-f3f2-4f9a-bb79-8c78aab9b9f7.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Chips</a></center>
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Chips</a>
+            <img src="https://user-images.githubusercontent.com/100690555/190428601-3ad4fbc8-2241-4cb2-bd9d-144e6cf17615.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="center">
-            <center><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Tags</a></center>
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Tags</a>
+            <img src="https://user-images.githubusercontent.com/100690555/190428601-3ad4fbc8-2241-4cb2-bd9d-144e6cf17615.svg"/>
         </td>
     </tr>
     <tr>
