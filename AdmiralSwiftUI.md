@@ -203,9 +203,11 @@
     <tr>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Alert & Onboarding</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190437206-b13ee818-bd2e-47da-9427-1ebe9523e008.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Chat components</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190437286-2c1e2935-18ff-4f4a-bb3e-10c740541512.svg"/>
         </td>
     </tr>
 </table>
