@@ -126,23 +126,32 @@
             <img src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
         </td>
     </tr>
+</table>
+<table>
     <tr>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">RadioButton</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190433421-027ef262-3bf6-4912-b021-fe48d48ba0c8.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">CheckBox</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190433536-303a0bb4-646e-4d38-a8b0-0ac6f6616e2e.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Switch</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Standart tab</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190433761-bf574960-ee0d-4030-aae3-9e06438035a7.svg"/>
         </td>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Logo Tab</a></p>
+            <img src="https://user-images.githubusercontent.com/100690555/190433921-61a39b8c-88b4-4688-9960-96b7deac8acd.svg"/>
         </td>
     </tr>
+</table>
+<table>
     <tr>
         <td width = "200" height = "200" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Icon Tab</a></p>
