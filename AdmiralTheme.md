@@ -1,6 +1,12 @@
 ## Overview
 
-**AdmiralTheme** - the framework that corresponds to change color app theme and visual settings of components like fonts, colors and other parameters
+**AdmiralTheme** - the framework that responsible for dynamic change app theming. At the same time, you can dynamically change not only colors, but also fonts.
+
+**Advantages**:
+- Support `Dark`, `Light`, `SMEDark`, `SMELight` themes
+- Easy theme change setup
+- Possibility of custom settings for changing the theme for each ui element
+- Theme storage
 
 All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
 Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders` which controls resetting a scheme when application calling a theme change. <br>
