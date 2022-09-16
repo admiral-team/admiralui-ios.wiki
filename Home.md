@@ -2,7 +2,7 @@
 1. [Installation](https://github.com/admiral-team/admiralui-ios/wiki/Installation)
 2. [Setup](https://github.com/admiral-team/admiralui-ios/wiki/Setup)
 
-### UI Components overview:
+### Widgets:
 
 | Framework | Description |
 | --- | --- |
