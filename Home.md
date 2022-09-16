@@ -6,8 +6,8 @@
 
 | Framework | Description |
 | --- | --- |
-| [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI) | The list of components that support `SwiftUI` |
-| [AdmiralUIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit) | The list of components that support `UIKit` |
+| [AdmiralSwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI) | The list of `SwiftUI` ui components |
+| [AdmiralUIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit) | The list of `UIKit` ui components |
 | [AdmiralTheme](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralTheme) | The dynamic change of app theming |
 | [AdmiralUIResources](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIResources) | The list of custom `Fonts`, `Assets` |
  
