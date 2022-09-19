@@ -58,6 +58,8 @@ struct SwiftUIContentViewScheme: AppThemeScheme {
 }
 ```
 
+**Here is an example of changing an app theme:**
+
 <table>
   <tr>
      <td>
