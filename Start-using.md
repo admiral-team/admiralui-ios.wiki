@@ -1,6 +1,9 @@
 ## Usage
 
-After [installing](https://github.com/admiral-team/admiralui-ios/wiki/Installation) you can use `AdmiralUI`. 
+After [installing](https://github.com/admiral-team/admiralui-ios/wiki/Installation) you can use `AdmiralUI`.
+
+**ГДЕ НАСТРОЙКА И ПОДКЛЮЧЕНИЕ ШРИФТОВ** 
+
 
 ### SwiftUI example:
 ```
