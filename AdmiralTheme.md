@@ -4,9 +4,72 @@
 
 **Advantages**:
 - Support `Dark`, `Light`, `SMEDark`, `SMELight` themes
+- More than 10+ custom colors and fonts for each theme
 - Easy theme change setup
 - Possibility of custom settings for changing the theme for each ui element
 - Theme storage
+
+## Live example:
+
+Lets create an example where we show how to set theme change setup:
+- Create an @Environment(\.colorScheme) property to observe the app change theming and add onChange(:) method
+- Add themeManager from `AdmiralTheme` and change theme when its needed
+- Initialize scheme that has color and font settings and set it to view properties
+```
+struct ContentView: View {
+
+    @Environment(\.colorScheme) var colorScheme
+    @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
+
+    var body: some View {
+        let scheme = SwiftUIContentViewScheme(theme: themeManager.theme)
+
+        ZStack {
+            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
+            VStack {
+                Text("Hello world")
+                    .padding()
+                    .background(scheme.contentViewColor.swiftUIColor)
+                    .foregroundColor(scheme.textColor.swiftUIColor)
+            }
+        }
+        .onChange(of: colorScheme) {
+            themeManager.theme = $0 == .dark ? .dark : .light
+        }
+    }
+
+}
+```
+
+## Initialize scheme:
+
+```
+struct SwiftUIContentViewScheme: AppThemeScheme {
+    let backgroundColor: AColor
+    let contentViewColor: AColor
+    let textColor: AColor
+
+    init(theme: AppTheme) {
+        backgroundColor = theme.colors.backgroundAccentDark
+        contentViewColor = theme.colors.backgroundAdditionalOne
+        textColor = theme.colors.textPrimary
+    }
+}
+```
+
+<table>
+  <tr>
+     <td>
+       <p>The dark theme</p>
+       <img src = "https://user-images.githubusercontent.com/100690555/190967125-648c1b35-8a18-4cca-8781-3f1817b0ec73.png"/>
+     </td>
+     <td>
+        <p>The light theme</p> 
+        <img src = "https://user-images.githubusercontent.com/100690555/190967159-8ceaed10-9bb8-413e-b1eb-e9d767089477.png"/>
+     </td>
+  </tr>
+</table>
+
 
 All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
 Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders` which controls resetting a scheme when application calling a theme change. <br>
