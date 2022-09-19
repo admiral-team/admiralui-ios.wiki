@@ -42,17 +42,3 @@ pod 'AdmiralUIKit', :git => 'https://github.com/admiral-team/admiralui-ios.git',
 pod install
 ```
 
-### Carthage
-1. Add to Cartfile:
-```
-git "https://github.com/admiral-team/admiralui-ios.git" "main"
-```
-2. Run command in terminal (updates or builds):
-```
-carthage update --platform iOS --use-xcframeworks
-```
-3. Manually add framework to Xcode project:
-```
-Targets -> General -> Frameworks, Libraries and Embedded Content -> Carthage/Build/AdmiralUI.xcframework
-```
-
