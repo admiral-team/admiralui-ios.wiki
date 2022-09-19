@@ -12,7 +12,7 @@
 ## Live example:
 <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
 
-Lets create an example where we show how to set theme change setup:
+Lets create an example where we show how to set custom theme change setup:
 - Create an @Environment(\.colorScheme) property to observe the app change theming and add onChange(:) method
 - Add themeManager from `AdmiralTheme` and change theme when its needed
 - Initialize scheme that has color and font settings and set it to view properties
