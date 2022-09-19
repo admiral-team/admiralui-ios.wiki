@@ -71,6 +71,7 @@ struct SwiftUIContentViewScheme: AppThemeScheme {
   </tr>
 </table>
 
+## Classes, protocols overview:
 
 All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
 Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders` which controls resetting a scheme when application calling a theme change. <br>
