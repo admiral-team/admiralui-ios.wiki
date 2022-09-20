@@ -10,7 +10,7 @@
 - Theme storage
 
 
-## First Setup
+## First setup:
 <details>
   <summary>SwiftUI</summary>
   
