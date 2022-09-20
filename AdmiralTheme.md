@@ -9,6 +9,93 @@
 - Possibility of custom settings for changing the theme for each ui element
 - Theme storage
 
+
+## First Setup
+<details>
+  <summary>SwiftUI example</summary>
+  
+  ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+
+  ### Some Code
+  ```js
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
+</details>
+<details>
+  <summary>UIKit example</summary>
+  
+  ### 
+  1. import AdmiralTheme in AppDelegate.
+  ### Code example
+  ```swift
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
+        Appearance.prepare()
+        return true
+    }
+  ```
+  2. Сall Appearance.prepare() in AppDelegate method to register all fonts.
+  ### Code example
+  ```swift
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
+        Appearance.prepare()
+        return true
+    }
+  ```
+
+  3) Add `ThemesRepostory.default.initialConfiguration()` method to initialize themes in storage
+  ### Code example
+  ```swift
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
+        Appearance.prepare()
+        ThemesRepostory.default.initialConfiguration()
+        return true
+    }
+  ```
+
+  4) Add AnyAppThemable Protocol to your UIViewController and call func apply(theme: AppTheme) to update your view when app theme changes
+  ### Code example
+  ```swift
+    class MainViewController: UIViewController, AnyAppThemable {
+        func apply(theme: AppTheme) {
+           primaryButton.apply(theme: theme)
+        }
+    }
+  ```
+  5) Add PrimaryButton from AdmiralUIKit and add it to the view.
+   ### Code example
+  ```swift
+   let primaryButton: PrimaryButton = {
+     let button = PrimaryButton(frame: CGRect(x: 0, y: 0, width: 100, height: 50))
+     button.translatesAutoresizingMaskIntoConstraints = false
+     button.setTitle("Primary Button", for: .normal)
+     return button
+   }()
+  ```
+  
+ ### Live Example:
+ <table>
+  <tr>
+     <td>
+       <p>The dark theme</p>
+       <img src = "https://user-images.githubusercontent.com/100690555/191282817-186e6fbf-9f0f-4083-9987-b440632a3073.png"/>
+     </td>
+     <td>
+        <p>The light theme</p> 
+        <img src = "https://user-images.githubusercontent.com/100690555/191282840-bf7a7f97-9ed1-4b1a-a568-692bba198de1.png"/>
+     </td>
+  </tr>
+</table>
+</details>
+
+
+
+
 ## Live example:
 <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
 
