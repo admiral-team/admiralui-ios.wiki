@@ -174,6 +174,8 @@ struct ContentView: View {
   
   ###
   1) Create the `scheme`. What is `scheme` ? `Scheme` - is a struct that contains a number of visual parameters for fonts and colors from `AppTheme`.
+<img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
+
   ### code:
   ```swift
     struct SwiftUIContentViewScheme: AppThemeScheme {
@@ -181,7 +183,7 @@ struct ContentView: View {
         let textColor: AColor
 
         init(theme: AppTheme) {
-          backgroundColor = theme.colors.backgroundAccentDark
+          backgroundColor = theme.colors.backgroundAccent
           textColor = theme.colors.textPrimary
         }
     }
@@ -245,14 +247,6 @@ struct ContentView: View {
 }
  ``` 
 </details> 
-
-<img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
-
-## Initialize scheme:
-
-```
-
-```
 
 ## Classes, protocols overview:
 
