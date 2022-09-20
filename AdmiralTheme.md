@@ -14,18 +14,97 @@
 <details>
   <summary>SwiftUI example</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Code
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
+  ###
+  1. import AdmiralTheme in your file.
+  ### code:
+  ```swift
+    import AdmiralTheme
   ```
+  2. Create an @Environment(\.colorScheme) property to observe the app change theming and add onChange(:) method
+  ### code:
+  ```swift
+    @Environment(\.colorScheme) var colorScheme
+  ```
+  3. Add theme manager Appearance.shared.swiftuiThemeManager that is ObservableObject
+  ### code:
+  ```swift
+    @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
+  ```
+  4. Add an example to the body that contains a background color, text color and text background color
+  ### code:
+  ```swift
+    ZStack {
+            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
+            VStack {
+                Text("Hello world")
+                    .padding()
+                    .background(themeManager.theme.colors.backgroundAdditionalOne.swiftUIColor)
+                    .foregroundColor(themeManager.theme.colors.textPrimary.swiftUIColor)
+            }
+    }
+  ```
+  5. Change theme manager when app theme changing: 
+  ### code:
+  ```swift
+    var body: some View {
+        ZStack {
+            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
+            VStack {
+                Text("Hello world")
+                    .padding()
+                    .background(themeManager.theme.colors.backgroundAdditionalOne.swiftUIColor)
+                    .foregroundColor(themeManager.theme.colors.textPrimary.swiftUIColor)
+            }
+        }
+        .onChange(of: colorScheme) {
+            themeManager.theme = $0 == .dark ? .dark : .light
+        }
+    }
+  ```
+  ### final code:
+  ```swift
+  import AdmiralTheme
+  import AdmiralSwiftUI
+  import AdmiralUIResources
+  import SwiftUI
+
+struct ContentView: View {
+
+    @Environment(\.colorScheme) var colorScheme
+    @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
+
+    var body: some View {
+        ZStack {
+            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
+            VStack {
+                Text("Hello world")
+                    .padding()
+                    .background(themeManager.theme.colors.backgroundAdditionalOne.swiftUIColor)
+                    .foregroundColor(themeManager.theme.colors.textPrimary.swiftUIColor)
+            }
+        }
+        .onChange(of: colorScheme) {
+            themeManager.theme = $0 == .dark ? .dark : .light
+        }
+    }
+
+}
+  ```
+**Here is an example of changing an app theme:**
+
+<table>
+  <tr>
+     <td>
+       <p>The dark theme</p>
+       <img src = "https://user-images.githubusercontent.com/100690555/190967125-648c1b35-8a18-4cca-8781-3f1817b0ec73.png"/>
+     </td>
+     <td>
+        <p>The light theme</p> 
+        <img src = "https://user-images.githubusercontent.com/100690555/190967159-8ceaed10-9bb8-413e-b1eb-e9d767089477.png"/>
+     </td>
+  </tr>
+</table>
+
 </details>
 <details>
   <summary>UIKit example</summary>
@@ -34,6 +113,8 @@
   1. import AdmiralTheme in AppDelegate.
   ### Code example
   ```swift
+    import AdmiralTheme
+   
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
         Appearance.prepare()
         return true
@@ -144,21 +225,6 @@ struct SwiftUIContentViewScheme: AppThemeScheme {
     }
 }
 ```
-
-**Here is an example of changing an app theme:**
-
-<table>
-  <tr>
-     <td>
-       <p>The dark theme</p>
-       <img src = "https://user-images.githubusercontent.com/100690555/190967125-648c1b35-8a18-4cca-8781-3f1817b0ec73.png"/>
-     </td>
-     <td>
-        <p>The light theme</p> 
-        <img src = "https://user-images.githubusercontent.com/100690555/190967159-8ceaed10-9bb8-413e-b1eb-e9d767089477.png"/>
-     </td>
-  </tr>
-</table>
 
 ## Classes, protocols overview:
 
