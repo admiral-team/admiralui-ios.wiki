@@ -12,7 +12,7 @@
 
 ## First Setup
 <details>
-  <summary>SwiftUI example</summary>
+  <summary>SwiftUI</summary>
   
   ###
   1. import AdmiralTheme in your file.
@@ -107,18 +107,13 @@ struct ContentView: View {
 
 </details>
 <details>
-  <summary>UIKit example</summary>
+  <summary>UIKit</summary>
   
   ### 
   1. import AdmiralTheme in AppDelegate.
   ### Code example
   ```swift
     import AdmiralTheme
-   
-    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
-        Appearance.prepare()
-        return true
-    }
   ```
   2. Сall Appearance.prepare() in AppDelegate method to register all fonts.
   ### Code example
