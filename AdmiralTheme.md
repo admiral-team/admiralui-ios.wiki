@@ -261,6 +261,22 @@ struct ContentView: View {
   <summary>UIKit</summary>
 </details>
 
+## How to create custom `AppTheme`?
+<details>
+  <summary>SwiftUI</summary>
+</details>
+<details>
+  <summary>UIKit</summary>
+</details>
+
+## How to store custom `AppTheme`?
+<details>
+  <summary>SwiftUI</summary>
+</details>
+<details>
+  <summary>UIKit</summary>
+</details>
+
 ## Glossary of terms:
 
 All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
