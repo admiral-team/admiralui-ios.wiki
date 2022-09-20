@@ -251,6 +251,137 @@ struct ContentView: View {
 </details> 
 <details>
   <summary>UIKit</summary>
+  You can create your own `Scheme` and use it in your `UIViewController`
+
+  **1) Subscribe your `UIViewController` to `AnyAppThemable` protocol**  
+  ### code:
+  ```swift
+  class ViewController: UIViewController, AnyAppThemable {}
+  ```
+
+  **2) Create custom scheme**  
+  ### code:
+  ```swift
+  struct ScreenScheme: AppThemeScheme {
+    let backgroundColor: AColor
+    let textLabelColor: AColor
+    let textFont: AFont
+
+    init(theme: AppTheme = .default) {
+        backgroundColor = theme.colors.backgroundAccent
+        textLabelColor = theme.colors.textError
+        textFont = theme.fonts.body1
+    }
+  }
+  ```
+
+  **You can also setup colors and fonts whatever you want:**
+  ### code:
+  ```swift
+  struct ScreenScheme: AppThemeScheme {
+    let backgroundColor: AColor
+    let textLabelColor: AColor
+    let textFont: AFont
+
+    init(theme: AppTheme = .default) {
+        backgroundColor = AColor(color: .gray)
+        textLabelColor = AColor(color: .black)
+        textFont = AFont(
+            name: "SFProDisplay-Medium",
+            family: "SF Pro Display",
+            size: 22.0,
+            weight: 500,
+            letterSpacing: 0.0,
+            textStyle: .title3
+        )
+    }
+  }
+  ```
+
+  **3) Call apply `apply(theme: AppTheme)` method and setup your views**  
+  ### code:
+  ```swift
+  func apply(theme: AppTheme) {
+    let scheme = ScreenScheme(theme: theme)
+    view.backgroundColor = scheme.backgroundColor.uiColor
+    label.font = scheme.textFont.uiFont
+    label.textColor = scheme.textLabelColor.uiColor
+  }
+  ```
+
+  ### final code:
+  ```swift
+   import AdmiralUIKit
+   import AdmiralUIResources
+   import AdmiralTheme
+   import UIKit
+
+   struct ScreenScheme: AppThemeScheme {
+       let backgroundColor: AColor
+       let textLabelColor: AColor
+       let textFont: AFont
+
+       init(theme: AppTheme = .default) {
+           backgroundColor = theme.colors.backgroundAccent
+           textLabelColor = theme.colors.textError
+           textFont = theme.fonts.body1
+       }
+   }
+
+   struct CustomScheme: AppThemeScheme {
+       let backgroundColor: AColor
+       let textLabelColor: AColor
+       let textFont: AFont
+
+       init(theme: AppTheme = .default) {
+           backgroundColor = AColor(color: .gray)
+           textLabelColor = AColor(color: .black)
+           textFont = AFont(
+               name: "SFProDisplay-Medium",
+               family: "SF Pro Display",
+               size: 22.0,
+               weight: 500,
+               letterSpacing: 0.0,
+               textStyle: .title3
+           )
+       }
+   }
+
+   class ViewController: UIViewController, AnyAppThemable {
+
+       private let label: UILabel = {
+           let label = UILabel()
+           label.translatesAutoresizingMaskIntoConstraints = false
+           label.text = "Some Label"
+           return label
+       }()
+
+       override func viewDidLoad() {
+           super.viewDidLoad()
+           addSubViews()
+           setupContraints()
+           apply(theme: Appearance.shared.theme)
+       }
+
+       func apply(theme: AppTheme) {
+           let scheme = ScreenScheme(theme: theme)
+           view.backgroundColor = scheme.backgroundColor.uiColor
+           label.font = scheme.textFont.uiFont
+           label.textColor = scheme.textLabelColor.uiColor
+       }
+
+       private func addSubViews() {
+           view.addSubview(label)
+       }
+
+       private func setupContraints() {
+           label.centerYAnchor.constraint(equalTo: view.centerYAnchor).isActive = true
+           label.centerXAnchor.constraint(equalTo: view.centerXAnchor).isActive = true
+       }
+   }
+  ```
+
+
 </details>
 
 ## How to set custom colors, fonts for `AdmiralUI` components?
