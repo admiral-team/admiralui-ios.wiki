@@ -256,6 +256,53 @@ struct ContentView: View {
 ## How to set custom colors, fonts for `AdmiralUI` components?
 <details>
   <summary>SwiftUI</summary>
+  
+  ###
+  Use `SchemeProvider` if you want to use your own colors and fonts for component. Lets create an example of `PrimaryButton`.
+
+  **1) Initialize the custom PrimaryButtonScheme**
+  ### code:
+  ```swift
+  private var buttonScheme: PrimaryButtonScheme {
+     var scheme = PrimaryButtonScheme(theme: .default)
+     scheme.buttonBackgroundColor.set(parameter: AColor(color: .purple), for: .normal)
+     scheme.buttonBackgroundColor.set(parameter: AColor(color: .green), for: .highlighted)
+     scheme.buttonBackgroundColor.set(parameter: AColor(color: .yellow), for: .disabled)
+     
+     scheme.textColor.set(parameter: AColor(color: .white), for: .normal)
+     scheme.textColor.set(parameter:  AColor(color: .white).withAlpha(0.5), for: .disabled)
+     return scheme
+  }
+  ```
+  
+  **2) Add the `SchemeProvider` with custom `PrimaryButtonScheme` to the `PrimaryButtonStyle` initializer:**
+  ### code:
+  ```swift
+  Button(
+    action: {},
+    label: { Text("some scheme")}
+  ).buttonStyle(
+    PrimaryButtonStyle(
+      isLoading: .constant(false),
+      sizeType: .medium,
+      schemeProvider: SchemeProvider<PrimaryButtonScheme>(scheme: buttonScheme)
+    )
+  )
+  ```
+
+ ### Live Example:
+ <table>
+  <tr>
+     <td>
+       <p><strong>The original PrimaryButton</strong></p>
+       <img src = "https://user-images.githubusercontent.com/100690555/191356450-b3f30a49-3fe1-43f6-bfc0-769928cd4337.png"/>
+     </td>
+     <td>
+        <p><strong>The custom PrimaryButton</strong></p> 
+        <img src = "https://user-images.githubusercontent.com/100690555/191356533-361cc083-244c-4414-b510-67f3687fff16.png"/>
+     </td>
+  </tr>
+</table>
 </details>
 <details>
   <summary>UIKit</summary>
