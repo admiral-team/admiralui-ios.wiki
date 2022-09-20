@@ -9,7 +9,6 @@
 - Possibility of custom settings for changing the theme for each ui element
 - Theme storage
 
-
 ## First setup:
 <details>
   <summary>SwiftUI</summary>
@@ -169,23 +168,33 @@ struct ContentView: View {
 </table>
 </details>
 
-## Live example:
+## How to customize your views ?
+<details>
+  <summary>SwiftUI</summary>
+  
+  ###
+  1) Create the `scheme`. What is `scheme` ? `Scheme` - is a struct that contains a number of visual parameters for fonts and colors from `AppTheme`.
+  ### code:
+  ```swift
+    struct SwiftUIContentViewScheme: AppThemeScheme {
+        let backgroundColor: AColor
+        let textColor: AColor
+
+        init(theme: AppTheme) {
+          backgroundColor = theme.colors.backgroundAccentDark
+          textColor = theme.colors.textPrimary
+        }
+    }
+  ```
+  2) 
+</details> 
+
 <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
 
 ## Initialize scheme:
 
 ```
-struct SwiftUIContentViewScheme: AppThemeScheme {
-    let backgroundColor: AColor
-    let contentViewColor: AColor
-    let textColor: AColor
 
-    init(theme: AppTheme) {
-        backgroundColor = theme.colors.backgroundAccentDark
-        contentViewColor = theme.colors.backgroundAdditionalOne
-        textColor = theme.colors.textPrimary
-    }
-}
 ```
 
 ## Classes, protocols overview:
