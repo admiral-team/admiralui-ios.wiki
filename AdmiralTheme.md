@@ -380,7 +380,19 @@ struct ContentView: View {
        }
    }
   ```
-
+ ### Live Example:
+ <table>
+  <tr>
+     <td>
+       <p>The ScreenTheme</p>
+       <img src = "https://user-images.githubusercontent.com/100690555/191365748-aea4cbc1-a6f2-4556-b99a-3a8d94c08a17.png"/>
+     </td>
+     <td>
+        <p>The CustomScheme</p> 
+        <img src = "https://user-images.githubusercontent.com/100690555/191365556-604700ef-7cb9-45c2-b638-18c3596e6783.png"/>
+     </td>
+  </tr>
+</table>
 
 </details>
 
