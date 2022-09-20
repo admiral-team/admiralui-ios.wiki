@@ -186,7 +186,64 @@ struct ContentView: View {
         }
     }
   ```
-  2) 
+  
+  2) Add the `SchemeProvider` which is an @ObservableObject. Then set `SwiftUIContentViewScheme` to the schemeProvider to observe all changes.
+  ### code:
+  ```swift
+  @ObservedObject private var schemeProvider = AppThemeSchemeProvider<SwiftUIContentViewScheme>()
+  ```
+  
+  3) Set text color and background color from schemeProvider
+  ### code:
+  ```swift
+  var body: some View {
+        let scheme = schemeProvider.scheme
+        ZStack {
+            scheme.backgroundColor.swiftUIColor
+            VStack {
+                Text("Hello world")
+                    .padding()
+                    .foregroundColor(scheme.textColor.swiftUIColor)
+            }
+        }
+    }
+  ```
+
+  ### final code:
+ ```swift
+ import AdmiralTheme
+ import AdmiralSwiftUI
+ import AdmiralUIResources
+ import SwiftUI
+
+ struct SwiftUIContentViewScheme: AppThemeScheme {
+        let backgroundColor: AColor
+        let textColor: AColor
+
+        init(theme: AppTheme) {
+          backgroundColor = theme.colors.backgroundAccentDark
+          textColor = theme.colors.textPrimary
+        }
+ }
+
+ struct ContentView: View {
+
+    @ObservedObject private var schemeProvider = AppThemeSchemeProvider<SwiftUIContentViewScheme>()
+
+    var body: some View {
+        let scheme = schemeProvider.scheme
+        ZStack {
+            scheme.backgroundColor.swiftUIColor
+            VStack {
+                Text("Hello world")
+                    .padding()
+                    .foregroundColor(scheme.textColor.swiftUIColor)
+            }
+        }
+    }
+
+}
+ ``` 
 </details> 
 
 <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
