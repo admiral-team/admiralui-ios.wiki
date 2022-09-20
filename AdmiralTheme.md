@@ -14,22 +14,22 @@
   <summary>SwiftUI</summary>
   
   ###
-  1. import AdmiralTheme in your file.
+  **1. import AdmiralTheme in your file.**
   ### code:
   ```swift
     import AdmiralTheme
   ```
-  2. Create an @Environment(\.colorScheme) property to observe the app change theming and add onChange(:) method
+  **2. Create an @Environment(\.colorScheme) property to observe the app change theming and add onChange(:) method**
   ### code:
   ```swift
     @Environment(\.colorScheme) var colorScheme
   ```
-  3. Add theme manager Appearance.shared.swiftuiThemeManager that is ObservableObject
+  **3. Add theme manager Appearance.shared.swiftuiThemeManager that is ObservableObject**
   ### code:
   ```swift
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
-  4. Add an example to the body that contains a background color, text color and text background color
+  **4. Add an example to the body that contains a background color, text color and text background color**
   ### code:
   ```swift
     ZStack {
@@ -42,7 +42,7 @@
             }
     }
   ```
-  5. Change theme manager when app theme changing: 
+  **5. Change theme manager when app theme changing: **
   ### code:
   ```swift
     var body: some View {
@@ -94,11 +94,11 @@ struct ContentView: View {
 <table>
   <tr>
      <td>
-       <p>The dark theme</p>
+       <p>**The dark theme**</p>
        <img src = "https://user-images.githubusercontent.com/100690555/190967125-648c1b35-8a18-4cca-8781-3f1817b0ec73.png"/>
      </td>
      <td>
-        <p>The light theme</p> 
+        <p>**The light theme**</p> 
         <img src = "https://user-images.githubusercontent.com/100690555/190967159-8ceaed10-9bb8-413e-b1eb-e9d767089477.png"/>
      </td>
   </tr>
@@ -109,12 +109,12 @@ struct ContentView: View {
   <summary>UIKit</summary>
   
   ### 
-  1. import AdmiralTheme in AppDelegate.
+  **1. import AdmiralTheme in AppDelegate.**
   ### Code example
   ```swift
     import AdmiralTheme
   ```
-  2. Сall Appearance.prepare() in AppDelegate method to register all fonts.
+  **2. Сall Appearance.prepare() in AppDelegate method to register all fonts.**
   ### Code example
   ```swift
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
@@ -123,7 +123,7 @@ struct ContentView: View {
     }
   ```
 
-  3) Add `ThemesRepostory.default.initialConfiguration()` method to initialize themes in storage
+  **3) Add `ThemesRepostory.default.initialConfiguration()` method to initialize themes in storage**
   ### Code example
   ```swift
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
@@ -133,7 +133,7 @@ struct ContentView: View {
     }
   ```
 
-  4) Add AnyAppThemable Protocol to your UIViewController and call func apply(theme: AppTheme) to update your view when app theme changes
+  **4) Add AnyAppThemable Protocol to your UIViewController and call func apply(theme: AppTheme) to update your view when app theme changes**
   ### Code example
   ```swift
     class MainViewController: UIViewController, AnyAppThemable {
@@ -142,7 +142,7 @@ struct ContentView: View {
         }
     }
   ```
-  5) Add PrimaryButton from AdmiralUIKit and add it to the view.
+  **5) Add PrimaryButton from AdmiralUIKit and add it to the view.**
    ### Code example
   ```swift
    let primaryButton: PrimaryButton = {
