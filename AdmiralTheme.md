@@ -246,7 +246,11 @@ struct ContentView: View {
 
 }
  ``` 
+  ### live example:
+ <img width="300" height = "500" alt="" src="https://user-images.githubusercontent.com/100690555/191303048-70cb7169-b7bb-444d-b583-3c42715083f1.png">
 </details> 
+
+## How to set custom colors, fonts for `AdmiralUI` components?
 
 ## Classes, protocols overview:
 
