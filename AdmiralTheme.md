@@ -174,41 +174,8 @@ struct ContentView: View {
 </table>
 </details>
 
-
-
-
 ## Live example:
 <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
-
-Lets create an example where we show how to set custom theme change setup:
-- Create an @Environment(\.colorScheme) property to observe the app change theming and add onChange(:) method
-- Add themeManager from `AdmiralTheme` and change theme when its needed
-- Initialize scheme that has color and font settings and set it to view properties
-```
-struct ContentView: View {
-
-    @Environment(\.colorScheme) var colorScheme
-    @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
-
-    var body: some View {
-        let scheme = SwiftUIContentViewScheme(theme: themeManager.theme)
-
-        ZStack {
-            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
-            VStack {
-                Text("Hello world")
-                    .padding()
-                    .background(scheme.contentViewColor.swiftUIColor)
-                    .foregroundColor(scheme.textColor.swiftUIColor)
-            }
-        }
-        .onChange(of: colorScheme) {
-            themeManager.theme = $0 == .dark ? .dark : .light
-        }
-    }
-
-}
-```
 
 ## Initialize scheme:
 
