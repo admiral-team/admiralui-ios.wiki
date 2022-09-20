@@ -168,7 +168,7 @@ struct ContentView: View {
 </table>
 </details>
 
-## How to customize your views ?
+## How to customize your own views ?
 <details>
   <summary>SwiftUI</summary>
   
