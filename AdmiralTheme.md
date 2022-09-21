@@ -16,22 +16,18 @@
   
   ###
   **1. import AdmiralTheme in your file.**
-  ### code:
   ```swift
     import AdmiralTheme
   ```
-  **2. Create an @Environment(\.colorScheme) property to observe the app change theming and add onChange(:) method**
-  ### code:
+  **2. Create an @Environment(\.colorScheme) property for observing change app theme**
   ```swift
     @Environment(\.colorScheme) var colorScheme
   ```
-  **3. Add theme manager Appearance.shared.swiftuiThemeManager that is ObservableObject**
-  ### code:
+  **3. Add property of theme manager on the root view for observing change theme and refreshing all hierarchy views.**
   ```swift
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
-  **4. Add an example to the body that contains a background color, text color and text background color**
-  ### code:
+  **4. Add an example that contains a background color, text color and text background color from themeManager theme**
   ```swift
     ZStack {
             themeManager.theme.colors.backgroundAccentDark.swiftUIColor
@@ -43,8 +39,7 @@
             }
     }
   ```
-  **5. Change theme manager when app theme changing: **
-  ### code:
+  **5. Change theme manager when app theme changing by adding `.onChange(of: colorScheme)`:**
   ```swift
     var body: some View {
         ZStack {
