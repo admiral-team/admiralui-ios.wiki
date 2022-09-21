@@ -10,19 +10,19 @@ A control that initiates an action.
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Secondary Button</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428471-99ed3210-f3f2-4f9a-bb79-8c78aab9b9f7.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618320-f57534e0-efad-4e07-a2d4-08785d197f99.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Ghost Button</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190437206-b13ee818-bd2e-47da-9427-1ebe9523e008.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618435-4dcd753e-2027-40e6-9963-7b1960ca7d09.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Two Title Button</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431651-f083457c-0b6b-4bf6-94c9-82a29139b8a2.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618632-676c3fd9-873b-4b05-a08e-db1a1ba41c3f.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">InfoAgreementView</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226265-fd4f1be5-f507-4d50-a592-1cef00658535.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618758-e3da88c8-aa93-4491-9416-e1fade74c315.svg"/>
         </td>
     </tr>
 </table>
