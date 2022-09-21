@@ -470,8 +470,11 @@ struct ContentView: View {
 
 ## Glossary of terms:
 
-All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
-Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders` which controls resetting a scheme when application calling a theme change. <br>
+* `Scheme` - the number of visual settings for view. Its include font, color settings.
+* `ColorPallete` - the public class that include a list of colors. 
+* `FontPalette` - the public class that include a list of fonts with settings like name, family, size, letterSpacing and textStyle.
+
+## Glossary of public struct and classes:
 
 * `AppThemeScheme` - the public protocol that accepts `AppTheme` which gives an access to **ColorPalette** and **FontPalette**
 * `AppTheme` - the public class that has **ColorPalette**, **FontPalette** and access to current app theme(**Light, Dark, SMELight, SMEDark**) 
@@ -479,5 +482,7 @@ Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders
 * `AColor` - the public struct that present a color with available information to use it in `AdmiralSwiftUI` or `AdmiralUIKit`
 
 
+All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
+Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders` which controls resetting a scheme when application calling a theme change. <br>
 
 
