@@ -6,7 +6,7 @@ A control that initiates an action.
     <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Primary Button</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191492108-ccc6785f-3bd5-4ba4-9545-2436c910330a.png"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Secondary Button</a></p>
