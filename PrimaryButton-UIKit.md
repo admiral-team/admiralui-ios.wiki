@@ -2,6 +2,7 @@
 # PrimaryButton
 A main control that executes your custom code in response to user important interactions. 
 It is advisable to use one such button on the screen.
+
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
 
 ***
