@@ -1,6 +1,6 @@
-## Overview:
+## Button
 
-`Button` - A control that initiates an action.
+A control that initiates an action.
 
 <table>
     <tr>
