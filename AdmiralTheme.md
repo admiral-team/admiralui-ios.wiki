@@ -4,7 +4,6 @@
 
 **Advantages**:
 - Supports any number of themes, including dark and light
-- Support `Dark`, `Light`, `SMEDark`, `SMELight` themes
 - Support mechanism of standard theme change and manual
 - More than 10+ custom colors and fonts for each theme
 - Easy theme change setup
