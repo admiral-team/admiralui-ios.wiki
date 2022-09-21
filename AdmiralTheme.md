@@ -398,6 +398,7 @@ struct ContentView: View {
 </details>
 
 ## `AdmiralUI` components customization:
+Imagine the situation if you dont want to use the defaults settings(colors or fonts) of component like `PrimaryButtonStyle`. In this example we explain how to set custom visual settings of component.
 <details>
   <summary>SwiftUI</summary>
   
