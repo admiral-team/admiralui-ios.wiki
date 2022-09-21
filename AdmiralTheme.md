@@ -169,7 +169,7 @@ struct ContentView: View {
 </table>
 </details>
 
-## How to customize your own views ?
+## Customization of views by using `AdmiralTheme` mechanism:
 <details>
   <summary>SwiftUI</summary>
   
@@ -397,7 +397,7 @@ struct ContentView: View {
 
 </details>
 
-## How to set custom colors, fonts for `AdmiralUI` components?
+## `AdmiralUI` components customization:
 <details>
   <summary>SwiftUI</summary>
   
