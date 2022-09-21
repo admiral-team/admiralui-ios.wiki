@@ -82,12 +82,10 @@ struct ContentView: View {
   
   ### 
   **1. import AdmiralTheme in AppDelegate.**
-  ### Code example
   ```swift
     import AdmiralTheme
   ```
   **2. Сall Appearance.prepare() in AppDelegate method to register all fonts.**
-  ### Code example
   ```swift
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
         Appearance.prepare()
@@ -96,7 +94,6 @@ struct ContentView: View {
   ```
 
   **3) Add `ThemesRepostory.default.initialConfiguration()` method to initialize themes in storage**
-  ### Code example
   ```swift
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
         Appearance.prepare()
@@ -106,7 +103,6 @@ struct ContentView: View {
   ```
 
   **4) Add AnyAppThemable Protocol to your UIViewController and call func apply(theme: AppTheme) to update your view when app theme changes**
-  ### Code example
   ```swift
     class MainViewController: UIViewController, AnyAppThemable {
         func apply(theme: AppTheme) {
@@ -115,7 +111,6 @@ struct ContentView: View {
     }
   ```
   **5) Add PrimaryButton from AdmiralUIKit and add it to the view.**
-   ### Code example
   ```swift
    let primaryButton: PrimaryButton = {
      let button = PrimaryButton(frame: CGRect(x: 0, y: 0, width: 100, height: 50))
