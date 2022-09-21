@@ -1,5 +1,5 @@
 ## Class 
-# PrimaryButton
+
 A main control that executes your custom code in response to user important interactions. 
 It is advisable to use one such button on the screen.
 
