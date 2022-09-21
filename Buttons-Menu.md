@@ -1,6 +1,6 @@
 ## Overview:
 
-`AdmiralUIKit` - the library that contains a number of visual components for `UIKit` apps. 
+`Button` - A control that initiates an action.
 
 <table>
     <tr>
