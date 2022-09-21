@@ -19,15 +19,11 @@
   ```swift
     import AdmiralTheme
   ```
-  **2. Create an @Environment(\.colorScheme) property for observing change app theme**
-  ```swift
-    @Environment(\.colorScheme) var colorScheme
-  ```
-  **3. Add property of theme manager on the root view for observing change theme and refreshing all hierarchy views.**
+  **2. Add property of theme manager on the root view for observing change theme and refreshing all hierarchy views.**
   ```swift
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
-  **4. Add an example that contains a background color, text color and text background color from themeManager theme**
+  **3. Add an example that contains a background color, text color and text background color from themeManager theme**
   ```swift
     ZStack {
             themeManager.theme.colors.backgroundAccentDark.swiftUIColor
@@ -39,23 +35,7 @@
             }
     }
   ```
-  **5. Change theme manager when app theme changing by adding `.onChange(of: colorScheme)`:**
-  ```swift
-    var body: some View {
-        ZStack {
-            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
-            VStack {
-                Text("Hello world")
-                    .padding()
-                    .background(themeManager.theme.colors.backgroundAdditionalOne.swiftUIColor)
-                    .foregroundColor(themeManager.theme.colors.textPrimary.swiftUIColor)
-            }
-        }
-        .onChange(of: colorScheme) {
-            themeManager.theme = $0 == .dark ? .dark : .light
-        }
-    }
-  ```
+
   ### final code:
   ```swift
   import AdmiralTheme
@@ -65,7 +45,6 @@
 
 struct ContentView: View {
 
-    @Environment(\.colorScheme) var colorScheme
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
 
     var body: some View {
@@ -77,9 +56,6 @@ struct ContentView: View {
                     .background(themeManager.theme.colors.backgroundAdditionalOne.swiftUIColor)
                     .foregroundColor(themeManager.theme.colors.textPrimary.swiftUIColor)
             }
-        }
-        .onChange(of: colorScheme) {
-            themeManager.theme = $0 == .dark ? .dark : .light
         }
     }
 
