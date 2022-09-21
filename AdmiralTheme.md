@@ -3,7 +3,9 @@
 **AdmiralTheme** - the framework that responsible for dynamic change app theming. At the same time, you can dynamically change not only colors, but also fonts.
 
 **Advantages**:
+- Supports any number of themes, including dark and light
 - Support `Dark`, `Light`, `SMEDark`, `SMELight` themes
+- Support mechanism of standard theme change and manual
 - More than 10+ custom colors and fonts for each theme
 - Easy theme change setup
 - Possibility of custom settings for changing the theme for each ui element
