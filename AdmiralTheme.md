@@ -473,6 +473,7 @@ struct ContentView: View {
 * `Scheme` - the number of visual settings for view. Its include font, color settings.
 * `ColorPallete` - the public class that include a list of colors. 
 * `FontPalette` - the public class that include a list of fonts with settings like name, family, size, letterSpacing and textStyle.
+* 'Theme' - the object that include `ColorPallete`, `FontPalatte`. The example of 'Theme' is `SMELight`.
 
 ## Glossary of public struct and classes:
 
