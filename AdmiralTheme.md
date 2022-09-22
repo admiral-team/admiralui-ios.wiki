@@ -25,39 +25,39 @@
   ```swift
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
-  **3. Add an example that contains a background color, text color and text background color from themeManager theme**
+  **3. Add and example with `CustomSwitch` toggle component from `AdmiralSwiftUI` and set the background color of view from theme. Then set current theme when toggle state changes:**
   ```swift
-    ZStack {
-            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
-            VStack {
-                Text("Hello world")
-                    .padding()
-                    .background(themeManager.theme.colors.backgroundAdditionalOne.swiftUIColor)
-                    .foregroundColor(themeManager.theme.colors.textPrimary.swiftUIColor)
-            }
+   @State private var switchMode = false
+
+    var body: some View {
+        ZStack {
+            manager.theme.colors.backgroundAdditionalOne.swiftUIColor
+            CustomSwitch(isOn: $switchMode)
+                .onChange(of: switchMode) { mode in
+                    manager.theme = mode ? .dark : .light
+                }
+        }
     }
   ```
 
   ### final code:
   ```swift
-  import AdmiralTheme
-  import AdmiralSwiftUI
-  import AdmiralUIResources
-  import SwiftUI
+import AdmiralTheme
+import AdmiralSwiftUI
+import SwiftUI
 
 struct ContentView: View {
 
-    @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
+    @ObservedObject private var manager = Appearance.shared.swiftuiThemeManager
+    @State private var switchMode = false
 
     var body: some View {
         ZStack {
-            themeManager.theme.colors.backgroundAccentDark.swiftUIColor
-            VStack {
-                Text("Hello world")
-                    .padding()
-                    .background(themeManager.theme.colors.backgroundAdditionalOne.swiftUIColor)
-                    .foregroundColor(themeManager.theme.colors.textPrimary.swiftUIColor)
-            }
+            manager.theme.colors.backgroundAdditionalOne.swiftUIColor
+            CustomSwitch(isOn: $switchMode)
+                .onChange(of: switchMode) { mode in
+                    manager.theme = mode ? .dark : .light
+                }
         }
     }
 
