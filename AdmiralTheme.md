@@ -186,7 +186,6 @@ In this tutorial we explain the interaction between `Scheme` and component using
   ###
   **1. Let's take a closer look at the scheme of `CustomSwitch` component:**
 
-  ### code:
   ```swift
   public struct CustomSwitchScheme: AppThemeScheme  {
     public var font: AFont
@@ -206,8 +205,46 @@ Every scheme in `AdmiralUI` components support `AppThemeScheme` protocol.
 The purpose of this protocol is to require subscribers to support the initializer with given `AppTheme`. 
 
 Next, inside the body of the initializer, we put down the appropriate colors and fonts settings for our properties from `AppTheme`.
- 
 
+On the component side, we have a property that stores the `Scheme` through the `SchemeProvider`.
+
+In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchScheme` and update it when `AppTheme` changes.
+
+  ```swift
+    public struct CustomSwitch: View {
+
+    // MARK: - Private Properties
+    
+    @ObservedObject private var schemeProvider: SchemeProvider<CustomSwitchScheme>
+    
+    // MARK: - Initializer
+    
+    public init(
+        ...
+        schemeProvider: SchemeProvider<CustomSwitchScheme> = AppThemeSchemeProvider<CustomSwitchScheme>()
+    ) {
+        self.schemeProvider = schemeProvider
+    }
+  ```
+ 
+ By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component settings when `AppTheme` changes.
+ 
+ But you can create your own `SchemeProvider` with custom `Scheme` and pass it in the initializer of the component. Read more about `SchemeProvider`.
+ 
+ Finally we set the properties of `CustomSwitch` with given `CustomSwitchScheme` settings:
+
+  ```swift
+  public func makeBody(configuration: Self.Configuration) -> some View {
+    Toggle(configuration)
+       .foregroundColor(schemeProvider.scheme.textColor.swiftUIColor)
+       .font(schemeProvider.scheme.font.swiftUIFont)
+       .toggleStyle(
+          SwitchToggleStyle(
+            tint: schemeProvider.scheme.tintColor.swiftUIColor
+          )
+       )
+  }
+  ```
   
   2) Add the `SchemeProvider` which is an @ObservableObject. Then set `SwiftUIContentViewScheme` to the schemeProvider to observe all changes.
   ### code:
