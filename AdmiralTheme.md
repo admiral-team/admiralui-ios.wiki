@@ -277,30 +277,34 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
  
 </details>
 
-## `AdmiralUI` components customization:
-Imagine the situation if you dont want to use the defaults settings(colors or fonts) of component like `PrimaryButtonStyle`. In this example we explain how to set custom visual settings of component.
+## Using custom colors and fonts for `AdmiralUI` components:
+
+Imagine the situation where you dont want to use the defaults settings(colors or fonts) of component like `CustomSwitch`. 
+
+In this tutorial we explain how to set custom visual settings of the component.
 <details>
   <summary>SwiftUI</summary>
   
-  ###
-  Use `SchemeProvider` if you want to use your own colors and fonts for component. Lets create an example of `PrimaryButton`.
-
-  **1) Initialize the custom PrimaryButtonScheme**
+  **1. Initialize the `CustomSwitchScheme`**
   ### code:
   ```swift
-  private var buttonScheme: PrimaryButtonScheme {
-     var scheme = PrimaryButtonScheme(theme: .default)
-     scheme.buttonBackgroundColor.set(parameter: AColor(color: .purple), for: .normal)
-     scheme.buttonBackgroundColor.set(parameter: AColor(color: .green), for: .highlighted)
-     scheme.buttonBackgroundColor.set(parameter: AColor(color: .yellow), for: .disabled)
-     
-     scheme.textColor.set(parameter: AColor(color: .white), for: .normal)
-     scheme.textColor.set(parameter:  AColor(color: .white).withAlpha(0.5), for: .disabled)
+  private var customSwitchScheme: CustomSwitchScheme {
+     var scheme = CustomSwitchScheme(theme: .default)
+     scheme.font = AFont(
+        name: "SFProDisplay-Medium",
+        family: "SF Pro Display",
+        size: 22.0,
+        weight: 500,
+        letterSpacing: 0.0,
+        textStyle: .title3
+     )
+     scheme.tintColor = AColor(color: .red)
+     scheme.textColor = AColor(color: .black)
      return scheme
   }
   ```
   
-  **2) Add the `SchemeProvider` with custom `PrimaryButtonScheme` to the `PrimaryButtonStyle` initializer:**
+  **2. Add the `SchemeProvider` with custom `PrimaryButtonScheme` to the `PrimaryButtonStyle` initializer:**
   ### code:
   ```swift
   Button(
