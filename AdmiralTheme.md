@@ -184,7 +184,7 @@ In this tutorial we explain the interaction between `Scheme` and component using
   <summary>SwiftUI</summary>
   
   ###
-  **1. Let's take a closer look at the scheme of `CustomSwitch` component:**
+  **. Let's take a closer look at the scheme of `CustomSwitch` component:**
 
   ```swift
   public struct CustomSwitchScheme: AppThemeScheme  {
@@ -200,7 +200,7 @@ In this tutorial we explain the interaction between `Scheme` and component using
 }
   ```
   
-Every scheme in `AdmiralUI` components support `AppThemeScheme` protocol. 
+**Every scheme in `AdmiralUI` components support `AppThemeScheme` protocol.** 
 
 The purpose of this protocol is to require subscribers to support the initializer with given `AppTheme`. 
 
@@ -231,7 +231,7 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
  
  But you can create your own `SchemeProvider` with custom `Scheme` and pass it in the initializer of the component. Read more about `SchemeProvider`.
  
- Finally we set the properties of `CustomSwitch` with given `CustomSwitchScheme` settings:
+ **Finally we set the properties of `CustomSwitch` with given `CustomSwitchScheme` settings:**
 
   ```swift
   public func makeBody(configuration: Self.Configuration) -> some View {
