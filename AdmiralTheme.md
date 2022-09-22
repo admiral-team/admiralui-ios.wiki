@@ -15,11 +15,13 @@
   <summary>SwiftUI</summary>
   
   ###
-  **1. import AdmiralTheme in your file.**
+  **1. Import AdmiralTheme in your file.**
   ```swift
     import AdmiralTheme
   ```
-  **2. Add property of theme manager on the root view for observing change theme and refreshing all hierarchy views.**
+  **2. Add property of theme manager on the root view for observing change theme and refreshing all hierarchy views.** 
+  
+  Important to mention that we get theme managers through the `Appearance` which is main point of theming access. Read more about `Appearance`
   ```swift
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
