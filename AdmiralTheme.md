@@ -29,15 +29,15 @@
   ```swift
    @State private var switchMode = false
 
-    var body: some View {
-        ZStack {
+   var body: some View {
+       ZStack {
             manager.theme.colors.backgroundAdditionalOne.swiftUIColor
             CustomSwitch(isOn: $switchMode)
                 .onChange(of: switchMode) { mode in
                     manager.theme = mode ? .dark : .light
                 }
         }
-    }
+   }
   ```
 
   ### final code:
