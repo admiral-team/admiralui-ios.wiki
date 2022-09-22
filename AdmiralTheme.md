@@ -170,13 +170,21 @@ to use it because it may affect your performance.
 <img src="https://user-images.githubusercontent.com/100690555/191722177-e8fa0784-fe1e-4709-b00a-19aab0ade00b.gif" width = "400" height = "650" align="middle">
 </details>
 
-## Customization of views by using `AdmiralTheme` mechanism:
+## Implementation example of `Schemes` in `UIKit` and `SwiftUI`:
+
+`Scheme` - the container that has visual settings of colors and fonts that allow you to customize component.
+
+ The main reason why we introduced `Scheme` is the separation of logic and visual settings.
+ 
+ <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
+
+In this tutorial we explain the interaction between `Scheme` and component using the example of `CustomSwitch`.
+
 <details>
   <summary>SwiftUI</summary>
   
   ###
   1) Create the `scheme`. What is `scheme` ? `Scheme` - is a struct that contains a number of visual parameters for fonts and colors from `AppTheme`.
-<img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
 
   ### code:
   ```swift
