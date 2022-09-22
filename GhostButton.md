@@ -2,7 +2,7 @@
 
 A transparent control with text that executes your custom code in response to user interactions.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191618435-4dcd753e-2027-40e6-9963-7b1960ca7d09.svg"/>
+<img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618435-4dcd753e-2027-40e6-9963-7b1960ca7d09.svg"/>
 
 ***
 
