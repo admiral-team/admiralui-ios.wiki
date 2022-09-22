@@ -1,7 +1,6 @@
 ## Class 
 
 A main control that executes your custom code in response to user important interactions. 
-It is advisable to use one such button on the screen.
 
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
 
@@ -25,6 +24,16 @@ let button = PrimaryButton()
 button.setTitle("Text", for: .normal)
 button.setImage(UIImage(), for: .normal)
 button.setImage(UIImage(), for: .highlighted)
+```
+
+# Display loader in Button
+Configure you button to view that shows that a task is in progress.
+
+<img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191684653-603c4b99-82de-4aef-9cdc-440eec4cbb2e.svg"/>
+
+```
+let button = PrimaryButton()
+button.isLoading = true
 ```
 
 ## Contribution
