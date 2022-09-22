@@ -15,7 +15,7 @@
   <summary>SwiftUI</summary>
 
   ###
-  **1. Import `AdmiralTheme` in your file.**
+  **1. Import `AdmiralTheme`**
   
   In any file you'd like to use `AdmiralTheme` in, don't forget to import the framework with import `AdmiralTheme`.
 
