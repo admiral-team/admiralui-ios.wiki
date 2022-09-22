@@ -33,7 +33,7 @@ let infoAgreementView = InfoAgreementView()
 infoAgreementView.delegate = self
 ```
 
-Interface changing checkbox
+Interface changing checkbox:
 ```
 public protocol InfoAgreementViewDelegate: AnyObject {
     func checkBoxShouldSelected(_ checkBox: CheckBox) -> Bool
