@@ -9,7 +9,7 @@ A main control with left and right text that executes your custom code in respon
 # Declaration
 
 ```
-open class TwoTitleButton: UIControl, AnyAppThemable, AccessibilitySupport
+public class TwoTitleButton: UIControl, AnyAppThemable, AccessibilitySupport
 ```
 
 # Overview
