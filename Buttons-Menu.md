@@ -27,7 +27,7 @@ A control that initiates an action.
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618632-676c3fd9-873b-4b05-a08e-db1a1ba41c3f.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Info Agreement View</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/InfoAgreementView">Info Agreement View</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191619479-6432c3bc-e9f7-493f-8dc1-9be1aaf2d215.svg"/>
         </td>
     </tr>
