@@ -63,9 +63,9 @@ struct ContentView: View {
 
 }
   ```
-**Here is an example of changing an app theme:**
+**Live example:**
 
-<img src="/Documentation/theme-change-example.gif?raw=true" align="middle">
+<img src="https://user-images.githubusercontent.com/100690555/191722177-e8fa0784-fe1e-4709-b00a-19aab0ade00b.gif" width = "400" height = "650" align="middle">
 
 </details>
 <details>
