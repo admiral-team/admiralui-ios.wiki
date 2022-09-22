@@ -13,7 +13,7 @@
 ## Theming setup:
 <details>
   <summary>SwiftUI</summary>
-  
+
   ###
   **1. Import `AdmiralTheme` in your file.**
   ```swift
