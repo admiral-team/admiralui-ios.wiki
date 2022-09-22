@@ -206,7 +206,7 @@ The purpose of this protocol is to require subscribers to support the initialize
 
 Next, inside the body of the initializer, we put down the appropriate colors and fonts settings for our properties from `AppTheme`.
 
-On the component side, we have a property that stores the `Scheme` through the `SchemeProvider`.
+**On the component side, we have a property that stores the `Scheme` through the `SchemeProvider`.**
 
 In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchScheme` and update it when `AppTheme` changes.
 
