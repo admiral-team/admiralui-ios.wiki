@@ -10,7 +10,7 @@
 - Possibility of custom settings for changing the theme for each ui element
 - Theme storage
 
-## Setup:
+## Theming setup:
 <details>
   <summary>SwiftUI</summary>
   
