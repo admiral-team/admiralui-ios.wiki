@@ -72,36 +72,24 @@ struct ContentView: View {
   <summary>UIKit</summary>
   
   ### 
-  **1. import AdmiralTheme in AppDelegate.**
+  **1. import `AdmiralTheme`**
   ```swift
     import AdmiralTheme
   ```
-  **2. Сall Appearance.prepare() in AppDelegate method to register all fonts.**
+
+  **2) Add `AnyAppThemable` Protocol to your `UIViewController` to update your view when app theme changes**
+
+  Important to mention that `AppTheme` - is a container that has list of colors and fonts. 
+ 
+  `AdmiralUI` supports four system themes - `Light`, `Dark`, `SMELight` and `SMEDark`.
+   
+  You can create your own `AppTheme` or add more functionality to existing theme. Read more about `AppTheme`
+
   ```swift
-    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
-        Appearance.prepare()
-        return true
-    }
+    class MainViewController: UIViewController, AnyAppThemable {}
   ```
 
-  **3) Add `ThemesRepostory.default.initialConfiguration()` method to initialize themes in storage**
-  ```swift
-    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) ->  Bool {
-        Appearance.prepare()
-        ThemesRepostory.default.initialConfiguration()
-        return true
-    }
-  ```
-
-  **4) Add AnyAppThemable Protocol to your UIViewController and call func apply(theme: AppTheme) to update your view when app theme changes**
-  ```swift
-    class MainViewController: UIViewController, AnyAppThemable {
-        func apply(theme: AppTheme) {
-           primaryButton.apply(theme: theme)
-        }
-    }
-  ```
-  **5) Add PrimaryButton from AdmiralUIKit and add it to the view.**
+  **3) Add PrimaryButton from AdmiralUIKit and add it to the view.**
   ```swift
    let primaryButton: PrimaryButton = {
      let button = PrimaryButton(frame: CGRect(x: 0, y: 0, width: 100, height: 50))
