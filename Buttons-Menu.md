@@ -13,7 +13,7 @@ A control that initiates an action.
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618320-f57534e0-efad-4e07-a2d4-08785d197f99.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Ghost Button</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/GhostButton">Ghost Button</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618435-4dcd753e-2027-40e6-9963-7b1960ca7d09.svg"/>
         </td>
         <td align="center" valign="top">
