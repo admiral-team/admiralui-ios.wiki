@@ -25,7 +25,7 @@
   ```swift
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
-  **3. Add and example with `CustomSwitch` toggle component from `AdmiralSwiftUI` and set the background color of view from theme. Then set current theme when toggle state changes:**
+  **3. Add and example with `CustomSwitch`component from `AdmiralSwiftUI` and set the background color of view from theme. Then set current theme when toggle state changes:**
   ```swift
    @State private var switchMode = false
 
