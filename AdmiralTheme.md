@@ -25,6 +25,7 @@
   ```swift
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
+
   **3. Add and example with `CustomSwitch`component from `AdmiralSwiftUI` and set the background color of view from theme. Then set current theme when toggle state changes:**
   ```swift
    @State private var switchMode = false
@@ -89,7 +90,21 @@ struct ContentView: View {
     class MainViewController: UIViewController, AnyAppThemable {}
   ```
 
-  **3) Add PrimaryButton from AdmiralUIKit and add it to the view.**
+  **3) Call func `apply(theme: AppTheme)` **
+
+  There is two ways to add app theme observing:
+  - Call `apply(theme: AppTheme)` method and set the background color of view with current app theme.
+  - Or call all `autoManage()` method in `viewDidLoad()`. This method subscribes all view hierarchy to observe theme changing. Be careful
+to use it because it may affect your performance.
+
+  ```swift
+  func apply(theme: AppTheme) {
+     view.backgroundColor = theme.colors.backgroundAdditionalOne.uiColor
+     switcher.apply(theme: theme)
+  }
+  ```
+
+  **4) Add PrimaryButton from AdmiralUIKit and add it to the view.**
   ```swift
    let primaryButton: PrimaryButton = {
      let button = PrimaryButton(frame: CGRect(x: 0, y: 0, width: 100, height: 50))
