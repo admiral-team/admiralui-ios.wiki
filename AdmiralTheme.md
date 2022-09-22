@@ -184,20 +184,30 @@ In this tutorial we explain the interaction between `Scheme` and component using
   <summary>SwiftUI</summary>
   
   ###
-  1) Create the `scheme`. What is `scheme` ? `Scheme` - is a struct that contains a number of visual parameters for fonts and colors from `AppTheme`.
+  **1. Let's take a closer look at the scheme of `CustomSwitch` component:**
 
   ### code:
   ```swift
-    struct SwiftUIContentViewScheme: AppThemeScheme {
-        let backgroundColor: AColor
-        let textColor: AColor
+  public struct CustomSwitchScheme: AppThemeScheme  {
+    public var font: AFont
+    public var tintColor: AColor
+    public var textColor: AColor
 
-        init(theme: AppTheme) {
-          backgroundColor = theme.colors.backgroundAccent
-          textColor = theme.colors.textPrimary
-        }
+    public init(theme: AppTheme = .default) {
+        font = theme.fonts.body1
+        tintColor = theme.colors.elementAccent
+        textColor = theme.colors.textPrimary
     }
+}
   ```
+  
+Every scheme in `AdmiralUI` components support `AppThemeScheme` protocol. 
+
+The purpose of this protocol is to require subscribers to support the initializer with given `AppTheme`. 
+
+Next, inside the body of the initializer, we put down the appropriate colors and fonts settings for our properties from `AppTheme`.
+ 
+
   
   2) Add the `SchemeProvider` which is an @ObservableObject. Then set `SwiftUIContentViewScheme` to the schemeProvider to observe all changes.
   ### code:
