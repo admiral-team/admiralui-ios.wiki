@@ -174,9 +174,7 @@ to use it because it may affect your performance.
 
 `Scheme` - the container that has visual settings of colors and fonts that allow you to customize component.
 
- The main reason why we introduced `Scheme` is the separation of logic and visual settings.
- 
- <img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
+The main reason why we introduced `Scheme` is the separation of logic and visual settings.
 
 In this tutorial we explain the interaction between `Scheme` and component using the example of `CustomSwitch`.
 
@@ -205,6 +203,8 @@ In this tutorial we explain the interaction between `Scheme` and component using
 The purpose of this protocol is to require subscribers to support the initializer with given `AppTheme`. 
 
 Next, inside the body of the initializer, we put down the appropriate colors and fonts settings for our properties from `AppTheme`.
+
+<img width="742" alt="Снимок экрана 2022-09-08 в 18 26 06" src="https://user-images.githubusercontent.com/100690555/189162578-f63817de-b5b1-4376-abaf-91f5953546a0.png">
 
 **On the component side, we have a property that stores the `Scheme` through the `SchemeProvider`.**
 
