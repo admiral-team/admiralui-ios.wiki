@@ -184,7 +184,7 @@ In this tutorial we explain the interaction between `Scheme` and component using
   <summary>SwiftUI</summary>
   
   ###
-  **. Let's take a closer look at the scheme of `CustomSwitch` component:**
+  **Let's take a closer look at the scheme of `CustomSwitch` component:**
 
   ```swift
   public struct CustomSwitchScheme: AppThemeScheme  {
@@ -245,147 +245,17 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
        )
   }
   ```
-  
-  2) Add the `SchemeProvider` which is an @ObservableObject. Then set `SwiftUIContentViewScheme` to the schemeProvider to observe all changes.
-  ### code:
-  ```swift
-  @ObservedObject private var schemeProvider = AppThemeSchemeProvider<SwiftUIContentViewScheme>()
-  ```
-  
-  3) Set text color and background color from schemeProvider
-  ### code:
-  ```swift
-  var body: some View {
-        let scheme = schemeProvider.scheme
-        ZStack {
-            scheme.backgroundColor.swiftUIColor
-            VStack {
-                Text("Hello world")
-                    .padding()
-                    .foregroundColor(scheme.textColor.swiftUIColor)
-            }
-        }
-    }
-  ```
-
-  ### final code:
- ```swift
- import AdmiralTheme
- import AdmiralSwiftUI
- import AdmiralUIResources
- import SwiftUI
-
- struct SwiftUIContentViewScheme: AppThemeScheme {
-        let backgroundColor: AColor
-        let textColor: AColor
-
-        init(theme: AppTheme) {
-          backgroundColor = theme.colors.backgroundAccentDark
-          textColor = theme.colors.textPrimary
-        }
- }
-
- struct ContentView: View {
-
-    @ObservedObject private var schemeProvider = AppThemeSchemeProvider<SwiftUIContentViewScheme>()
-
-    var body: some View {
-        let scheme = schemeProvider.scheme
-        ZStack {
-            scheme.backgroundColor.swiftUIColor
-            VStack {
-                Text("Hello world")
-                    .padding()
-                    .foregroundColor(scheme.textColor.swiftUIColor)
-            }
-        }
-    }
-
-}
- ``` 
-  ### live example:
- <img width="300" height = "500" alt="" src="https://user-images.githubusercontent.com/100690555/191303048-70cb7169-b7bb-444d-b583-3c42715083f1.png">
 </details> 
 <details>
   <summary>UIKit</summary>
-  You can create your own `Scheme` and use it in your `UIViewController`
+  
 
-  **1) Subscribe your `UIViewController` to `AnyAppThemable` protocol**  
-  ### code:
+  The mechanism of how `Schemes` interact with components in UIKit is not much different from SwiftUI.
+  
+  It is important to add that you can use your own colors and font when you create `Scheme` in SwiftUI or UIKit.
+
   ```swift
-  class ViewController: UIViewController, AnyAppThemable {}
-  ```
-
-  **2) Create custom scheme**  
-  ### code:
-  ```swift
-  struct ScreenScheme: AppThemeScheme {
-    let backgroundColor: AColor
-    let textLabelColor: AColor
-    let textFont: AFont
-
-    init(theme: AppTheme = .default) {
-        backgroundColor = theme.colors.backgroundAccent
-        textLabelColor = theme.colors.textError
-        textFont = theme.fonts.body1
-    }
-  }
-  ```
-
-  **You can also setup colors and fonts whatever you want:**
-  ### code:
-  ```swift
-  struct ScreenScheme: AppThemeScheme {
-    let backgroundColor: AColor
-    let textLabelColor: AColor
-    let textFont: AFont
-
-    init(theme: AppTheme = .default) {
-        backgroundColor = AColor(color: .gray)
-        textLabelColor = AColor(color: .black)
-        textFont = AFont(
-            name: "SFProDisplay-Medium",
-            family: "SF Pro Display",
-            size: 22.0,
-            weight: 500,
-            letterSpacing: 0.0,
-            textStyle: .title3
-        )
-    }
-  }
-  ```
-
-  **3) Call apply `apply(theme: AppTheme)` method and setup your views**  
-  ### code:
-  ```swift
-  func apply(theme: AppTheme) {
-    let scheme = ScreenScheme(theme: theme)
-    view.backgroundColor = scheme.backgroundColor.uiColor
-    label.font = scheme.textFont.uiFont
-    label.textColor = scheme.textLabelColor.uiColor
-  }
-  ```
-
-  ### final code:
-  ```swift
-   import AdmiralUIKit
-   import AdmiralUIResources
-   import AdmiralTheme
-   import UIKit
-
-   struct ScreenScheme: AppThemeScheme {
-       let backgroundColor: AColor
-       let textLabelColor: AColor
-       let textFont: AFont
-
-       init(theme: AppTheme = .default) {
-           backgroundColor = theme.colors.backgroundAccent
-           textLabelColor = theme.colors.textError
-           textFont = theme.fonts.body1
-       }
-   }
-
-   struct CustomScheme: AppThemeScheme {
+    struct CustomScheme: AppThemeScheme {
        let backgroundColor: AColor
        let textLabelColor: AColor
        let textFont: AFont
@@ -402,55 +272,9 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
                textStyle: .title3
            )
        }
-   }
-
-   class ViewController: UIViewController, AnyAppThemable {
-
-       private let label: UILabel = {
-           let label = UILabel()
-           label.translatesAutoresizingMaskIntoConstraints = false
-           label.text = "Some Label"
-           return label
-       }()
-
-       override func viewDidLoad() {
-           super.viewDidLoad()
-           addSubViews()
-           setupContraints()
-           apply(theme: Appearance.shared.theme)
-       }
-
-       func apply(theme: AppTheme) {
-           let scheme = ScreenScheme(theme: theme)
-           view.backgroundColor = scheme.backgroundColor.uiColor
-           label.font = scheme.textFont.uiFont
-           label.textColor = scheme.textLabelColor.uiColor
-       }
-
-       private func addSubViews() {
-           view.addSubview(label)
-       }
-
-       private func setupContraints() {
-           label.centerYAnchor.constraint(equalTo: view.centerYAnchor).isActive = true
-           label.centerXAnchor.constraint(equalTo: view.centerXAnchor).isActive = true
-       }
-   }
+    }
   ```
- ### Live Example:
- <table>
-  <tr>
-     <td>
-       <p>The ScreenTheme</p>
-       <img src = "https://user-images.githubusercontent.com/100690555/191365748-aea4cbc1-a6f2-4556-b99a-3a8d94c08a17.png"/>
-     </td>
-     <td>
-        <p>The CustomScheme</p> 
-        <img src = "https://user-images.githubusercontent.com/100690555/191365556-604700ef-7cb9-45c2-b638-18c3596e6783.png"/>
-     </td>
-  </tr>
-</table>
-
+ 
 </details>
 
 ## `AdmiralUI` components customization:
