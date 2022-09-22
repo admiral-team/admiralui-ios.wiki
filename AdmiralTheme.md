@@ -65,18 +65,7 @@ struct ContentView: View {
   ```
 **Here is an example of changing an app theme:**
 
-<table>
-  <tr>
-     <td>
-       <p>**The dark theme**</p>
-       <img src = "https://user-images.githubusercontent.com/100690555/190967125-648c1b35-8a18-4cca-8781-3f1817b0ec73.png"/>
-     </td>
-     <td>
-        <p>**The light theme**</p> 
-        <img src = "https://user-images.githubusercontent.com/100690555/190967159-8ceaed10-9bb8-413e-b1eb-e9d767089477.png"/>
-     </td>
-  </tr>
-</table>
+<img src="/Documentation/theme-change-example.gif?raw=true" align="middle">
 
 </details>
 <details>
