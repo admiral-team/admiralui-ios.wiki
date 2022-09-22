@@ -2,7 +2,7 @@
 
 Complex user interface element which contains checkbox, title label and transparent button with text.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191738194-816b831b-d2b9-4cce-853e-e8f346d4bb77.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191619479-6432c3bc-e9f7-493f-8dc1-9be1aaf2d215.svg"/>
 
 ***
 
