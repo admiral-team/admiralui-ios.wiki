@@ -77,7 +77,7 @@ struct ContentView: View {
     import AdmiralTheme
   ```
 
-  **2) Add `AnyAppThemable` Protocol to your `UIViewController` to update your view when app theme changes**
+  **2) Add `AnyAppThemable` Protocol to your `UIViewController` to observing app theme changing**
 
   Important to mention that `AppTheme` - is a container that has list of colors and fonts. 
  
