@@ -2,7 +2,7 @@
 
 A secondary control that executes your custom code in response to user additional interactions.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191618320-f57534e0-efad-4e07-a2d4-08785d197f99.svg"/>
 
 ***
 
