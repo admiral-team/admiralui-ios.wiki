@@ -18,7 +18,7 @@ A control that initiates an action.
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Two Title Button</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618632-676c3fd9-873b-4b05-a08e-db1a1ba41c3f.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191729532-087dc1a1-2aa6-4448-8ff3-4ffa6ea36e89.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">InfoAgreementView</a></p>
