@@ -78,7 +78,7 @@ struct ContentView: View {
     import AdmiralTheme
   ```
 
-  **2) Add `AnyAppThemable` Protocol to your `UIViewController` to observing app theme changing**
+  **2) Add `AnyAppThemable` protocol to your `UIViewController` for observing app theme changing**
 
   Important to mention that `AppTheme` - is a container that has list of colors and fonts. 
  
@@ -90,10 +90,10 @@ struct ContentView: View {
     class MainViewController: UIViewController, AnyAppThemable {}
   ```
 
-  **3) Call func `apply(theme: AppTheme)` **
-
-  There is two ways to add app theme observing:
-  - Call `apply(theme: AppTheme)` method and set the background color of view with current app theme.
+  **3) Add `apply(theme: AppTheme)` method to update the visual settings of your view when app theme change**
+  
+  Remember that there is two ways to update settings of your view when app theme changes:
+  - Call `apply(theme: AppTheme)` method which you should use if you want to update views settings through hierarchy.
   - Or call all `autoManage()` method in `viewDidLoad()`. This method subscribes all view hierarchy to observe theme changing. Be careful
 to use it because it may affect your performance.
 
@@ -104,29 +104,63 @@ to use it because it may affect your performance.
   }
   ```
 
-  **4) Add PrimaryButton from AdmiralUIKit and add it to the view.**
+  **4) Add the `CustomSwitch` component from `AdmiralUIKit` and update app theme when switcher flag `isOn` changes.**
   ```swift
-   let primaryButton: PrimaryButton = {
-     let button = PrimaryButton(frame: CGRect(x: 0, y: 0, width: 100, height: 50))
-     button.translatesAutoresizingMaskIntoConstraints = false
-     button.setTitle("Primary Button", for: .normal)
-     return button
-   }()
+  private lazy var switcher: CustomSwitch = {
+     let switcher = CustomSwitch()
+     switcher.isOn = false
+     switcher.translatesAutoresizingMaskIntoConstraints = false 
+     switcher.addTarget(self, action: #selector(changeSwitch(_:)), for: .valueChanged)
+     return switcher
+  }()
+
+  @objc private func changeSwitch(_ switchView: UISwitch) {
+     Appearance.shared.theme = switchView.isOn ? .light : .dark
+     apply(theme: Appearance.shared.theme)
+  }
   ```
-  
- ### Live Example:
- <table>
-  <tr>
-     <td>
-       <p>The dark theme</p>
-       <img src = "https://user-images.githubusercontent.com/100690555/191282817-186e6fbf-9f0f-4083-9987-b440632a3073.png"/>
-     </td>
-     <td>
-        <p>The light theme</p> 
-        <img src = "https://user-images.githubusercontent.com/100690555/191282840-bf7a7f97-9ed1-4b1a-a568-692bba198de1.png"/>
-     </td>
-  </tr>
-</table>
+
+  ### final code:
+  ```swift  
+  final class ViewController: UIViewController, AnyAppThemable {
+
+    private lazy var switcher: CustomSwitch = {
+        let switcher = CustomSwitch()
+        switcher.isOn = false
+        switcher.translatesAutoresizingMaskIntoConstraints = false
+        switcher.addTarget(self, action: #selector(changeSwitch(_:)), for: .valueChanged)
+        return switcher
+    }()
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        addSubViews()
+        setupContraints()
+    }
+
+    func apply(theme: AppTheme) {
+        view.backgroundColor = theme.colors.backgroundAdditionalOne.uiColor
+        switcher.apply(theme: theme)
+    }
+
+    private func addSubViews() {
+        view.addSubview(switcher)
+    }
+
+    private func setupContraints() {
+        switcher.centerYAnchor.constraint(equalTo: view.centerYAnchor).isActive = true
+        switcher.centerXAnchor.constraint(equalTo: view.centerXAnchor).isActive = true
+    }
+
+    @objc private func changeSwitch(_ switchView: UISwitch) {
+        Appearance.shared.theme = switchView.isOn ? .light : .dark
+        apply(theme: Appearance.shared.theme)
+    }
+  }
+  ```
+**Live example:**
+
+<img src="https://user-images.githubusercontent.com/100690555/191722177-e8fa0784-fe1e-4709-b00a-19aab0ade00b.gif" width = "400" height = "650" align="middle">
 </details>
 
 ## Customization of views by using `AdmiralTheme` mechanism:
