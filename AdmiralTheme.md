@@ -73,12 +73,12 @@ struct ContentView: View {
   <summary>UIKit</summary>
   
   ### 
-  **1. import `AdmiralTheme`**
+  **1. Import `AdmiralTheme`**
   ```swift
     import AdmiralTheme
   ```
 
-  **2) Add `AnyAppThemable` protocol to your `UIViewController` for observing app theme changing**
+  **2. Add `AnyAppThemable` protocol to your `UIViewController` for observing app theme changing**
 
   Important to mention that `AppTheme` - is a container that has list of colors and fonts. 
  
@@ -90,7 +90,7 @@ struct ContentView: View {
     class MainViewController: UIViewController, AnyAppThemable {}
   ```
 
-  **3) Add `apply(theme: AppTheme)` method to update the visual settings of your view when app theme change**
+  **3. Add `apply(theme: AppTheme)` method to update the visual settings of your view when app theme change**
   
   Remember that there is two ways to update settings of your view when app theme changes:
   - Call `apply(theme: AppTheme)` method which you should use if you want to update views settings through hierarchy.
