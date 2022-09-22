@@ -29,7 +29,7 @@ button.setImage(UIImage(), for: .highlighted)
 # Display loader in Button
 Configure you button to view that shows that a task is in progress.
 
-<img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191684653-603c4b99-82de-4aef-9cdc-440eec4cbb2e.svg"/>
+<img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191684895-161ba30a-b027-420a-a0cf-55104affdf4b.svg"/>
 
 ```
 let button = PrimaryButton()
