@@ -286,7 +286,7 @@ In this tutorial we explain how to set custom visual settings of the component.
   <summary>SwiftUI</summary>
   
   **1. Initialize the `CustomSwitchScheme`**
-  ### code:
+
   ```swift
   private var customSwitchScheme: CustomSwitchScheme {
      var scheme = CustomSwitchScheme(theme: .default)
@@ -305,7 +305,7 @@ In this tutorial we explain how to set custom visual settings of the component.
   ```
   
   **2. Add the `SchemeProvider` with custom `PrimaryButtonScheme` to the `PrimaryButtonStyle` initializer:**
-  ### code:
+
   ```swift
   Button(
     action: {},
