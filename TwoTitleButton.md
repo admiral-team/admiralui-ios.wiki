@@ -2,7 +2,7 @@
 
 A main control with left and right text that executes your custom code in response to user important interactions. 
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191736466-5016d9f3-efd1-4680-9c8b-3b70e81ad8a2.svg"/>
 
 ***
 
