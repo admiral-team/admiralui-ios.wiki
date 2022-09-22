@@ -2,7 +2,7 @@
 
 A transparent control with text that executes your custom code in response to user interactions.
 
-<img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618435-4dcd753e-2027-40e6-9963-7b1960ca7d09.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191618435-4dcd753e-2027-40e6-9963-7b1960ca7d09.svg"/>
 
 ***
 
@@ -29,7 +29,7 @@ button.setImage(UIImage(), for: .highlighted)
 # Display loader in Button
 Configure you button to view that shows that a task is in progress.
 
-<img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191677270-ecb68a04-81d2-4e92-8c58-707aaae737d5.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191677270-ecb68a04-81d2-4e92-8c58-707aaae737d5.svg"/>
 
 ```
 let button = GhostButton()
