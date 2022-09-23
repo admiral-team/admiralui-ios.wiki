@@ -208,7 +208,7 @@ Next, inside the body of the initializer, we put down the appropriate colors and
 
 **On the component side, we have a property that stores the `Scheme` through the `SchemeProvider`.**
 
-In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchScheme` and update it when `AppTheme` changes.
+In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchScheme` and update it when it's needed.
 
   ```swift
     public struct CustomSwitch: View {
@@ -227,7 +227,7 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
     }
   ```
  
- By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component settings when `AppTheme` changes.
+ By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component when `AppTheme` changes.
  
  But you can create your own `SchemeProvider` with custom `Scheme` and pass it in the initializer of the component. Read more about `SchemeProvider`.
  
@@ -249,7 +249,6 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
 <details>
   <summary>UIKit</summary>
   
-
   The mechanism of how `Schemes` interact with components in UIKit is not much different from SwiftUI.
   
   It is important to add that you can use your own colors and font when you create `Scheme` in SwiftUI or UIKit.
@@ -285,38 +284,50 @@ In this tutorial we explain how to set custom visual settings of the component.
 <details>
   <summary>SwiftUI</summary>
   
-  **1. Initialize the `CustomSwitchScheme`**
+  **1. Initialize the `CustomSwitchScheme` with needed colors and font:**
 
   ```swift
-  private var customSwitchScheme: CustomSwitchScheme {
-     var scheme = CustomSwitchScheme(theme: .default)
-     scheme.font = AFont(
-        name: "SFProDisplay-Medium",
-        family: "SF Pro Display",
-        size: 22.0,
-        weight: 500,
-        letterSpacing: 0.0,
-        textStyle: .title3
-     )
-     scheme.tintColor = AColor(color: .red)
-     scheme.textColor = AColor(color: .black)
-     return scheme
+   init() {
+        var scheme = CustomSwitchScheme(theme: .default)
+        scheme.font = AFont(
+           name: "SFProDisplay-Medium",
+           family: "SF Pro Display",
+           size: 22.0,
+           weight: 500,
+           letterSpacing: 0.0,
+           textStyle: .title3
+        )
+        scheme.tintColor = AColor(color: .red)
+        scheme.textColor = AColor(color: .black)
   }
   ```
   
-  **2. Add the `SchemeProvider` with custom `PrimaryButtonScheme` to the `PrimaryButtonStyle` initializer:**
+  **2. Initialize the `SchemeProvider` with custom `CustomSwitchScheme`**
+
+  `SchemeProvider` - the object whose task is to store the `CustomSwitchScheme` and update it when it's needed.
+  
+   By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component settings when `AppTheme` changes.
+ 
+ In this situation we don't want use default `AdmiralTheme` updating mechanism, we want to control an updating `CustomSwitch` whenever we want.
 
   ```swift
-  Button(
-    action: {},
-    label: { Text("some scheme")}
-  ).buttonStyle(
-    PrimaryButtonStyle(
-      isLoading: .constant(false),
-      sizeType: .medium,
-      schemeProvider: SchemeProvider<PrimaryButtonScheme>(scheme: buttonScheme)
-    )
-  )
+   
+   @ObservedObject private var schemeProvider: SchemeProvider<CustomSwitchScheme>  
+ 
+   init() {
+        var scheme = CustomSwitchScheme(theme: .default)
+        scheme.font = AFont(
+           name: "SFProDisplay-Medium",
+           family: "SF Pro Display",
+           size: 22.0,
+           weight: 500,
+           letterSpacing: 0.0,
+           textStyle: .title3
+        )
+        scheme.tintColor = AColor(color: .red)
+        scheme.textColor = AColor(color: .black)
+        schemeProvider = SchemeProvider<CustomSwitchScheme>(scheme: scheme)
+  }
   ```
 
  ### Live Example:
