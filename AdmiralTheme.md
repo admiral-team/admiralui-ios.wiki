@@ -509,8 +509,7 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 
 `AppTheme` - the container that has list of colors and fonts. 
 
-All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`.
-
+All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`. You can expand both by using mechanism of inheritance.
 
 By default `AdmiralTheme` support four system app themes:
 - `Dark`
@@ -518,14 +517,12 @@ By default `AdmiralTheme` support four system app themes:
 - `SMEDark`
 - `SMELight`
 
-But you can create your own theme or expand an existing theme. 
+But you can create your own theme or expand an existing theme. Use the inheritance mechanism to expand the functionality `AppTheme`.
 
-<details>
-  <summary>SwiftUI</summary>
-</details>
-<details>
-  <summary>UIKit</summary>
-</details>
+  ```swift
+  class CustomAppTheme: AppTheme {}
+  ```
+
 
 ## How to store custom `AppTheme`?
 <details>
