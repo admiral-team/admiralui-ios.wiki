@@ -507,7 +507,9 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 
 ## Creating and extending `AppTheme`:
 
-`AppTheme` - the container that has list of colors and fonts. All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`.
+`AppTheme` - the container that has list of colors and fonts. 
+
+All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`.
 
 
 By default `AdmiralTheme` support four system app themes:
