@@ -110,10 +110,10 @@ to use it because it may affect your performance.
   **4) Add the `UISwitch` and update app theme when switcher flag `isOn` changes.**
   ```swift
   private lazy var switcher: UISwitch = {
-        let switcher = UISwitch()
-        switcher.translatesAutoresizingMaskIntoConstraints = false
-        switcher.addTarget(self, action: #selector(self.changeSwitch), for: .valueChanged)
-        return switcher
+    let switcher = UISwitch()
+    switcher.translatesAutoresizingMaskIntoConstraints = false
+    switcher.addTarget(self, action: #selector(self.changeSwitch), for: .valueChanged)
+    return switcher
   }()
 
   @objc private func changeSwitch(_ switchView: UISwitch) {
