@@ -393,6 +393,55 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 </details>
 <details>
   <summary>UIKit</summary>
+
+  All components in `AdmiralUIKit` has public property of `Scheme` that contains visual settings of colors and fonts.
+ 
+  Lets look at example:
+  
+  ```swift
+  /// A control that offers a binary choice, such as On/Off.
+  open class CustomSwitch: UISwitch, AnyAppThemable {
+
+    // MARK: - Public Properties
+
+    public var scheme = CustomSwitchScheme() {
+        didSet { updateScheme() }
+    }
+  ...
+  ```
+
+  If you want to use your own colors and fonts to customize the `CustomSwitch`:
+
+  **1. Recreate the `CustomSwitchScheme` and set your own settings:**
+
+  ```swift
+  private var customSwitchScheme: CustomSwitchScheme {
+    var scheme = CustomSwitchScheme()
+    scheme.font = AFont(
+       name: "SFProDisplay-Medium",
+       family: "SF Pro Display",
+       size: 22.0,
+       weight: 500,
+       letterSpacing: 0.0,
+       textStyle: .title3
+    )
+    scheme.tintColor = AColor(color: .red)
+    scheme.textColor = AColor(color: .black)
+    return scheme
+  }
+  ```
+  
+  **2. Set property of scheme with customSwitchScheme in `CustomSwitch` component:**
+
+  ```swift
+  private lazy var switcher: CustomSwitch = {
+    let switcher = CustomSwitch()
+    switcher.scheme = customSwitchScheme
+    switcher.translatesAutoresizingMaskIntoConstraints = false
+    return switcher
+  }()
+  ```
+
 </details>
 
 ## How to create custom `AppTheme`?
