@@ -505,7 +505,18 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 
 </details>
 
-## How to create custom `AppTheme`?
+## Creating and extending `AppTheme`:
+
+`AppTheme` - the container that has list of colors and fonts. 
+
+By default `AdmiralTheme` support four system app themes:
+- `Dark`
+- `Light`
+- `SMEDark`
+- `SMELight`
+
+But you can create your own theme or expand an existing theme.
+
 <details>
   <summary>SwiftUI</summary>
 </details>
