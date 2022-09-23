@@ -2,7 +2,7 @@
 
 The appearance and behavior of a toggle.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/100690555/190433536-303a0bb4-646e-4d38-a8b0-0ac6f6616e2e.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191910261-8cbfcfd7-4d00-46e6-998d-44516ab3d274.svg"/>
 
 ***
 
