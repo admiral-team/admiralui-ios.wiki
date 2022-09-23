@@ -434,10 +434,9 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
   **2. Set property of scheme with customSwitchScheme in `CustomSwitch` component:**
 
   ```swift
-  private lazy var switcher: CustomSwitch = {
+  private var switcher: CustomSwitch = {
     let switcher = CustomSwitch()
     switcher.scheme = customSwitchScheme
-    switcher.translatesAutoresizingMaskIntoConstraints = false
     return switcher
   }()
   ```
