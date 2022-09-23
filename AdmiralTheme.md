@@ -227,7 +227,7 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
     }
   ```
  
- By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component when `AppTheme` changes.
+ By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component when `AppTheme` changes. This mechanism works because `AppThemeSchemeProvider` looks at theme change in `SwiftUIThemeManager`. Read more about `SwiftUIThemeManager`.
  
  But you can create your own `SchemeProvider` with custom `Scheme` and pass it in the initializer of the component. Read more about `SchemeProvider`.
  
@@ -306,7 +306,7 @@ In this tutorial we explain how to set custom visual settings of the component.
 
   `SchemeProvider` - the object whose task is to store the `CustomSwitchScheme` and update it when it's needed.
   
-   By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component settings when `AppTheme` changes. Read more about `AppThemeSchemeProvider`.
+   By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component settings when `AppTheme` changes. This mechanism works because `AppThemeSchemeProvider` looks at theme change in `SwiftUIThemeManager`. Read more about `AppThemeSchemeProvider`.
  
  In this situation we don't want use default `AdmiralTheme` updating mechanism, we want to control an updating of `CustomSwitch` whenever we want.
 
