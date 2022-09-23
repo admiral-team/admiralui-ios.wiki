@@ -337,6 +337,8 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 
  **3. Add `SchemeProvider` to the initializer of `CustomSwitch`:**
 
+ In any file you'd like to use `AdmiralSwiftUI` in, don't forget to import the framework with import `AdmiralSwiftUI`.
+
   ```swift
   var body: some View {
      ZStack {
@@ -412,7 +414,7 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 
   If you want to use your own colors and fonts to customize the `CustomSwitch`:
 
-  **1. Recreate the `CustomSwitchScheme` and set your own settings:**
+  **1. Recreate the `CustomSwitchScheme` and set your own colors and font:**
 
   ```swift
   private var customSwitchScheme: CustomSwitchScheme {
@@ -433,6 +435,8 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
   
   **2. Set property of scheme with customSwitchScheme in `CustomSwitch` component:**
 
+  In any file you'd like to use `AdmiralUIKit` in, don't forget to import the framework with import `AdmiralUIKit`.
+
   ```swift
   private var switcher: CustomSwitch = {
     let switcher = CustomSwitch()
@@ -440,6 +444,64 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
     return switcher
   }()
   ```
+  
+  **Final code:**
+
+  ```swift
+  import AdmiralUIKit
+  import AdmiralUIResources
+  import AdmiralTheme
+  import UIKit
+
+  final class ViewControllers: UIViewController, AnyAppThemable {
+
+    private var customSwitchScheme: CustomSwitchScheme {
+        var scheme = CustomSwitchScheme()
+        scheme.font = AFont(
+           name: "SFProDisplay-Medium",
+           family: "SF Pro Display",
+           size: 22.0,
+           weight: 500,
+           letterSpacing: 0.0,
+           textStyle: .title3
+        )
+        scheme.tintColor = AColor(color: .red)
+        scheme.textColor = AColor(color: .black)
+        return scheme
+    }
+
+    private lazy var switcher: CustomSwitch = {
+        let switcher = CustomSwitch()
+        switcher.scheme = customSwitchScheme
+        switcher.translatesAutoresizingMaskIntoConstraints = false
+        return switcher
+    }()
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        addSubViews()
+        setupContraints()
+    }
+
+    func apply(theme: AppTheme) {
+        switcher.apply(theme: theme)
+    }
+
+    private func addSubViews() {
+        view.addSubview(switcher)
+    }
+
+    private func setupContraints() {
+        switcher.centerYAnchor.constraint(equalTo: view.centerYAnchor).isActive = true
+        switcher.centerXAnchor.constraint(equalTo: view.centerXAnchor).isActive = true
+    }
+
+  }
+  ```
+  
+ ### Live example:
+ <img src="https://user-images.githubusercontent.com/100690555/191956657-d64a6521-598b-4149-9052-46bf97ff9785.gif" width = "400" height = "650" align="middle">
+  
 
 </details>
 
