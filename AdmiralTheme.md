@@ -527,7 +527,7 @@ But you can create your own theme or expand an existing theme. Use the inheritan
 
 `AppTheme` support `Codable` protocol, it means that you can store it as you wish.
 
-If you do not want to implement your theme save mechanism, then you can use [AppThemeUserDefaultsStorage](https://github.com/admiral-team/admiralui-ios/blob/develop/Source/AdmiralTheme/Classes/CoreFoundation/ThemeStorage/AppThemeStorage.swift)
+If you do not want to implement your theme save mechanism, then you can use [AppThemeUserDefaultsStorage](https://github.com/admiral-team/admiralui-ios/blob/develop/Source/AdmiralTheme/Classes/CoreFoundation/ThemeStorage/AppThemeStorage.swift) that allow you to save, remove and select themes.
 
 
 ## Glossary of terms:
