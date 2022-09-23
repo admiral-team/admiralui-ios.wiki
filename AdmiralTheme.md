@@ -306,9 +306,11 @@ In this tutorial we explain how to set custom visual settings of the component.
 
   `SchemeProvider` - the object whose task is to store the `CustomSwitchScheme` and update it when it's needed.
   
-   By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component settings when `AppTheme` changes.
+   By default we set the `SchemeProvider` as `AppThemeSchemeProvider` because we want to update our component settings when `AppTheme` changes. Read more about `AppThemeSchemeProvider`.
  
- In this situation we don't want use default `AdmiralTheme` updating mechanism, we want to control an updating `CustomSwitch` whenever we want.
+ In this situation we don't want use default `AdmiralTheme` updating mechanism, we want to control an updating of `CustomSwitch` whenever we want.
+
+ **So, lets create the property of `SchemeProvider` and pass the created `CustomSwitchScheme` to it:** 
 
   ```swift
    
@@ -327,6 +329,19 @@ In this tutorial we explain how to set custom visual settings of the component.
         scheme.tintColor = AColor(color: .red)
         scheme.textColor = AColor(color: .black)
         schemeProvider = SchemeProvider<CustomSwitchScheme>(scheme: scheme)
+  }
+  ```
+
+ **3. Add `SchemeProvider` to the initializer of `CustomSwitch`:**
+
+  ```swift
+  var body: some View {
+     ZStack {
+       CustomSwitch(
+          isOn: $switchMode,
+          schemeProvider: schemeProvider
+       )
+     }
   }
   ```
 
