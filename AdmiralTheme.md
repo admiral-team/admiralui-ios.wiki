@@ -29,17 +29,14 @@
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
 
-  **3. Add `CustomSwitch` component to the `body` and don't forget to import `AdmiralSwiftUI`. Then set the background color of view and set current theme when toggle state changes:**
+  **3. Add Toggle to the `body` and set the background color of view and set current theme when toggle state changes:**
   ```swift
-
-   @State private var switchMode = false
-
    var body: some View {
-       ZStack {
+        ZStack {
             manager.theme.colors.backgroundAdditionalOne.swiftUIColor
-            CustomSwitch(isOn: $switchMode)
-                .onChange(of: switchMode) { mode in
-                    manager.theme = mode ? .dark : .light
+            Toggle("", isOn: $switchMode)
+                .onChange(of: switchMode) { value in
+                    manager.theme = switchMode ? .dark : .light
                 }
         }
    }
@@ -47,11 +44,10 @@
 
   ### final code:
   ```swift
-import AdmiralTheme
-import AdmiralSwiftUI
-import SwiftUI
+  import AdmiralTheme
+  import SwiftUI
 
-struct ContentView: View {
+  struct ContentView: View {
 
     @ObservedObject private var manager = Appearance.shared.swiftuiThemeManager
     @State private var switchMode = false
@@ -59,9 +55,9 @@ struct ContentView: View {
     var body: some View {
         ZStack {
             manager.theme.colors.backgroundAdditionalOne.swiftUIColor
-            CustomSwitch(isOn: $switchMode)
-                .onChange(of: switchMode) { mode in
-                    manager.theme = mode ? .dark : .light
+            Toggle("", isOn: $switchMode)
+                .onChange(of: switchMode) { value in
+                    manager.theme = switchMode ? .dark : .light
                 }
         }
     }
