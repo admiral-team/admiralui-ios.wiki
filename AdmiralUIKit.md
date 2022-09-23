@@ -139,7 +139,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223308-7f000a2c-d23e-4f5d-9ec9-b01a618ebbb9.svg"/> 
          </td>
          <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">RadioButton</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/RadioButton">RadioButton</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433421-027ef262-3bf6-4912-b021-fe48d48ba0c8.svg"/>
         </td>
         <td align="center" valign="top">
