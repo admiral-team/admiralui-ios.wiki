@@ -107,14 +107,13 @@ to use it because it may affect your performance.
   }
   ```
 
-  **4) Add the `CustomSwitch` component from `AdmiralUIKit` and update app theme when switcher flag `isOn` changes.**
+  **4) Add the `UISwitch` and update app theme when switcher flag `isOn` changes.**
   ```swift
-  private lazy var switcher: CustomSwitch = {
-     let switcher = CustomSwitch()
-     switcher.isOn = false
-     switcher.translatesAutoresizingMaskIntoConstraints = false 
-     switcher.addTarget(self, action: #selector(changeSwitch(_:)), for: .valueChanged)
-     return switcher
+  private lazy var switcher: UISwitch = {
+        let switcher = UISwitch()
+        switcher.translatesAutoresizingMaskIntoConstraints = false
+        switcher.addTarget(self, action: #selector(self.changeSwitch), for: .valueChanged)
+        return switcher
   }()
 
   @objc private func changeSwitch(_ switchView: UISwitch) {
@@ -125,13 +124,12 @@ to use it because it may affect your performance.
 
   ### final code:
   ```swift  
-  final class ViewController: UIViewController, AnyAppThemable {
+  final class ViewControllers: UIViewController, AnyAppThemable {
 
-    private lazy var switcher: CustomSwitch = {
-        let switcher = CustomSwitch()
-        switcher.isOn = false
+    private lazy var switcher: UISwitch = {
+        let switcher = UISwitch()
         switcher.translatesAutoresizingMaskIntoConstraints = false
-        switcher.addTarget(self, action: #selector(changeSwitch(_:)), for: .valueChanged)
+        switcher.addTarget(self, action: #selector(self.changeSwitch), for: .valueChanged)
         return switcher
     }()
 
@@ -143,7 +141,6 @@ to use it because it may affect your performance.
 
     func apply(theme: AppTheme) {
         view.backgroundColor = theme.colors.backgroundAdditionalOne.uiColor
-        switcher.apply(theme: theme)
     }
 
     private func addSubViews() {
@@ -159,6 +156,7 @@ to use it because it may affect your performance.
         Appearance.shared.theme = switchView.isOn ? .light : .dark
         apply(theme: Appearance.shared.theme)
     }
+
   }
   ```
 **Live example:**
