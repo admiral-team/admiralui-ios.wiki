@@ -313,7 +313,6 @@ In this tutorial we explain how to set custom visual settings of the component.
  **So, lets create the property of `SchemeProvider` and pass the created `CustomSwitchScheme` to it:** 
 
   ```swift
-   
    @ObservedObject private var schemeProvider: SchemeProvider<CustomSwitchScheme>  
  
    init() {
@@ -345,19 +344,48 @@ In this tutorial we explain how to set custom visual settings of the component.
   }
   ```
 
- ### Live Example:
- <table>
-  <tr>
-     <td>
-       <p><strong>The original PrimaryButton</strong></p>
-       <img src = "https://user-images.githubusercontent.com/100690555/191356450-b3f30a49-3fe1-43f6-bfc0-769928cd4337.png"/>
-     </td>
-     <td>
-        <p><strong>The custom PrimaryButton</strong></p> 
-        <img src = "https://user-images.githubusercontent.com/100690555/191356533-361cc083-244c-4414-b510-67f3687fff16.png"/>
-     </td>
-  </tr>
-</table>
+  ### final code:
+  ```swift
+  import AdmiralTheme
+  import AdmiralSwiftUI
+  import AdmiralUIResources
+  import SwiftUI
+
+  struct ContentView: View {
+
+    @ObservedObject private var schemeProvider: SchemeProvider<CustomSwitchScheme>
+    @State private var switchMode = false
+
+    init() {
+        var scheme = CustomSwitchScheme(theme: .default)
+        scheme.font = AFont(
+           name: "SFProDisplay-Medium",
+           family: "SF Pro Display",
+           size: 22.0,
+           weight: 500,
+           letterSpacing: 0.0,
+           textStyle: .title3
+        )
+        scheme.tintColor = AColor(color: .red)
+        scheme.textColor = AColor(color: .black)
+        schemeProvider = SchemeProvider<CustomSwitchScheme>(scheme: scheme)
+    }
+
+    var body: some View {
+        ZStack {
+            CustomSwitch(
+                isOn: $switchMode,
+                schemeProvider: schemeProvider
+            )
+        }
+    }
+  }
+
+  ```
+
+ ### Live example:
+ <img src="https://user-images.githubusercontent.com/100690555/191956657-d64a6521-598b-4149-9052-46bf97ff9785.gif" width = "400" height = "650" align="middle">
+
 </details>
 <details>
   <summary>UIKit</summary>
