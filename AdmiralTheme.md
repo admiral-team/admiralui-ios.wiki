@@ -124,7 +124,7 @@ to use it because it may affect your performance.
 
   ### final code:
   ```swift  
-  final class ViewControllers: UIViewController, AnyAppThemable {
+  final class ViewController: UIViewController, AnyAppThemable {
 
     private lazy var switcher: UISwitch = {
         let switcher = UISwitch()
