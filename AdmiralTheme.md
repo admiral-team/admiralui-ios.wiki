@@ -504,6 +504,11 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 `AppTheme` - the container that has list of colors and fonts. 
 
 All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`. You can expand both by using mechanism of inheritance.
+  
+  ```swift
+  class CustomColorPalette: ColorPalette {}
+  class CustomFontPalette: FontPalette {}  
+  ```
 
 By default `AdmiralTheme` support four system app themes:
 - `Dark`
