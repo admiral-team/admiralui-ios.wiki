@@ -97,8 +97,8 @@
   
   Remember that there is two ways to update settings of your view when app theme changes:
   - Call `apply(theme: AppTheme)` method which you should use if you want to update views settings through hierarchy.
-  - Or call all `autoManage()` method in `viewDidLoad()`. This method subscribes all view hierarchy to observe theme changing. Be careful
-to use it because it may affect your performance.
+  - Or call all `autoManage()` method in `viewDidLoad()`. This method subscribes all view hierarchy to observe theme changing. Be careful to use it because it may affect your performance.
+
 
   ```swift
   func apply(theme: AppTheme) {
@@ -543,8 +543,24 @@ If you do not want to implement your theme save mechanism, then you can use [App
 * `AFont` - the public class that present a font with options like name, family, size, letterSpacing and textStyle. 
 * `AColor` - the public struct that present a color with available information to use it in `AdmiralSwiftUI` or `AdmiralUIKit`
 
+Here is the struct of. theming mechanism in `AdmiralTheme`:
 
-All components in `AdmiralUI` have default scheme(_class_ or _struct_) that control visual parameters of view. <br>
-Every scheme conform to `AppThemeScheme` _protocol_ that used in `ThemeProviders` which controls resetting a scheme when application calling a theme change. <br>
+```mermaid
+graph TD;
+    Component --> Scheme;
+    Scheme --> AppTheme;
+    AppTheme -->ColorPalette;
+    ColorPalette --> AColor;
+    FontPalette --> AFont;
+    AppTheme --> Scheme;
+    Scheme --> Component;
+    AppTheme -->FontPalette;
+
+    Appearance --> SwiftUIThemeManager;
+    SchemeProvider --> SwiftUIThemeManager;
+    SwiftUIThemeManager --> AppTheme;
+  
+    
+```
 
 
