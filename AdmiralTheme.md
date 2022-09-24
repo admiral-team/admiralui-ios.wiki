@@ -548,7 +548,6 @@ If you do not want to implement your theme save mechanism, then you can use [App
 
   ```mermaid
   graph TD;
-      Component --> Scheme; 
       Component --> SchemeProvider;
       SchemeProvider --> Component;
       SchemeProvider --> Scheme;
