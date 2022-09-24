@@ -543,42 +543,45 @@ If you do not want to implement your theme save mechanism, then you can use [App
 * `AFont` - the public class that present a font with options like name, family, size, letterSpacing and textStyle. 
 * `AColor` - the public struct that present a color with available information to use it in `AdmiralSwiftUI` or `AdmiralUIKit`
 
-**The struct of `SwiftUI` theming mechanism in `AdmiralTheme`:**
+<details>
+<summary>The struct of UIKit theming mechanism in AdmiralTheme:</summary>
 
-```mermaid
-graph TD;
-    Component --> Scheme; 
-    Component --> SchemeProvider;
-    SchemeProvider --> Component;
-    SchemeProvider --> Scheme;
-    Scheme --> AppTheme;
-    AppTheme -->ColorPalette;
-    ColorPalette --> AColor;
-    FontPalette --> AFont;
-    AppTheme -->FontPalette;
+  ```mermaid
+  graph TD;
+      Component --> Scheme; 
+      Component --> SchemeProvider;
+      SchemeProvider --> Component;
+      SchemeProvider --> Scheme;
+      Scheme --> AppTheme;
+      AppTheme -->ColorPalette;
+      ColorPalette --> AColor;
+      FontPalette --> AFont;
+      AppTheme -->FontPalette;
 
-    Appearance --> SwiftUIThemeManager;
-    SchemeProvider --> SwiftUIThemeManager;
-    SwiftUIThemeManager --> AppTheme;
+      Appearance --> SwiftUIThemeManager;
+      SchemeProvider --> SwiftUIThemeManager;
+      SwiftUIThemeManager --> AppTheme;
   
-```
+  ```
+</details>
 
-**The struct of `UIKit` theming mechanism in `AdmiralTheme`:**
+<details>
+  <summary>The struct of UIKit theming mechanism in AdmiralTheme:</summary>
 
-```mermaid
-graph TD;
-    Component --> AnyAppThemable;
-    AnyAppThemable --> Component;
-    Component --> Scheme; 
-    Scheme --> AppTheme;
-    AppTheme -->ColorPalette;
-    ColorPalette --> AColor;
-    FontPalette --> AFont;
-    AppTheme -->FontPalette;
-    AnyAppThemable --> UIKitThemeManager;
-    UIKitThemeManager --> AnyAppThemable;
-
-    Appearance --> UIKitThemeManager;
-    UIKitThemeManager --> AppTheme;
-```
-
+  ```mermaid
+   graph TD;
+      Component --> AnyAppThemable;
+      AnyAppThemable --> Component;
+      Component --> Scheme; 
+      Scheme --> AppTheme;
+      AppTheme -->ColorPalette;
+      ColorPalette --> AColor;
+      FontPalette --> AFont;
+      AppTheme -->FontPalette;
+      AnyAppThemable --> UIKitThemeManager;
+      UIKitThemeManager --> AnyAppThemable;
+ 
+      Appearance --> UIKitThemeManager;
+      UIKitThemeManager --> AppTheme;
+   ```
+</details>
