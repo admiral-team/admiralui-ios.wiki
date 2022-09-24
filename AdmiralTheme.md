@@ -29,7 +29,7 @@
     @ObservedObject private var themeManager = Appearance.shared.swiftuiThemeManager
   ```
 
-  **3. Add Toggle to the `body` and set the background color of view and set current theme when toggle state changes:**
+  **3. Add Toggle to the `body` and set the background color of view. Then set current theme when toggle state changes:**
   ```swift
    var body: some View {
         ZStack {
