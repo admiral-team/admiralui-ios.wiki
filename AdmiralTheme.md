@@ -557,7 +557,9 @@ graph TD;
     AppTheme -->FontPalette;
 
     Appearance --> SwiftUIThemeManager;
+    Appearance --> UIKitThemeManager;
     SchemeProvider --> SwiftUIThemeManager;
+    UIKitThemeManager --> AppTheme;
     SwiftUIThemeManager --> AppTheme;
   
     
