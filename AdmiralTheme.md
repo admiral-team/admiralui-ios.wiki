@@ -543,30 +543,24 @@ If you do not want to implement your theme save mechanism, then you can use [App
 * `AFont` - the public class that present a font with options like name, family, size, letterSpacing and textStyle. 
 * `AColor` - the public struct that present a color with available information to use it in `AdmiralSwiftUI` or `AdmiralUIKit`
 
-Here is the struct of. theming mechanism in `AdmiralTheme`:
+Here is the struct of `SwiftUI` theming mechanism in `AdmiralTheme`:
 
 ```mermaid
 graph TD;
-    Component --> AnyAppThemable;
     Component --> Scheme; 
     Component --> SchemeProvider;
     SchemeProvider --> Component;
+    SchemeProvider --> Scheme;
     Scheme --> AppTheme;
     AppTheme -->ColorPalette;
     ColorPalette --> AColor;
     FontPalette --> AFont;
-    AppTheme --> Scheme;
-    Scheme --> Component;
     AppTheme -->FontPalette;
 
     Appearance --> SwiftUIThemeManager;
-    Appearance --> UIKitThemeManager;
     SchemeProvider --> SwiftUIThemeManager;
-    UIKitThemeManager --> AppTheme;
     SwiftUIThemeManager --> AppTheme;
-    AnyAppThemable --> UIKitThemeManager;
   
-    
 ```
 
 
