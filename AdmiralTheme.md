@@ -547,7 +547,10 @@ Here is the struct of. theming mechanism in `AdmiralTheme`:
 
 ```mermaid
 graph TD;
-    Component --> Scheme;
+    Component --> AnyAppThemable;
+    Component --> Scheme; 
+    Component --> SchemeProvider;
+    SchemeProvider --> Component;
     Scheme --> AppTheme;
     AppTheme -->ColorPalette;
     ColorPalette --> AColor;
@@ -561,6 +564,7 @@ graph TD;
     SchemeProvider --> SwiftUIThemeManager;
     UIKitThemeManager --> AppTheme;
     SwiftUIThemeManager --> AppTheme;
+    AnyAppThemable --> UIKitThemeManager;
   
     
 ```
