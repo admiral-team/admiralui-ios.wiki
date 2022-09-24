@@ -544,7 +544,7 @@ If you do not want to implement your theme save mechanism, then you can use [App
 * `AColor` - the public struct that present a color with available information to use it in `AdmiralSwiftUI` or `AdmiralUIKit`
 
 <details>
-<summary>The struct of UIKit theming mechanism in AdmiralTheme:</summary>
+<summary>The struct of SwiftUI theming mechanism in AdmiralTheme:</summary>
 
   ```mermaid
   graph TD;
