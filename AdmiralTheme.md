@@ -14,8 +14,6 @@
 <details>
   <summary>SwiftUI</summary>
 
-  Here we will show you how to enable and modify themes and which theme update mechanisms can be used.
-
   ###
   **1. Import `AdmiralTheme`**
   
