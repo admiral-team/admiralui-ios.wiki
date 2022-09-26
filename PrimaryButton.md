@@ -1,39 +1,30 @@
 ## Class 
 
-A main control that executes your custom code in response to user important interactions. 
+Visual elements that convey a specific action or intention in response to user interactions.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/192235436-5bde7fd0-b6be-471e-afa8-b77afd26c423.svg"/>
 
 ***
 
 # Declaration
 
 ```
-open class PrimaryButton: CustomButton, AnyAppThemable, AccessibilitySupport
+open class PrimaryLinkControl: BaseLinkControl
 ```
 
 # Overview
 
-Primary Button is main type button. It serves for presentation important actions. This type of button is brightly then other buttons. It is advisable to use one such button on the screen.
+Component сan be used to show hyperlinks in user interface.
 
-# Configure a Primary Button
-Configuration a Primary button the similar UIButton.
-
-```
-let button = PrimaryButton()
-button.setTitle("Text", for: .normal)
-button.setImage(UIImage(), for: .normal)
-button.setImage(UIImage(), for: .highlighted)
-```
-
-# Display loader in Button
-Configure you button to view that shows that a task is in progress.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191684895-161ba30a-b027-420a-a0cf-55104affdf4b.svg"/>
+# Configure a Primary Link Control
+Configuration a Primary Link Control the similar UIControl. Optional you may set font style, leading and trailing image.
 
 ```
-let button = PrimaryButton()
-button.isLoading = true
+let link = PrimaryLinkControl()
+link.style = .none
+link.fontStyle = .body
+link.trailingView = UIImageView(image: UIImage())
+link.title = "Link"
 ```
 
 ## Contribution
