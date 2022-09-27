@@ -1,5 +1,6 @@
-# AdmiralUIResources
-Библиотека ресурсов состоящая из наборов шрифтов - FontPalette, цветов - ColorPalette и изображений - Assets, Symbols. Библиотека используется как часть библиотек AdmiralUIKit и AdmiralSwiftUI.
+# Overview
+A set of icons and fonts used in the AdmiralUIKit and AdmiralSwiftUI libraries. 
+You can also use the AdmiralUIResources library separately in your project.
 
 ## FontPalette
 Набор шрифтов для компонентов библиотек AdmiralUIKit и AdmiralSwiftUI.
