@@ -2,8 +2,17 @@
 A set of icons and fonts used in the AdmiralUIKit and AdmiralSwiftUI libraries. 
 You can also use the AdmiralUIResources library separately in your project.
 
-## FontPalette
-Набор шрифтов для компонентов библиотек AdmiralUIKit и AdmiralSwiftUI.
+## Font
+AdmiralUIResources uses the San Francisco Font
+You can read more about it on the website https://developer.apple.com/fonts
+
+Before using the library fonts, you need to register the fonts in the AppDelegate class in the didFinishLaunchingWithOptions function.
+### Example:
+<img width="1153" alt="Снимок экрана 2022-09-23 в 18 11 18" src="https://user-images.githubusercontent.com/66259778/192610863-1d8a3c5c-8397-43cf-8162-be8b8dd8f810.png">
+
+For the convenience of using font styles, access is implemented through the public enum FontFamily
+### Example:
+<img width="1165" alt="Снимок экрана 2022-09-27 в 21 29 57" src="https://user-images.githubusercontent.com/66259778/192611141-51b4accd-71c0-4978-a3f0-0c67a789829a.png">
 
 ### AFont
 Базовый класс шрифта. Публичные параметры доступные для инициализации показаны на скриншоте ниже:
