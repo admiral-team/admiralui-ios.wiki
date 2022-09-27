@@ -15,9 +15,7 @@ For the convenience of using font styles, access is implemented through the publ
 <img width="1165" alt="Снимок экрана 2022-09-27 в 21 29 57" src="https://user-images.githubusercontent.com/66259778/192611141-51b4accd-71c0-4978-a3f0-0c67a789829a.png">
 
 ### Example of using fonts for UIKit
-<img width="429" alt="Снимок экрана 2022-09-27 в 21 41 18" src="https://user-images.githubusercontent.com/66259778/192611755-0ccd28de-82e3-4b35-a0a2-8b9da9c26b70.png">
-
-<img width="341" alt="Снимок экрана 2022-09-27 в 22 03 06" src="https://user-images.githubusercontent.com/66259778/192613548-b548f6f8-e888-4172-a56d-2aeb361341a3.png">
+<img width="1734" alt="Снимок экрана 2022-09-27 в 22 30 58" src="https://user-images.githubusercontent.com/66259778/192618617-80c3d619-bc18-443a-a68d-232e39bd43c5.png">
 
 ### Example of using fonts for SwiftUI
 
