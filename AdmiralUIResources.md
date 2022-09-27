@@ -19,7 +19,9 @@ For the convenience of using font styles, access is implemented through the publ
 
 <img width="341" alt="Снимок экрана 2022-09-27 в 22 03 06" src="https://user-images.githubusercontent.com/66259778/192613548-b548f6f8-e888-4172-a56d-2aeb361341a3.png">
 
+### Example of using fonts for SwiftUI
 
+<img width="1108" alt="Снимок экрана 2022-09-27 в 22 26 02" src="https://user-images.githubusercontent.com/66259778/192617780-482fc708-d7e8-4bc8-89e3-93ef2f4545f9.png">
 
 
 ## Asset
