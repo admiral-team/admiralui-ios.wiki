@@ -1,8 +1,9 @@
 ## Class 
 
 A control that offers a binary choice, such as on/off.
+![On=Yes, Disabled=No]()
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191497614-b07831d3-2a24-4d5f-a3b5-3b9c142226c4.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/192459922-9a11006a-52c8-4efc-aec8-a61fe099adda.svg"/>
 
 ***
 
