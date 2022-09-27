@@ -14,7 +14,7 @@ public struct ActionBarView: View
 
 # Overview
 
-The component exists in various forms, and depending on the purpose, one or another option is used.
+The component exists in various forms, and depending on the purpose, one or another option is used. You create a `ActionBarView` by providing an `actions` and `style`
 
 There is two available styles for ActionBarView:
 
@@ -27,7 +27,7 @@ There is two available styles for ActionBarView:
 
 <img src="https://user-images.githubusercontent.com/100690555/192498920-4f05ab43-2f4c-481b-889a-6c5900de7a2f.svg"/>
 
-# Configure a ActionBarView - Default
+# Configure a `ActionBarView` - Default
 
 ```
 let actions = [
@@ -47,7 +47,7 @@ let actions = [
 ActionBarView(actions: actions, style: .default)
 ```
 
-# Configure a ActionBarView - Secondary
+# Configure a `ActionBarView` - Secondary
 
 ```
 let actions = [
