@@ -17,7 +17,8 @@ For the convenience of using font styles, access is implemented through the publ
 ### Example of using fonts for UIKit
 <img width="429" alt="Снимок экрана 2022-09-27 в 21 41 18" src="https://user-images.githubusercontent.com/66259778/192611755-0ccd28de-82e3-4b35-a0a2-8b9da9c26b70.png">
 
-![Simulator Screen Shot - iPhone 8 - 2022-09-27 at 21 56 58](https://user-images.githubusercontent.com/66259778/192612472-1e0bc015-30e9-4197-b83d-215867b975a5.png)
+<img width="341" alt="Снимок экрана 2022-09-27 в 22 03 06" src="https://user-images.githubusercontent.com/66259778/192613548-b548f6f8-e888-4172-a56d-2aeb361341a3.png">
+
 
 
 
