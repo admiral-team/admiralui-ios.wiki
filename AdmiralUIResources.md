@@ -95,6 +95,8 @@ class ViewController: UIViewController {
     
 }
 ```
+<img width="420" alt="Снимок экрана 2022-09-28 в 21 09 11" src="https://user-images.githubusercontent.com/66259778/192856891-b85dc2cb-0252-4f33-b56f-0fcf98169ed6.png">
+
 ### Example of using Symbols in SwiftUI
 ```
 struct ContentView: View {
@@ -109,3 +111,4 @@ struct ContentView: View {
     }
 }
 ```
+<img width="301" alt="Снимок экрана 2022-09-28 в 21 09 36" src="https://user-images.githubusercontent.com/66259778/192856958-3b52e2ac-e166-4f4b-845d-eb2681d6b254.png">
