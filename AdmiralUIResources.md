@@ -31,20 +31,20 @@ All icons are presented in two types Outline and Solid
 Images are divided into thematic sections:
 <img width="226" alt="Снимок экрана 2022-09-28 в 17 04 19" src="https://user-images.githubusercontent.com/66259778/192800018-98977851-b057-41df-893f-b7696bb419e2.png">
 
-System Icons: A set of icons that are used to indicate basic actions, such as editing, deleting, personal account, navigation interface elements and more.
+**System Icons:** A set of icons that are used to indicate basic actions, such as editing, deleting, personal account, navigation interface elements and more.
 
-Service Icons: A set of icons that are used to indicate statuses, informers, signs.
+**Service Icons:** A set of icons that are used to indicate statuses, informers, signs.
 
-Category Icons: A set of icons that are used to denote various categories often encountered when working with online services, such as ATMs, pfms, graphic signs and more.
+**Category Icons:** A set of icons that are used to denote various categories often encountered when working with online services, such as ATMs, PFMs, graphic signs and more.
 
-Documents Icons: A set of icons that are used to indicate different types of documents, document formats and signatures.
+**Documents Icons:** A set of icons that are used to indicate different types of documents, document formats and signatures.
 
-Security Icons: A set of icons that are used to indicate data security elements, such as PIN codes, passwords and keys.
+**Security Icons:** A set of icons that are used to indicate data security elements, such as PIN codes, passwords and keys.
 
-Finance Icons: A set of icons that are used to indicate currencies, accounts, bank cards.
+**Finance Icons:** A set of icons that are used to indicate currencies, accounts, bank cards.
 
-Communication Icons: A set of icons that are used to indicate communication elements.
+**Communication Icons:** A set of icons that are used to indicate communication elements.
 
-Location Icons: A set of icons that are used to indicate locations, maps, and addresses.
+**Location Icons:** A set of icons that are used to indicate locations, maps, and addresses.
 
-Redact Icons: A set of icons that are used to designate editing tools for documents, texts and tables.
+**Redact Icons:** A set of icons that are used to designate editing tools for documents, texts and tables.
