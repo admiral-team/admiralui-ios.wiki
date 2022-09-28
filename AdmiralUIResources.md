@@ -37,9 +37,15 @@ class ViewController: UIViewController {
 <img width="401" alt="Снимок экрана 2022-09-28 в 21 03 26" src="https://user-images.githubusercontent.com/66259778/192855823-7442042c-b60a-4c12-8f84-8fb9a00be73d.png">
 
 ### Example of using Fonts for SwiftUI
-
-<img width="1108" alt="Снимок экрана 2022-09-27 в 22 26 02" src="https://user-images.githubusercontent.com/66259778/192617780-482fc708-d7e8-4bc8-89e3-93ef2f4545f9.png">
-
+```
+struct ContentView: View {
+    var body: some View {
+        Text("Hello, world!")
+           .font(SwiftUI.Font(AdmiralUIResources.FontFamily.SFProText.medium.font(size: 26)))
+    }
+}
+```
+<img width="310" alt="Снимок экрана 2022-09-28 в 21 05 44" src="https://user-images.githubusercontent.com/66259778/192856264-e5d01a95-378e-4c5a-95af-cad7a462cf9f.png">
 
 # Asset & Symbols
 There are two types of images in the AdmiralUIResources library: Images and Symbols
