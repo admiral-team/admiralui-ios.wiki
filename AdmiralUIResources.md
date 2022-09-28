@@ -78,7 +78,34 @@ For the convenience of using Asset & Symbols, access is implemented through the 
 The enum is generated using SwiftGen. Learn more https://github.com/SwiftGen/SwiftGen
 
 ### Example of using Images in UIKit
-<img width="1208" alt="Снимок экрана 2022-09-28 в 16 19 43" src="https://user-images.githubusercontent.com/66259778/192814975-ab5f4b32-7fcc-450d-8cd3-64f67a654870.png">
+```
+import UIKit
+import AdmiralUIResources
 
+class ViewController: UIViewController {
+
+    @IBOutlet weak var lable: UILabel!
+    @IBOutlet weak var icon: UIImageView!
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        lable.font = AdmiralUIResources.FontFamily.SFProText.medium.font(size: 26)
+        icon.image = AdmiralUIResources.Asset.Service.Outline.checkOutline.image
+    }
+    
+}
+```
 ### Example of using Symbols in SwiftUI
-<img width="1106" alt="Снимок экрана 2022-09-28 в 16 48 58" src="https://user-images.githubusercontent.com/66259778/192815157-5cd58e4e-571d-4409-ba5f-c54359c351ca.png">
+```
+struct ContentView: View {
+    var body: some View {
+        HStack {
+            Text("Hello, world!")
+                .font(SwiftUI.Font(AdmiralUIResources.FontFamily.SFProText.medium.font(size: 26)))
+            AdmiralUIResources.AssetSymbol.Service.Outline.check.image
+                .font(.system(size: 22))
+                .foregroundColor(.blue)
+        }
+    }
+}
+```
