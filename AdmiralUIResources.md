@@ -14,14 +14,26 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
         return true
     }
 ```
-<img width="1153" alt="Снимок экрана 2022-09-23 в 18 11 18" src="https://user-images.githubusercontent.com/66259778/192610863-1d8a3c5c-8397-43cf-8162-be8b8dd8f810.png">
 
 For the convenience of using font styles, access is implemented through the public enum FontFamily
-### Example:
-<img width="1165" alt="Снимок экрана 2022-09-27 в 21 29 57" src="https://user-images.githubusercontent.com/66259778/192611141-51b4accd-71c0-4978-a3f0-0c67a789829a.png">
 
 ### Example of using Fonts for UIKit
-<img width="1734" alt="Снимок экрана 2022-09-27 в 22 30 58" src="https://user-images.githubusercontent.com/66259778/192618617-80c3d619-bc18-443a-a68d-232e39bd43c5.png">
+```
+import UIKit
+import AdmiralUIResources
+
+class ViewController: UIViewController {
+
+    @IBOutlet weak var lable: UILabel!
+    @IBOutlet weak var icon: UIImageView!
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        lable.font = AdmiralUIResources.FontFamily.SFProText.medium.font(size: 26)
+        icon.image = AdmiralUIResources.Asset.Service.Outline.checkOutline.image
+    }
+}
+```
 
 ### Example of using Fonts for SwiftUI
 
