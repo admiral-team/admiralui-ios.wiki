@@ -22,7 +22,7 @@ For the convenience of using font styles, access is implemented through the publ
 <img width="1108" alt="Снимок экрана 2022-09-27 в 22 26 02" src="https://user-images.githubusercontent.com/66259778/192617780-482fc708-d7e8-4bc8-89e3-93ef2f4545f9.png">
 
 
-## Asset & Symbols
+# Asset & Symbols
 There are two types of images in the AdmiralUIResources library: Images and Symbols
 Images - standard sets of icon images in pdf format
 Symbols - icons of the SFSymbols format, can be integrated into the San Francisco Font. The image depends on the font size and font style.
@@ -48,3 +48,6 @@ Images are divided into thematic sections:
 **Location Icons:** A set of icons that are used to indicate locations, maps, and addresses.
 
 **Redact Icons:** A set of icons that are used to designate editing tools for documents, texts and tables.
+
+For ease of access to icons, it is implemented through enum Assets and enum As set Symbol. 
+The enum is generated using SwiftGen. Learn more https://github.com/SwiftGen/SwiftGen
