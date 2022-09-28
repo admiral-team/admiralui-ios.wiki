@@ -9,6 +9,10 @@ You can read more about it on the website https://developer.apple.com/fonts
 Before using the library fonts, you need to register the fonts in the AppDelegate class in the didFinishLaunchingWithOptions function.
 ### Example:
 <img width="1153" alt="Снимок экрана 2022-09-23 в 18 11 18" src="https://user-images.githubusercontent.com/66259778/192610863-1d8a3c5c-8397-43cf-8162-be8b8dd8f810.png">
+`    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        FontFamily.registerAllCustomFonts()
+        return true
+    }`
 
 For the convenience of using font styles, access is implemented through the public enum FontFamily
 ### Example:
