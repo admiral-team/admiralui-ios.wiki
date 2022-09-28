@@ -22,19 +22,11 @@ For the convenience of using font styles, access is implemented through the publ
 <img width="1108" alt="Снимок экрана 2022-09-27 в 22 26 02" src="https://user-images.githubusercontent.com/66259778/192617780-482fc708-d7e8-4bc8-89e3-93ef2f4545f9.png">
 
 
-## Asset
-Enum содержащий наборы картинок по категориям: Category, Communication, Documents, Finance, Location, Redact, Security, Service, System
-<br>
-Каждая картинка представлена в двух видах: Outline и Solid
-<br>
-Пример создания изображения из Assets для UIKit и SwiftUI
-<img width="536" alt="Снимок экрана 2022-08-23 в 15 28 29" src="https://user-images.githubusercontent.com/66259778/186159687-3baff232-61a6-4333-a155-9a4919dd9cf3.png">
-<img width="457" alt="Снимок экрана 2022-08-23 в 15 35 58" src="https://user-images.githubusercontent.com/66259778/186159746-61fdc567-5389-44fd-bde3-7fc742067041.png">
+## Asset & Symbols
+There are two types of images in the AdmiralUIResources library: Images and Symbols
+Images - standard sets of icon images in pdf format
+Symbols - icons of the SFSymbols format, can be integrated into the San Francisco Font. The image depends on the font size and font style.
 
-## AssetSymbol
-Enum содержащий наборы символов по категориям: System, Service, Security, Location, Finance, Documents, Communication, Category
-<br>
-Каждая картинка представлена в двух видах: Outline и Solid
-<br>
-Пример создания изображения из Assets для SwiftUI
-<img width="362" alt="Снимок экрана 2022-08-23 в 15 42 07" src="https://user-images.githubusercontent.com/66259778/186160781-e45861bc-277a-4f0a-9f32-9f3e567046b3.png">
+All icons are presented in two types Outline and Solid
+Images are divided into thematic sections:
+<img width="226" alt="Снимок экрана 2022-09-28 в 17 04 19" src="https://user-images.githubusercontent.com/66259778/192800018-98977851-b057-41df-893f-b7696bb419e2.png">
