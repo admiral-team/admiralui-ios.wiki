@@ -49,5 +49,11 @@ Images are divided into thematic sections:
 
 **Redact Icons:** A set of icons that are used to designate editing tools for documents, texts and tables.
 
-For ease of access to icons, it is implemented through enum Assets and enum As set Symbol. 
+For the convenience of using Asset & Symbols, access is implemented through the public enum Assets and enum AssetSymbol. 
 The enum is generated using SwiftGen. Learn more https://github.com/SwiftGen/SwiftGen
+
+### Example of using Images in UIKit
+<img width="1208" alt="Снимок экрана 2022-09-28 в 16 19 43" src="https://user-images.githubusercontent.com/66259778/192814975-ab5f4b32-7fcc-450d-8cd3-64f67a654870.png">
+
+### Example of using Symbols in SwiftUI
+<img width="1106" alt="Снимок экрана 2022-09-28 в 16 48 58" src="https://user-images.githubusercontent.com/66259778/192815157-5cd58e4e-571d-4409-ba5f-c54359c351ca.png">
