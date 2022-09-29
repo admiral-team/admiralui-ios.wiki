@@ -37,7 +37,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435516-be1923e0-2327-4346-9f2d-b45fd8fee2da.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Buttons-Menu">Buttons</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Buttons-SwiftUI">Buttons</a></p>
             <br/>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190205993-e9e0da2c-17fb-4841-8e09-ab94e926b527.svg"/>           
         </td>
