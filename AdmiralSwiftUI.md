@@ -16,7 +16,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190437206-b13ee818-bd2e-47da-9427-1ebe9523e008.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Badge</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Badge-SwiftUI">Badge</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431651-f083457c-0b6b-4bf6-94c9-82a29139b8a2.svg"/>
         </td>
         <td align="center" valign="top">
