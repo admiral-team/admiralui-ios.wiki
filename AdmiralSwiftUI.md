@@ -109,7 +109,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190220586-a722bad1-e871-4634-b4ce-0d81a3fd6a52.svg"/> 
          </td>
          <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Logo Tab</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/LogoTab-SwiftUI">Logo Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433921-61a39b8c-88b4-4688-9960-96b7deac8acd.svg"/>
         </td>
         <td height = "140" align="center" valign="top">
