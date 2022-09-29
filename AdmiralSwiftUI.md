@@ -12,7 +12,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428471-99ed3210-f3f2-4f9a-bb79-8c78aab9b9f7.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Alert & Onboarding</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Alert-&-Onboarding-SwiftUI">Alert & Onboarding</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190437206-b13ee818-bd2e-47da-9427-1ebe9523e008.svg"/>
         </td>
         <td align="center" valign="top">
