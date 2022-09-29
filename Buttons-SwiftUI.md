@@ -23,7 +23,7 @@ A control that initiates an action.
     </tr>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TwoTitleGhostButton">Two Title Ghost Button</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TwoTitleGhostButton-SwiftUI">Two Title Ghost Button</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/191618632-676c3fd9-873b-4b05-a08e-db1a1ba41c3f.svg"/>
         </td>
         <td align="center" valign="top">
