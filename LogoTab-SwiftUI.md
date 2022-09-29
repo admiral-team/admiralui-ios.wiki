@@ -20,7 +20,7 @@ The component is used to switch between multiple tabs. The library is presented 
 
 ```
 StandardTab(
-     images: [Image("YourImage_1"), "Image("YourImage_2")"],
+     images: [Image("YourImage_1"), Image("YourImage_2")],
      selection: .constant(1)
 )
 ```
