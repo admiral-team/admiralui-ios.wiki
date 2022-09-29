@@ -21,7 +21,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431651-f083457c-0b6b-4bf6-94c9-82a29139b8a2.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Big informers</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Big-Infromers-SwiftUI">Big informers</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226265-fd4f1be5-f507-4d50-a592-1cef00658535.svg"/>
         </td>
     </tr>
