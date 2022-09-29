@@ -155,7 +155,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Small informers</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Small-Informers-SwiftUI">Small informers</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
         </td>
         <td align="center" valign="top">
