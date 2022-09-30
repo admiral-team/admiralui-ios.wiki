@@ -5,7 +5,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Bar</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ActionBarView">Action Bar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225777-5b9f4e20-2a9e-4489-936b-b7052793fe92.svg"/>
         </td>
         <td align="center" valign="top">
