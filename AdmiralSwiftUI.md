@@ -88,7 +88,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436479-c5e0f4d8-0e49-497d-b51e-c42b40752b08.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Icon Tab</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/IconTab-SwiftUI">Icon Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435123-22a40519-1936-486d-86ac-d1b6bfe0627a.svg"/>
         </td>
         <td align="center" valign="top">
