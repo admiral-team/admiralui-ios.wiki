@@ -3,10 +3,10 @@
 A view contains action views. It serves presenting action views with title and image when user swipe view.
 
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193251741-cde5738d-cf10-46b0-a680-be4a94dd7df0.svg"/>
-Default type ActionBarView
+> Default type ActionBarView
 
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193251956-3da7bef3-5d2f-4b1d-86b8-7fcfe196ae65.svg"/>
-Second type ActionBarView
+> Second type ActionBarView
 
 ***
 
