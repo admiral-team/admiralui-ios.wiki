@@ -159,7 +159,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ActivityIndicator">Spinner</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Spinner-SwiftUI">Spinner</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431782-1fe31cec-7da3-47d6-a169-34d9612ac070.svg"/>
         </td>
         <td align="center" valign="top">
