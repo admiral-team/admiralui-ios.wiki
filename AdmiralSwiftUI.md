@@ -130,7 +130,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Page Control - Linear</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PageControl-Linear-SwiftUI">Page Control - Linear</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
         </td>
         <td height = "140" align="center" valign="top">
