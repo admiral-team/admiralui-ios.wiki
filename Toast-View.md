@@ -20,11 +20,15 @@ Toast view can be of two types.
 
 The first type is default type for presenting on top screen and after some time view will close. This type serves for presenting important information. For example it can be message about error connection or message from friend.
 
+
 <img width = "700" height = "400" src="https://user-images.githubusercontent.com/8963238/193405114-0c0e8fd2-e213-4a04-81c2-8e52ea0a6dff.svg"/>
+
 
 The second type is action type for presenting on bottom screen and toast view contain timer for presenting when view will close. It type allow cancel action while view don't close.
 
+
 <img width = "700" height = "400" src="https://user-images.githubusercontent.com/8963238/193405742-70d4f8dd-e858-4014-963f-ff7659acb830.svg"/>
+
 
 # Configure a Toast View
 
