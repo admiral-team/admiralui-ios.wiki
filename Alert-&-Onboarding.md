@@ -7,7 +7,7 @@ View for presenting important information.
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/193419266-6063d9a4-ff1f-446d-a20e-a1f381fb6bb0.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SecondaryButton">Error View</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ErrorView">Error View</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/193419311-f28048d2-126c-449f-8fbb-2ae54402f2fb.svg"/>
         </td>
         <td align="center" valign="top">
