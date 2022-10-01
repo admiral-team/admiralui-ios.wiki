@@ -1,4 +1,4 @@
-## Alert & Onboarding
+View for presenting important information.
 
 <table>
     <tr>
