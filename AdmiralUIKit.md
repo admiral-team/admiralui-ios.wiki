@@ -9,10 +9,6 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225777-5b9f4e20-2a9e-4489-936b-b7052793fe92.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Action Notification</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428471-99ed3210-f3f2-4f9a-bb79-8c78aab9b9f7.svg"/>
-        </td>
-        <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Alert & Onboarding</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190437206-b13ee818-bd2e-47da-9427-1ebe9523e008.svg"/>
         </td>
@@ -191,7 +187,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226074-d4b941c5-a3f0-4018-96af-935bbe1884a3.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toast Notification</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toast View</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428086-75d66931-6883-4496-8cbb-c52b0bae1956.svg"/>
         </td>
         <td align="center" valign="top">
