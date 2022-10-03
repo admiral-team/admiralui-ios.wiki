@@ -15,7 +15,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607457-f794e5aa-e094-4b9d-9481-7f9a4ac1f932.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DropDownHeader-SwiftUI">Link</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Link-SwiftUI">Link</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193613990-4fa0f414-c3b8-414f-9ad2-a95ea5ed5e6b.svg"/>
         </td>
         <td align="center" valign="top">
