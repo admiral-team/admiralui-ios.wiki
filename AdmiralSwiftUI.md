@@ -143,7 +143,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433421-027ef262-3bf6-4912-b021-fe48d48ba0c8.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Shimmer</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ShimmerView-SwiftUI">Shimmer</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436572-52c78121-1057-4fc5-b9cd-37835910d2ec.svg"/>
         </td>
         <td align="center" valign="top">
