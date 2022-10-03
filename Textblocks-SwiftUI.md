@@ -19,7 +19,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193613990-4fa0f414-c3b8-414f-9ad2-a95ea5ed5e6b.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleHeader-SwiftUI">Separator</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">Separator</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607596-0d80b77f-1612-42d4-9d0c-bd2253bbe6b6.svg"/>
         </td>
     </tr>
