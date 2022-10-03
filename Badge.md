@@ -24,6 +24,10 @@ let badge = Badge()
 badge.text = "1"
 ```
 
+
+***
+
+
 Also you can set style for background presentation. For example, if you want show badge with error, we recommend use style _error_.
 
 <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/193580412-3ec386e7-0488-439f-bd53-e7df94d9493e.svg"/>
@@ -31,6 +35,10 @@ Also you can set style for background presentation. For example, if you want sho
 ```
 badge.style = .error
 ```
+
+
+***
+
 
 If you don't want show text of badge view. You can set text nil, then badge will present by point.
 
