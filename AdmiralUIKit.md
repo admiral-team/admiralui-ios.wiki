@@ -100,14 +100,14 @@
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190220586-a722bad1-e871-4634-b4ce-0d81a3fd6a52.svg"/> 
          </td>
-         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Logo Tab</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433921-61a39b8c-88b4-4688-9960-96b7deac8acd.svg"/>
-        </td>
     </tr>
 </table>
 <table>
     <tr>
+         <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Logo Tab</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433921-61a39b8c-88b4-4688-9960-96b7deac8acd.svg"/>
+        </td>
         <td height = "140" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Number</a></br></p>
             </br>
@@ -125,15 +125,15 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Page Control - Linear</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td height = "140" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Pincode</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223308-7f000a2c-d23e-4f5d-9ec9-b01a618ebbb9.svg"/> 
          </td>
-    </tr>
-</table>
-<table>
-    <tr>
          <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/RadioControl"> RadioControl </a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433421-027ef262-3bf6-4912-b021-fe48d48ba0c8.svg"/>
