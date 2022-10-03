@@ -16,7 +16,7 @@
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DropDownHeader-SwiftUI">Link</a></p>
-            <img width = "200" height = "150" src="https://github.com/admiral-team/admiralui-ios/wiki/Link-SwiftUI"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193613990-4fa0f414-c3b8-414f-9ad2-a95ea5ed5e6b.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleHeader-SwiftUI">Separator</a></p>
