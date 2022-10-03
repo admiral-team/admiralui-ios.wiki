@@ -30,7 +30,7 @@ BankCardTextField(
 )
 ```
 
-# Configure a `BankCardTextField` with blockformetter
+# Configure a `BankCardTextField` with text formatter
 
 ```
 BankCardTextField(
