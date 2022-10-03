@@ -2,7 +2,6 @@
 You can install `AdmiralUI` by following package managers:
 - `SPM`
 - `CocoaPods`
-- `Carthage`
 
 ### Swift Package Manager
 #### By UI Xcode:
