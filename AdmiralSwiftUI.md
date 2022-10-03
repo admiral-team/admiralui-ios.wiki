@@ -191,7 +191,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226074-d4b941c5-a3f0-4018-96af-935bbe1884a3.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toast Notification</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ToastView-SwiftUI">Toast Notification</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428086-75d66931-6883-4496-8cbb-c52b0bae1956.svg"/>
         </td>
         <td align="center" valign="top">
