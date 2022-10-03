@@ -9,7 +9,7 @@ An input field with an informer. It is necessary if additional information may b
 # Declaration
 
 ```
-public struct CustomSwitch: View
+public struct ToastView: View
 ```
 
 # Overview
