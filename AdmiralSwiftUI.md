@@ -187,7 +187,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190429115-5bad62fa-ed9c-4f54-a939-0c51b3159944.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Text blocks</a></p>      
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TextBlocks-SwiftUI">Text blocks</a></p>      
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226074-d4b941c5-a3f0-4018-96af-935bbe1884a3.svg"/>
         </td>
         <td align="center" valign="top">
