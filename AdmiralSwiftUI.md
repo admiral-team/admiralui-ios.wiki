@@ -195,7 +195,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428086-75d66931-6883-4496-8cbb-c52b0bae1956.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Toolbar</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ToolBar-SwiftUI">Toolbar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436173-db43435f-53d5-4ed4-8ce4-fbb4165a0c72.svg"/>
         </td>
     </tr>
