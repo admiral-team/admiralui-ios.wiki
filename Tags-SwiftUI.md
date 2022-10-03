@@ -28,7 +28,7 @@ In the library, the component is presented in five types:
 
  Additionally, it is possible to change the composition of attributes through Variants. The width of the component depends on the content.
 
-# Configure a `SmallInformer `
+# Configure a `TagControl`
 
 ```
 TagControl(
