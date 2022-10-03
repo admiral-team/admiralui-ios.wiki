@@ -55,7 +55,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Chat components</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Chat-Components-SwiftUI">Chat components</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190437286-2c1e2935-18ff-4f4a-bb3e-10c740541512.svg"/>
         </td>
         <td align="center" valign="top">
