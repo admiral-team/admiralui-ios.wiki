@@ -3,7 +3,7 @@ View for presenting important information.
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AlertView">Alert View</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AlertViewController">Alert View</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/193419266-6063d9a4-ff1f-446d-a20e-a1f381fb6bb0.svg"/>
         </td>
         <td align="center" valign="top">
