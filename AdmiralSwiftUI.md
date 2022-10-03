@@ -122,7 +122,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435347-da5f51f9-b24e-4600-bd01-ad75952faa90.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Page Control - Circle</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PageConrol-Circle-SwiftUI">Page Control - Circle</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432019-33347b6d-96ea-45f2-9264-6d43716a43d0.svg"/>
         </td>
     </tr>
