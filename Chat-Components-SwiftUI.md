@@ -15,7 +15,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193514923-22cf6554-b152-403b-b11a-9090d13fc0c4.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TwoTitleButton-SwiftUI">Uploading File</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadDocumentView-SwiftUI">Uploading File</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193515043-ab3b2980-200b-4f7c-b605-fc2e1fa1ae4f.svg"/>
         </td>
         <td align="center" valign="top">
