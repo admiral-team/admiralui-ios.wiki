@@ -34,7 +34,7 @@ informerView.style = .error
 
 # Configure arrow in Small Informer View
 For configuration corner for arrow need use method _setArrowDirection(direction: SmallInformerArrowDirection)_. 
-Direction may 4 types:
+Direction can be one of 4 types:
 ```
 /// The arrow is at the top left
 case up
