@@ -2,7 +2,7 @@
 
 A group of text components exists in several variants.
 
-<img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
+<img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193607457-f794e5aa-e094-4b9d-9481-7f9a4ac1f932.svg"/>
 
 ***
 
