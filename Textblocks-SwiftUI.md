@@ -4,23 +4,23 @@
     <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Headers-SwiftUI">Headers</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193600273-d8e29e9d-4ae4-4c1c-b989-34094f710da2.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607322-23f28bd9-7788-45ad-b032-3137de500777.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DropDown-SwiftUI">DropDown</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193600362-6e1929cb-593f-4f59-8870-c87e220a6955.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607395-15cdb599-2385-455a-8983-de9f564975d6.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleSubtitleHeader-SwiftUI">Paragraph</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193600429-17e6b592-9f1a-423c-86a2-0b1b3239bd79.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607457-f794e5aa-e094-4b9d-9481-7f9a4ac1f932.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DropDownHeader-SwiftUI">Link</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193600481-5acd5d8a-c97d-4e9b-b7a9-34ae210c8969.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607530-64090d9b-85a1-4952-b9bc-cd256f216df2.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleHeader-SwiftUI">Separator</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193600531-6fe67b1c-697b-4c97-93fc-f0a27e47ccd3.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607596-0d80b77f-1612-42d4-9d0c-bd2253bbe6b6.svg"/>
         </td>
     </tr>
 </table>
