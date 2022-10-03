@@ -1,0 +1,28 @@
+## Button
+
+A control that initiates an action.
+
+<table>
+    <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Primary-Button-SwiftUI">ChatBubble</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193514721-84935201-70a3-486f-9748-a16c92e05f95.svg"/>
+        </td>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SecondaryButton-SwiftUI">ChatInput</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193514853-8a0741a3-d8ca-4dc0-baad-a503c690c1e1.svg"/>
+        </td>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Ghost-Button-SwiftUI">TextOperation</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193514923-22cf6554-b152-403b-b11a-9090d13fc0c4.svg"/>
+        </td>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TwoTitleButton-SwiftUI">Uploading File</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193515043-ab3b2980-200b-4f7c-b605-fc2e1fa1ae4f.svg"/>
+        </td>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TwoTitleGhostButton-SwiftUI">Uploading Photo</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193515087-936bfa5b-ade6-49c9-874a-cbc2c31b1b6f.svg"/>
+        </td>
+    </tr>
+</table>
