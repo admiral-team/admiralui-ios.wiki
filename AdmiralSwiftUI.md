@@ -47,7 +47,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223123-b60d0f8a-59de-49c7-9d11-b3444c070b68.svg"/> 
          </td>
          <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Cells</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Cells">Cells</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225565-50da4383-9d2a-4295-b3a1-e5c5250456b1.svg"/>
         </td>
     </tr>
