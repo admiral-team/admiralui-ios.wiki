@@ -1,6 +1,4 @@
-## Button
-
-A control that initiates an action.
+## Chat components
 
 <table>
     <tr>
