@@ -18,7 +18,7 @@ The Badge component shows a quantitative value, usually in addition to other com
 
 In the library, the component is presented in two sizes: S and M, in five types: Primary, Additional, Success, Attention and Error, as well as in two states of each: Default and Disabled, any of them can be used to display statuses and states, if necessary. In a single size - 16x16 px.
 
-# Configure a `BadgeView ` with number 
+# Configure a `BadgeView` with number 
 
 ```
 BadgeView(
@@ -33,7 +33,7 @@ BadgeView(
 )
 ```
 
-# Configure a `BadgeView ` without number 
+# Configure a `BadgeView` without number 
 
 ```
 BadgeView(
