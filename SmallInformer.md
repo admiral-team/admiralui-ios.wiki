@@ -1,50 +1,55 @@
 ## Class 
 
-A view contains only text in bubble view.
+A view contains only text in bubble view with arrow.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193598606-24fc6a56-ac33-4ef7-afc3-c771f41b4853.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193604770-13eeb341-84b3-4960-aa5c-8ba45dac4aba.svg"/>
 
 ***
 
 # Declaration
 
 ```
-open class BigInformer: UIView, AnyAppThemable, AccessibilitySupport
+open class SmallInformer: UIView, AnyAppThemable, AccessibilitySupport
 ```
 
 # Overview
 
-Informer is a component that used to show some information.
+Informer is a component that used to show additional information.
 
-# Configure a Big Informer View
-For configuration a big informer view need to set title text, description text and text for link button.
+# Configure a Small Informer View
+For configuration a small informer view need to set only text.
 
 ```
-let informerView = BigInformerView()
+let informerView = SmallInformer()
 informerView.titleText = "Title"
-informerView.descriptionText = "Description"
-informerView.linkText = "Link"
 ```
 
-Also you can set style background for big informer. For example, if you want show information with error we recommend use style _error_.
+Also you can set style background for small informer. For example, if you want show information with error we recommend use style _error_.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193602796-b09448bc-82b7-44a4-94c4-37756c052c60.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193605740-3137eed1-6acd-4aed-bbc8-81ae1ba6c531.svg"/>
 
 ```
 informerView.style = .error
 ```
 
-# Handle a tap link
-For handling tap to link button need set delegate.
+# Configure an Arrow in Small Informer View
+For configuration corner for arrow need use method _setArrowDirection(direction: SmallInformerArrowDirection)_. 
+Direction may 4 types:
+```
+/// The arrow is at the top left
+case up
+/// The arrow is at the bottom left
+case down
+/// The arrow is at the top right
+case upRight
+/// The arrow is at the bottom right
+case downRight
+```
+
+If you want to set arrow in bottom right corner:
 
 ```
-informerView.delegate = self
-```
-
-Method _didTapLinkLabel_ for recognising tap link button in protocol _BigInformerDelegate_.
-
-```
-func didTapLinkLabel(_ bigInformer: BigInformer)
+informerView.setArrowDirection(direction: . downRight)
 ```
 
 ## Contribution
