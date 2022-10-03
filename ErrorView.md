@@ -33,7 +33,7 @@ let errorView = ErrorView()
 errorView.delegate = self
 ```
 
-Method didTapButton for recognising tap link button.
+Method _didTapButton_ for recognising tap link button in protocol _ErrorViewDelegate_.
 
 ```
 func didTapButton(_ errorView: ErrorView)
