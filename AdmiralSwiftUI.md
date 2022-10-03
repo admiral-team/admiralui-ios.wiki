@@ -203,7 +203,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Underline Slider Tab</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineSliderTab-SwiftUI">Underline Slider Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
         </td>
         <td align="center" valign="top">
