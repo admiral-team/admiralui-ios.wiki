@@ -19,7 +19,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193515043-ab3b2980-200b-4f7c-b605-fc2e1fa1ae4f.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TwoTitleGhostButton-SwiftUI">Uploading Photo</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadImageView-SwiftUI">Uploading Photo</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193515087-936bfa5b-ade6-49c9-874a-cbc2c31b1b6f.svg"/>
         </td>
     </tr>
