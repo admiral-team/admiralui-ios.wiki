@@ -33,7 +33,7 @@ For handling tap to button need set delegate.
 zeroScreen.delegate = self
 ```
 
-Method didTapButton for recognising tap button.
+Method _didTapButton_ for recognising tap button in protocol _ZeroScreenViewDelegate_.
 
 ```
 func didTapButton(_ zeroScreenView: ZeroScreenView)
