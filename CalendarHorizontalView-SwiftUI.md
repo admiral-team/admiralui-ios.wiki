@@ -19,7 +19,7 @@ This component is presented in two versions: Vertical Mode and Horizontal Mode. 
 
  A horizontal calendar is a display of the month. Switching between months and years is carried out using the left and right buttons. You can also switch between months using picker view.
 
-# Configure a `CalendarView ` horizontal
+# Configure a `CalendarView` horizontal
 
 ```
 CalendarView(
