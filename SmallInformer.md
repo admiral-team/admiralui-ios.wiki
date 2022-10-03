@@ -32,7 +32,7 @@ Also you can set style background for small informer. For example, if you want s
 informerView.style = .error
 ```
 
-# Configure an Arrow in Small Informer View
+# Configure arrow in Small Informer View
 For configuration corner for arrow need use method _setArrowDirection(direction: SmallInformerArrowDirection)_. 
 Direction may 4 types:
 ```
