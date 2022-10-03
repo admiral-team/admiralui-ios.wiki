@@ -3,7 +3,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Primary-Button-SwiftUI">ChatBubble</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ChatBubbleView-SwiftUI">ChatBubble</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193514721-84935201-70a3-486f-9748-a16c92e05f95.svg"/>
         </td>
         <td align="center" valign="top">
