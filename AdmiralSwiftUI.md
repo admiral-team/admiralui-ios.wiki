@@ -113,7 +113,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433921-61a39b8c-88b4-4688-9960-96b7deac8acd.svg"/>
         </td>
         <td height = "140" align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Number</a></br></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/InputNumber-SwiftUI">Number</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223640-4b8c9c87-b603-4d51-a3fe-c7f8c3dca196.svg"/>
         </td>
