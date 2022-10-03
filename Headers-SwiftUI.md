@@ -19,7 +19,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193600481-5acd5d8a-c97d-4e9b-b7a9-34ae210c8969.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadImageView-SwiftUI">TitleHeader</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleHeader-SwiftUI">TitleHeader</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193600531-6fe67b1c-697b-4c97-93fc-f0a27e47ccd3.svg"/>
         </td>
     </tr>
