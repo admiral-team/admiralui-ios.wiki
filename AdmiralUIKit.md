@@ -89,7 +89,7 @@
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Informers</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/193588837-8a93bb3a-2a85-45be-be69-31e40ebbc240.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/193589815-e76e0c22-5ed4-46ff-91a0-3bea8ce64d5b.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PrimaryLinkControl">Link</a></p>
