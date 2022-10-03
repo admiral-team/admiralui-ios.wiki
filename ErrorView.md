@@ -25,6 +25,20 @@ errorView.text = "Text"
 errorView.buttonTitle = "Button text"
 ```
 
+# Handle a tap link
+For handling tap to link button need set delegate.
+
+```
+let errorView = ErrorView()
+errorView.delegate = self
+```
+
+Method didTapButton for recognising tap link button.
+
+```
+func didTapButton(_ errorView: ErrorView)
+```
+
 ## Contribution
 
 You can help us to find bugs or ask us to add features.
