@@ -8,7 +8,7 @@ Applies to product list, activity history, or menu screens. The component exists
     <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Headers-SwiftUI">Image</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607322-23f28bd9-7788-45ad-b032-3137de500777.svg"/>
+            <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/193784888-015ec517-4eea-43ea-999b-ce665773bea7.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DropDown-SwiftUI">Leading</a></p>
