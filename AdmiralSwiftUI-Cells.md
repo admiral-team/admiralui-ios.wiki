@@ -19,7 +19,7 @@ Applies to product list, activity history, or menu screens. The component exists
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193783429-5384d6a6-7c39-43af-8bcc-5762c7c07318.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Link-SwiftUI">ListCell</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ListCell-SwiftUI">ListCell</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193783754-f4f8fd40-6bd4-4ffc-806f-e963fd4868d1.svg"/>
         </td>
         <td align="center" valign="top">
