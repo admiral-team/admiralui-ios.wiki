@@ -1,6 +1,6 @@
 ## Class 
 
-A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: CirclePageControl and ScrollablePageControl
+Circle Page Control - element with a button and a circular indicator that shows the number of pages and makes it possible to navigate to the next page.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190432019-33347b6d-96ea-45f2-9264-6d43716a43d0.svg"/>
 
@@ -14,14 +14,19 @@ public class CirclePageControl: UIView, AnyAppThemable
 
 # Overview
 
-A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
+Circle PageControl may be needed to navigate to the next page of the view, for example by Onbording. Depending on the number of travelers, the circular indicator will be filled with color.
 
 # Configure a `CirclePageControl`
+Configuration a CirclePageControl with configurations properties.
+ - totalPages: Int - The number of pages of page control
+ - duration: TimeInterval - The duration of page change
+ - currentPage: Int - The current page of page control
 
 ```
 let pageControl = CirclePageControl()
 pageControl.duration = 0.3
 pageControl.currentPage = 0
+pageControl.totalPages = 5
 ```
 
 # CirclePageControlDelegate
