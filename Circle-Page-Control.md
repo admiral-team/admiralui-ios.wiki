@@ -18,9 +18,9 @@ Circle PageControl may be needed to navigate to the next page of the view, for e
 
 # Configure a `CirclePageControl`
 Configuration a CirclePageControl with configurations properties:
- - totalPages: Int - The number of pages of page control
- - duration: TimeInterval - The duration of page change
- - currentPage: Int - The current page of page control
+ The property `totalPages` determines number of pages of page control. `totalPages` is an integer property
+ The property `duration` determines duration of page change. `duration` is [TimeInterval](https://developer.apple.com/documentation/foundation/timeinterval) property
+ The property `currentPage` determines current page of page control.  `currentPage` in an integer property.
 
 ```
 let pageControl = CirclePageControl()
