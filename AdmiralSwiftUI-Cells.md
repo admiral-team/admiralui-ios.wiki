@@ -15,7 +15,7 @@ Applies to product list, activity history, or menu screens. The component exists
             <img src="https://user-images.githubusercontent.com/100690555/193783093-c0f6f14e-2e35-4b89-bbdd-27b777ffaa79.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Paragraph-SwiftUI">Trailing</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Trailing-Cells-SwiftUI">Trailing</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193783429-5384d6a6-7c39-43af-8bcc-5762c7c07318.svg"/>
         </td>
         <td align="center" valign="top">
