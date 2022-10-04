@@ -37,8 +37,8 @@ pageControl.delegate = self
 The delegate must adopt the  protocol `CirclePageControlDelegate`.
 CirclePageControlDelegate implements two methods:
 ```
-func didTapCenterButton() {}
-func didChangePage(page: Int) {}
+func didTapCenterButton()
+func didChangePage(page: Int)
 ```
 ## Contribution
 
