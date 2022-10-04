@@ -16,7 +16,7 @@ public class CirclePageControl: UIView, AnyAppThemable
 
 A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
 
-# Configure a `CirclePageControlStyle`
+# Configure a `CirclePageControl`
 
 ```
 let pageControl = CirclePageControl()
@@ -24,6 +24,17 @@ pageControl.duration = 0.3
 pageControl.currentPage = 0
 ```
 
+# CirclePageControlDelegate
+For handling tap to center button and track change number of page, you need set delegate.
+```
+pageControl.delegate = self
+```
+The delegate must adopt the  protocol `CirclePageControlDelegate`.
+CirclePageControlDelegate implements two methods:
+```
+func didTapCenterButton() {}
+func didChangePage(page: Int) {}
+```
 ## Contribution
 
 You can help us to find bugs or ask us to add features.
