@@ -24,7 +24,7 @@ Applies to product list, activity history, or menu screens. The component exists
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">ActionBar Cell</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193784091-a4778829-7bcc-4efe-bc12-6f1267e5241f.svg"/>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193784431-96557892-f301-487a-9272-6b5d9c4023a4.svg"/>
         </td>
     </tr>
 </table>
