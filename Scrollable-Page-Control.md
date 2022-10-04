@@ -9,18 +9,19 @@ A group of components is used for navigation and indicates the number of possibl
 # Declaration
 
 ```
-public struct LinerPageControll: View
+public class ScrollablePageControl: UIView, AppThemeable
 ```
 
 # Overview
 
-Liner - A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
+Scrollable Page Control - A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
 
-# Configure a `LinerPageControll`
+# Configure a `ScrollablePageControl`
 
 ```
-@State private var selectionItem = 1
-LinerPageControll(currentPage: $selectionItem, numberOfPages: 5, displayedItems: 5)
+let pageControl = ScrollablePageControl()
+pageControl.numberOfPages = 5
+pageControl.setCurrentPage(at: 0)
 ```
 
 ## Contribution
