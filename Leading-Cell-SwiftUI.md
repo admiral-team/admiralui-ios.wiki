@@ -17,7 +17,7 @@
     </tr>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">TitleSubtitleButtonListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleSubtitleButtonListView-SwiftUI">TitleSubtitleButtonListView</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193787884-128e7623-a1d5-4f58-ac84-d792ab4697d7.svg"/>
         </td>
         <td align="center" valign="top">
