@@ -1,6 +1,6 @@
 ## Class 
 
-A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: Circle and Liner
+A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: CirclePageControl and ScrollablePageControl
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
 
