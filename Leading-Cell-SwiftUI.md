@@ -14,23 +14,15 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Paragraph-SwiftUI">SubtitleTitleListView</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193790036-3ba88cb5-668b-4d65-abb0-f5431e88f50c.svg"/>
         </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">TitleSubtitleButtonListView</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193787884-128e7623-a1d5-4f58-ac84-d792ab4697d7.svg"/>
-        </td>
     </tr>
     <tr>
-       <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">SecondaryTitleListView</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607596-0d80b77f-1612-42d4-9d0c-bd2253bbe6b6.svg"/>
-       </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">TitleWithImageListView</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607596-0d80b77f-1612-42d4-9d0c-bd2253bbe6b6.svg"/>
-        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Link-SwiftUI">TitleMoreDetailTextMessageListView</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193788158-51f4521b-ff1c-4c41-9dd5-8715652c81cb.svg"/>
+        </td>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">TitleSubtitleButtonListView</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193787884-128e7623-a1d5-4f58-ac84-d792ab4697d7.svg"/>
         </td>
     </tr>
 </table>
