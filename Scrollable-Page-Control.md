@@ -23,6 +23,11 @@ let pageControl = ScrollablePageControl()
 pageControl.numberOfPages = 5
 pageControl.setCurrentPage(at: 0)
 ```
+For change current page with animation in ScrollablePageControl, you can use public function `setCurrentPage`
+
+```
+pageControl.setCurrentPage(at: 1, animated: true)
+```
 
 ## Contribution
 
