@@ -29,7 +29,7 @@
             <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/193810489-94d18777-b77f-4d94-9e07-f6ef3334d821.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Leading-Cell-SwiftUI">RadioButtonListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/RadioButtonListView">RadioButtonListView</a></p>
             <img src="https://user-images.githubusercontent.com/100690555/193810643-fe112954-9b39-4f84-b8c1-2ae0c11f94cf.svg"/>
         </td>
         <td align="center" valign="top">
