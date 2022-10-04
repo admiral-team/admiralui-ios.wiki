@@ -17,7 +17,7 @@ public class CirclePageControl: UIView, AnyAppThemable
 Circle PageControl may be needed to navigate to the next page of the view, for example by Onbording. Depending on the number of travelers, the circular indicator will be filled with color.
 
 # Configure a `CirclePageControl`
-Configuration a CirclePageControl with configurations properties.
+Configuration a CirclePageControl with configurations properties:
  - totalPages: Int - The number of pages of page control
  - duration: TimeInterval - The duration of page change
  - currentPage: Int - The current page of page control
