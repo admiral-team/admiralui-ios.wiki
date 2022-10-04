@@ -1,6 +1,6 @@
 ## Class 
 
-A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: CirclePageControl and ScrollablePageControl
+Scrollable Page Control - An element displays a row of indicator ellipses, each of which represents a page in a flat list.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
 
@@ -14,9 +14,14 @@ public class ScrollablePageControl: UIView, AppThemeable
 
 # Overview
 
-Scrollable Page Control - A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
+The scrolling row of indicators helps people navigate the list to find the page they want. Page controls can handle an arbitrary number of pages, making them particularly useful in situations where people can create custom lists.
+Page controls appear as a series of indicator ellipse by default, representing the available pages. A solid ellipse denotes the current page. Visually, these ellipses are always equidistant, and are clipped if too many appear onscreen.
 
-# Configure a `ScrollablePageControl`
+# Configuration a ScrollablePageControl with configurations properties:
+ - currentPage: Int - Returns the current selected page of pafge control
+ - numberOfPages: Int - The total number of pages of page control
+ - hidesForSinglePage: Bool - The boolean valued indicates if page control isHidden if numberOfPages == 0
+ - displayedItems: Int - The number of page control items that are currently displayed
 
 ```
 let pageControl = ScrollablePageControl()
