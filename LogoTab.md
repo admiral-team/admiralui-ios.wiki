@@ -1,8 +1,8 @@
 ## Class 
 
-A horizontal control that consists of multiple segments, each segment functioning as a discrete button with logo image.
+A horizontal control that consists of multiple segments, each segment functioning as a discrete button with image.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/192698192-7288eca6-dfb0-4a4b-99ca-5eaeb0cf28e8.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193930932-ba9f2ac4-6739-4cdd-8362-9edce123d2bd.svg"/>
 
 ***
 
@@ -14,7 +14,7 @@ public class LogoTab: PlainSegmentedControl, AnyAppThemable
 
 # Overview
 
-A segmented control is a linear set of two or more segments, each of which functions as a button with logo image. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
+A segmented control is a linear set of two or more segments, each of which functions as a button with image. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
 
 # Configure a Logo tab
 Configuration a Logo tab the similar UISegmentedControl, but for useful we added constructor with images.
