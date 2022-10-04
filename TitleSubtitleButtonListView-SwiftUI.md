@@ -16,7 +16,7 @@ public struct TitleSubtitleButtonListView: View, LeadingListViewComponent
 
 The component belongs to the group of leading elements.
 
-## Configure a `TitleSubtitleButtonListView` with limited lines:
+## Configure a `TitleSubtitleButtonListView`:
 ```
 TitleSubtitleButtonListView(
   title: "title",
