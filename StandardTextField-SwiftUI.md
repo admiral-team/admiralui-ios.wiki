@@ -18,7 +18,7 @@ An input field is a component for entering data in text form. It exists in vario
 
 Standard input field. Optional label can be more than one line.
 
-# Configure a `SmallInformer `
+# Configure a `StandardTextField`
 
 ```
 StandardTextField(
