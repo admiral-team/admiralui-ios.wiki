@@ -23,7 +23,7 @@ Applies to product list, activity history, or menu screens. The component exists
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193783754-f4f8fd40-6bd4-4ffc-806f-e963fd4868d1.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Separator-SwiftUI">ActionBar Cell</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ActionCellView-SwiftUI">ActionBar Cell</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193784431-96557892-f301-487a-9272-6b5d9c4023a4.svg"/>
         </td>
     </tr>
