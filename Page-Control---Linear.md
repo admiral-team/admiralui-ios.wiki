@@ -1,6 +1,6 @@
 ## Class 
 
-Liner - A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
+A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: Circle and Liner
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
 
@@ -14,7 +14,7 @@ public struct LinerPageControll: View
 
 # Overview
 
-A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: Circle and Liner
+Liner - A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
 
 # Configure a `LinerPageControll`
 
