@@ -122,7 +122,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432019-33347b6d-96ea-45f2-9264-6d43716a43d0.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Page Control - Linear</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Page-Control---Linear">Page Control - Linear</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
         </td>
     </tr>
