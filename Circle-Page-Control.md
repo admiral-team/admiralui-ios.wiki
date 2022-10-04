@@ -1,6 +1,6 @@
 ## Class 
 
-Circle Page Control - element with a button and a circular indicator that shows the number of pages and makes it possible to navigate to the next page.
+Circle Page Control - An element with a button and a circular indicator that shows the number of pages and makes it possible to navigate to the next page.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190432019-33347b6d-96ea-45f2-9264-6d43716a43d0.svg"/>
 
