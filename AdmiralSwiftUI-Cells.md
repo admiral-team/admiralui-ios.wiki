@@ -1,5 +1,8 @@
 Applies to product list, activity history, or menu screens. The component exists in various forms, and depending on the purpose, one or another option is used.
 
+
+Conventionally, the component is divided into three parts: Leading Elements, Center Elements and Trailing Elements. Each part of the cell can change its content to any of those presented in Elements.
+
 <img width = "400" height = "350" src="https://user-images.githubusercontent.com/100690555/193617458-1117fe1e-0b98-439c-bf25-7ab4e959cb67.svg"/>
 
 ## Cells components
