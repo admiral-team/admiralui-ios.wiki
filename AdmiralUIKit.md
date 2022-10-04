@@ -114,7 +114,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223640-4b8c9c87-b603-4d51-a3fe-c7f8c3dca196.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Outline Slider Tab</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/OutlineSliderTab">Outline Slider Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435347-da5f51f9-b24e-4600-bd01-ad75952faa90.svg"/>
         </td>
         <td align="center" valign="top">
