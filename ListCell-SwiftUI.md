@@ -19,7 +19,7 @@ public struct ListCell<L, C, T>: ListViewCell where L: View , C: View, T: View
 
 ## Live example
 
-<img width = "400" height = "450" src="https://user-images.githubusercontent.com/100690555/193827718-d481ae24-134b-4075-88d5-63fecf74f8d8.png"/>
+<img width = "420" height = "450" src="https://user-images.githubusercontent.com/100690555/193827718-d481ae24-134b-4075-88d5-63fecf74f8d8.png"/>
 
 
 ## Configure a `ListCell` with center element:
