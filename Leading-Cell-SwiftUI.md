@@ -14,12 +14,12 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SubtitleTitleListView-SwiftUI">SubtitleTitle</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193790036-3ba88cb5-668b-4d65-abb0-f5431e88f50c.svg"/>
         </td>
-    </tr>
-    <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleSubtitleButtonListView-SwiftUI">TitleSubtitleButton</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193787884-128e7623-a1d5-4f58-ac84-d792ab4697d7.svg"/>
         </td>
+    </tr>
+    <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleMoreDetailTextMessageListView-SwiftUI">TitleMoreDetail</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193788158-51f4521b-ff1c-4c41-9dd5-8715652c81cb.svg"/>
