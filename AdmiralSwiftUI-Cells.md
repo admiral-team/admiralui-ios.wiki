@@ -11,7 +11,7 @@ Applies to product list, activity history, or menu screens. The component exists
             <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/193784888-015ec517-4eea-43ea-999b-ce665773bea7.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DropDown-SwiftUI">Leading</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Leading-Cell-SwiftUI">Leading</a></p>
             <img src="https://user-images.githubusercontent.com/100690555/193783093-c0f6f14e-2e35-4b89-bbdd-27b777ffaa79.svg"/>
         </td>
         <td align="center" valign="top">
