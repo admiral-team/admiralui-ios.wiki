@@ -1,6 +1,6 @@
 ## Class 
 
-A horizontal control with scroll that consists of multiple segments, each segment functioning as a discrete text button. It contains line bottom selected segment.
+A horizontal control with scroll that consists of multiple segments, each segment functioning as a discrete text button. It contains line bottom of selected segment.
 
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193999620-59e0bb98-5831-4b2c-b8f6-b2da3024b8b7.svg"/>
 
