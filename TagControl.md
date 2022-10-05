@@ -16,7 +16,7 @@ open class TagControl<T: UIView, V: UIView>: UIControl, AnyAppThemable, Accessib
 
 The Chips and Tags component groups allow users to quickly enter information, make selections, filter content, or trigger actions. A group of such components should be displayed sequentially, and the content of each component should be short with a clear call to action, which can be supported by an additional graphic element (icon) or emoji.
 
-A label that marks and catalogs information to facilitate the search process. They can be either active (clickable) or inactive. 
+Leading and trailing view also can be any UIView. For example, you can make the left View like text, the right View like icon or vice versa. TagControl can be either active (clickable) or inactive. 
 
 In the library, the component is presented in five types: 
 - Primary
@@ -25,7 +25,7 @@ In the library, the component is presented in five types:
 - Attention
 - Error.
 
- Additionally, it is possible to change the composition of attributes through Variants. The width of the component depends on the content.
+The width of the component depends on the content.
 
 # Configure a `TagControl`
 
