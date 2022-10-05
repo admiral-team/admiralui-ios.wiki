@@ -23,7 +23,7 @@ In the library, the component is presented in five types:
 - Additional
 - Success
 - Attention
-- Error.
+- Error
 
 The width of the component depends on the content.
 
