@@ -4,12 +4,14 @@
 
 <table>
     <tr>
-        <a href = "https://github.com/admiral-team/admiralui-ios/wiki/ActionBarView">
+        
         <td align="center" valign="top">
+<a href = "https://github.com/admiral-team/admiralui-ios/wiki/ActionBarView">
             <p>Action Bar</p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225777-5b9f4e20-2a9e-4489-936b-b7052793fe92.svg"/>
+</a>
         </td>
-        </a>
+        
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Alert-&-Onboarding">Alert & Onboarding</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190437206-b13ee818-bd2e-47da-9427-1ebe9523e008.svg"/>
