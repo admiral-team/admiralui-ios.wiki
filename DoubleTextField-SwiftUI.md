@@ -14,11 +14,38 @@ public struct DoubleTextField<T1, T2>: View where T1: TextFieldInput, T2: TextFi
 
 # Overview
 
-Double input in one line, presented in two dimensions 50/50 and 70/30 as a percentage
+Double input in one line, presented in two dimensions 50/50 and 70/30 as a percentage.
 
-# Configure a `DoubleTextField`
+There are four available states:
+
+- normal
+- error
+- disabled
+- readOnly
+
+# Live example
+
+<img width = "500" height = "700" src="https://user-images.githubusercontent.com/100690555/194083026-25500164-d4b4-45a1-89b4-31f017c972a9.gif"/> 
+
+
+# Configure a `DoubleTextField` with 50/50 dimension
 
 ```
+@State private var state: TextInputState = .normal
+DoubleTextField(
+  firstTextField: StandardTextField($firstText, placeholder: "Placeholder", name: "Optional Label", state: $state),
+  secondTextField: StandardTextField($secondText, placeholder: "Placeholder", name: "Optional Label", state: $state),
+  alignment: .ratio(ration: 0.5),
+  info: "Info",
+  infoNumberOfLines: 1,
+  state: $state
+)
+```
+
+# Configure a `DoubleTextField` with 70/30 dimension 
+
+```
+@State private var state: TextInputState = .error
 DoubleTextField(
      firstTextField: StandardTextField($text, placeholder: "P1", name: "Optional Label", state: .constant(.normal)),
      secondTextField: StandardTextField($textSecond, placeholder: "P2", name: "Optional Label", state: .constant(.normal)),
