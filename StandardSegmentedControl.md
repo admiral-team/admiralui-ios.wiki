@@ -20,9 +20,16 @@ A segmented control is a linear set of two or more segments, each of which funct
 Configuration a Standard Segmented Control the similar UISegmentedControl.
 
 ```
-let control = StandardSegmentedControl(titles: [])
-control.frame.size = CGSize(width: 320.0, height: 80.0)
-control.setTitles(["Title1", "Title2"])
+let segmentControl = StandardSegmentedControl(titles: ["Title1", "Title2"])
+segmentControl.selectedSegmentIndex = 0
+```
+
+# Handle a selection 
+
+You register the target-action methods for a segmented control using the _valueChanged_.
+
+```
+segmentControl.addTarget(self, action: #selector(segmentedValueChanged), for: .valueChanged)
 ```
 
 ## Contribution
