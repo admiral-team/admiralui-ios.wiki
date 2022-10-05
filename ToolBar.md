@@ -9,7 +9,7 @@ A control that displays one or more buttons vertically or horizontally edge of y
 # Declaration
 
 ```
-public struct ToolBar: View 
+open class Toolbar: UIView, AnyAppThemable
 ```
 
 # Live example
