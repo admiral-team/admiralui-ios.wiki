@@ -36,6 +36,17 @@ Configure vertical ToolBar width four toolbar items and first selected item
     toolbar.selectedItem = 1
 ```
 
+# ToolbarDelegate
+For handling tap to toolbar's item and track number of selected item, you need set delegate.
+```
+toolbar.delegate = self
+```
+The delegate must adopt the  protocol `ToolbarDelegate`.
+ToolbarDelegate implements one methods:
+```
+func didSelectItem(at index: Int)
+```
+
 ## Contribution
 
 You can help us to find bugs or ask us to add features.
