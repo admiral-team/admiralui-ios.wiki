@@ -16,6 +16,11 @@ public struct CustomSwitch: View
 
 Switch Used in situations where it is necessary to switch between two equivalent states or enable a function. A view in the Default, Active, Disabled, and Disabled Active states. You can also select both separately and with text or on the right (individual components).
 
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194072005-6b340967-e125-467e-a312-cbb88f1a9c60.gif"/>
+
+
 # Configure a `CustomSwitch `
 
 ```
