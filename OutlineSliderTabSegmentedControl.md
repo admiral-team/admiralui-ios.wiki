@@ -27,7 +27,7 @@ segmentControl.selectedSegmentIndex = 0
 If you want to set the indent from the edge, you may use property _contentInset_.
 
 ```
-segmentControlFirst.contentInset = UIEdgeInsets(
+segmentControl.contentInset = UIEdgeInsets(
     top: 0.0,
     left: 16.0,
     bottom: 0.0,
