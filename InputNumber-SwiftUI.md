@@ -16,6 +16,10 @@ public struct InputNumber: View
 
 An input field with the ability to enter numerical values ​​by pressing with a given step.
 
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194042275-45e552cd-429c-4b2d-a371-3c25d6ef1d5f.gif"/>
+
 # Configure a `SmallInformer `
 
 ```
