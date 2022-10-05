@@ -14,25 +14,31 @@ public struct DoubleInputRangeTextField: AccessabilitySupportUIKit, Identifiable
 
 # Overview
 
-DoubleRangeTextField allows you to select a value from the indicated range by swiping or using manual input. Any text value (rubles, dollars, days, years, etc.) can be added to the range. In this case, the value is substituted only in the input field. The Input Range element can be used independently of the input field. Change the position of the slider: In the layers, select Change kerning, then in the text options change the Letter Spacing (Kerning) parameter
+DoubleRangeTextField allows you to select a value from the indicated range by swiping or using manual input.
+
+Any text value (rubles, dollars, days, years, etc.) can be added to the range. In this case, the value is substituted only in the input field. 
+
+The Input Range element can be used independently of the input field. Change the position of the slider: In the layers, select Change kerning, then in the text options change the Letter Spacing (Kerning) parameter
 
 # Configure a `DoubleInputRangeTextField`
 
 ```
+ @State private var state: TextInputState = .normal
+
  DoubleInputRangeTextField(
- .constant("Binding simple text"),
- contentTo: .constant("Binding content"),
- placeholderFrom: "PlaceholderFrom",
- placeholderTo: "PlaceholderTo",
- name: "Optional label",
- state: $state,
- info: .constant("Additional text"),
- sliderValueFrom: 100,
- sliderValueTo: 300,
- minValue: 100,
- maxValue: 1000,
- leadingText: .constant("₽"),
- trailingText: .constant("₽")
+   .constant("Binding simple text"),
+   contentTo: .constant("Binding content"),
+   placeholderFrom: "PlaceholderFrom",
+   placeholderTo: "PlaceholderTo",
+   name: "Optional label",
+   state: $state,
+   info: .constant("Additional text"),
+   sliderValueFrom: 100,
+   sliderValueTo: 300,
+   minValue: 100,
+   maxValue: 1000,
+   leadingText: .constant("₽"),
+   trailingText: .constant("₽")
  )
 ```
 
