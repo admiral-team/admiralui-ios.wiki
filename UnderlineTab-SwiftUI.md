@@ -12,6 +12,10 @@ UnderlineTab - A horizontal control with scroll that consists of multiple segmen
 public struct UnderlineTab: View
 ```
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194034091-829f843b-8586-45d1-8d81-9703a595415d.gif"/>
+
 # Overview
 
 The component is used to switch between multiple tabs. UnderlineTab is presented in one version with already planned margins - 16px on the left, 22px on top and 14px on the bottom. You have the ability to enable and disable tabs, change the order of the selected tab.
