@@ -159,7 +159,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431782-1fe31cec-7da3-47d6-a169-34d9612ac070.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/StandardSegmentedControl">Standart tab</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/StandardTab-SwiftUI">Standart tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433761-bf574960-ee0d-4030-aae3-9e06438035a7.svg"/>
         </td>
         <td align="center" valign="top">
