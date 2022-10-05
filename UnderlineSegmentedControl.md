@@ -20,15 +20,14 @@ A scrollable horizontal segmented control is a linear set of two or more segment
 Configuration a Underline Segmented Control the similar UISegmentedControl, but for useful we added constructor with titles.
 
 ```
-let control = StandardSegmentedControl(titles: [])
-control.frame.size = CGSize(width: 320.0, height: 80.0)
-control.setTitles(["Title1", "Title2"])
+let segmentControl = OutlineSliderTabSegmentedControl(titles: ["One", "Two", "Three"])
+segmentControlFirst.selectedSegmentIndex = 0
 ```
 
 If you want to set the indent from the edge, you may use property _contentInset_.
 
 ```
-control.contentInset = UIEdgeInsets(
+segmentControl.contentInset = UIEdgeInsets(
     top: 0.0,
     left: 16.0,
     bottom: 0.0,
@@ -40,7 +39,7 @@ control.contentInset = UIEdgeInsets(
 You register the target-action methods for a segmented control using the _valueChanged_.
 
 ```
-control.addTarget(self, action: #selector(segmentedValueChanged), for: .valueChanged)
+segmentControl.addTarget(self, action: #selector(segmentedValueChanged), for: .valueChanged)
 ```
 
 ## Contribution
