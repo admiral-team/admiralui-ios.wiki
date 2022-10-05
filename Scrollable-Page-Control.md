@@ -1,6 +1,6 @@
 ## Class 
 
-Scrollable Page Control - An element displays a row of indicator ellipses, each of which represents a page in a flat list.
+An element displays a row of indicator ellipses, each of which represents a page in a flat list.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
 
