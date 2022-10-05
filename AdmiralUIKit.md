@@ -159,7 +159,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433761-bf574960-ee0d-4030-aae3-9e06438035a7.svg"/>
         </td>
         <td align="center" valign="top">
-            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Standart Text Field</a><br/><br/>
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/StandartTextField">Standart Text Field</a><br/><br/>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
         </td>
         <td align="center" valign="top">
