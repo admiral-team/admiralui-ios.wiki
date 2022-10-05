@@ -26,7 +26,7 @@ The component is mainly used to display exchange rates, but it can also be used 
 CurrencyView(currencyText: "USD", buyText: "8,65", sellText: "8,88")
 ```
 
-# Configure an icons&flags `CurrencyView`
+# Configure an icons with flags `CurrencyView`
 
 ```
 CurrencyView(
