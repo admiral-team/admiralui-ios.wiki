@@ -63,6 +63,10 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428601-3ad4fbc8-2241-4cb2-bd9d-144e6cf17615.svg"/>
         </td>
         <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleRangeTextField-SwiftUI">Currency</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194095198-d30b8825-b448-4b55-bc47-5f33b652dfbb.svg"/> 
+         </td>
+        <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleRangeTextField-SwiftUI">Double Slider</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190218873-70092b87-a1f8-427c-b9ed-5109ce5653f9.svg"/> 
          </td>
@@ -70,15 +74,15 @@
             <a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleTextField-SwiftUI">Double Text Field</a><br/><br/>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td height = "140" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/FeedbackInputControl-SwiftUI">Feedback</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223553-6959550c-c970-4510-bbf6-f8524893d259.svg"/> 
          </td>
-    </tr>
-</table>
-<table>
-    <tr>
          <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CalendarHorizontalView-SwiftUI">Horizontal Calendar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436479-c5e0f4d8-0e49-497d-b51e-c42b40752b08.svg"/>
@@ -95,15 +99,15 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PrimaryLinkControl-SwiftUI">Link</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431929-923ef705-997d-4bf2-9560-0b7b07560d6a.svg"/>
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td height = "140" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/OTPTextField-SwiftUI">Login vs OTP</a></br></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190220586-a722bad1-e871-4634-b4ce-0d81a3fd6a52.svg"/> 
          </td>
-    </tr>
-</table>
-<table>
-    <tr>
          <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/LogoTab-SwiftUI">Logo Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433921-61a39b8c-88b4-4688-9960-96b7deac8acd.svg"/>
@@ -121,14 +125,14 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PageConrol-Circle-SwiftUI">Page Control - Circle</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432019-33347b6d-96ea-45f2-9264-6d43716a43d0.svg"/>
         </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PageControl-Linear-SwiftUI">Page Control - Linear</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
-        </td>
     </tr>
 </table>
 <table>
     <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PageControl-Linear-SwiftUI">Page Control - Linear</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
+        </td>
         <td height = "140" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Pincode-SwiftUI">Pincode</a></br></p>
             </br>
@@ -146,14 +150,14 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/InputRangeTextField-SwiftUI">InputRange TextField</a><br/></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
        </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Small-Informers-SwiftUI">Small informers</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
-        </td>
     </tr>
 </table>
 <table>
     <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Small-Informers-SwiftUI">Small informers</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
+        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Spinner-SwiftUI">Spinner</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431782-1fe31cec-7da3-47d6-a169-34d9612ac070.svg"/>
@@ -170,13 +174,13 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Static Notification</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428317-2105d857-0860-4dca-86b6-08821a28dcef.svg"/>
         </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch-SwiftUI">Switch</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
     </tr>
 </table>
 <table>
     <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch-SwiftUI">Switch</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
         </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Tags-SwiftUI">Tags</a></p>
@@ -194,14 +198,14 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ToolBar-SwiftUI">Toolbar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436173-db43435f-53d5-4ed4-8ce4-fbb4165a0c72.svg"/>
         </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineTab-SwiftUI">Underline Tab</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
-        </td>
     </tr>
 </table>
 <table>
     <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineTab-SwiftUI">Underline Tab</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
+        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Vertical-Calendar-SwiftUI">Vertical Calendar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436294-5567e189-cd3b-4b7f-ae24-6d4a1140b77b.svg"/>
