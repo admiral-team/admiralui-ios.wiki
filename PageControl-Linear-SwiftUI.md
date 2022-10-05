@@ -16,6 +16,10 @@ public struct LinerPageControll: View
 
 A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: Circle and Liner
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194099757-2133b9d5-eed9-44da-ad7e-99d1bc31762d.gif"/>
+
 # Configure a `LinerPageControll`
 
 ```
