@@ -12,6 +12,10 @@ The component that let users select a date, or a range of dates
 public struct CalendarView: View
 ```
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194032511-391f6204-2c37-4650-bc33-c72091c7eda6.gif"/>
+
 # Overview
 
 This component is presented in two versions: Vertical Mode and Horizontal Mode. Additionally, you can configure parameters
