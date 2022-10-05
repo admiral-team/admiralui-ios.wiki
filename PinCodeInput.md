@@ -17,11 +17,11 @@ open class PinCodeInput: CodeInputControl, AnyAppThemable
 Pin code input field with the ability to enter from 2 to 10 values. It is possible to switch the state and number of values ​​of each input through variants.
 
 # Configure a `PinCodeKeyboard`
-Configure PinCodeKeyboard with five items count and method for enter secure text and remove end secure text
+Configure PinCodeKeyboard with eight items count and method for enter secure text and remove end secure text
 
 ```
 let pincodeControl = PinCodeInput()
-pincodeControl.itemsCount = 5
+pincodeControl.itemsCount = 8
 
 func pincodeAddText(text: String) {
    pincodeControl.insertText(text)
