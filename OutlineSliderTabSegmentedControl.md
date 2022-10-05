@@ -16,8 +16,8 @@ public class OutlineSliderTabSegmentedControl: BaseOutlineSliderSegmentedControl
 
 A horizontal scrollable segmented control is a linear set of two or more segments, each of which functions as a button. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
 
-# Configure a Outline Slider Tab Segmented Control
-Configuration a Outline slider tab segmented control the similar UISegmentedControl, but for useful we added constructor with titles.
+# Configure an Outline Slider Tab Segmented Control
+Configuration an outline slider tab segmented control the similar UISegmentedControl, but for useful we added constructor with titles.
 
 ```
 let segmentControl = OutlineSliderTabSegmentedControl(titles: ["One", "Two", "Three"])
