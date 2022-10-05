@@ -1,6 +1,6 @@
 ## Class 
 
-A view for secure pin code entry
+PinCodeInput - A view with dots element for secure pin code entry
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190223308-7f000a2c-d23e-4f5d-9ec9-b01a618ebbb9.svg"/> 
 
@@ -9,23 +9,29 @@ A view for secure pin code entry
 # Declaration
 
 ```
-public struct PinCodeKeyboard: View 
+open class PinCodeInput: CodeInputControl, AnyAppThemable
 ```
 
 # Overview
 
-Pin code input field with the ability to enter from 2 to 8 values. It is possible to switch the state and number of values ​​of each input through variants.
+Pin code input field with the ability to enter from 2 to 10 values. It is possible to switch the state and number of values ​​of each input through variants.
 
 # Configure a `PinCodeKeyboard`
+Configure PinCodeKeyboard with five items count and method for enter secure text and remove end secure text
 
 ```
-PinCodeKeyboard(
-     leftButtonTitle: "Title",
-     rightButtonImage: Image("Your image"),
-     didTapNumber: {},
-     didTapLeftButton: {},
-     didTapRightButton: {}
+let pincodeControl = PinCodeInput()
+pincodeControl.itemsCount = 5
+
+func pincodeAddText(text: String) {
+   pincodeControl.insertText(text)
 )
+
+func pincodeRemoveText() {
+   if !pincodeControl.text.isEmpty {
+      pincodeControl.deleteBackward()
+   }
+}
 ```
 
 ## Contribution
