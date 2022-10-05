@@ -67,7 +67,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190218873-70092b87-a1f8-427c-b9ed-5109ce5653f9.svg"/> 
          </td>
          <td align="center" valign="top">
-            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Text Field</a><br/><br/>
+            <a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleTextField-SwiftUI">Double Text Field</a><br/><br/>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 
         </td>
         <td height = "140" align="center" valign="top">
