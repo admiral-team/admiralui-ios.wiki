@@ -28,10 +28,15 @@ In the library, the component is presented in five types:
 The width of the component depends on the content.
 
 # Configure a `TagControl`
+Configure TagControl width leading icon and trailing text
 
 ```
+ let imageView = UIImageView()
+ imageView.image = Asset.TagsChips.carSolid.image
+
  let tagView = TagControl()
- tagView.isEnabled = false
+ tagView.setTitle("Tag")
+ tagView.leadingView = imageView
  tagView.style = .additional
 ```
 
