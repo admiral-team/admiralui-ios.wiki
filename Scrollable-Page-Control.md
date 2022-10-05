@@ -18,11 +18,7 @@ The scrolling row of indicators helps people navigate the list to find the page 
 Page controls appear as a series of indicator ellipse by default, representing the available pages. A solid ellipse denotes the current page. Visually, these ellipses are always equidistant, and are clipped if too many appear onscreen.
 
 # Configure a `ScrollablePageControl`
-Configuration a ScrollablePageControl with configurations properties:
- - currentPage: Int - Returns the current selected page of page control
- - numberOfPages: Int - The total number of pages of page control
- - hidesForSinglePage: Bool - The boolean valued indicates if page control isHidden if numberOfPages == 0
- - displayedItems: Int - The number of page control items that are currently displayed
+Configuration a ScrollablePageControl with five indicators and first current page.
 
 ```
 let pageControl = ScrollablePageControl()
