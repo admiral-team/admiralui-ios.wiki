@@ -5,11 +5,9 @@
 <table>
     <tr>
         
-        <td align="center" valign="top">
-<a href = "https://github.com/admiral-team/admiralui-ios/wiki/ActionBarView">
+        <td align="center" valign="top" href = "https://github.com/admiral-team/admiralui-ios/wiki/ActionBarView">
             <p>Action Bar</p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225777-5b9f4e20-2a9e-4489-936b-b7052793fe92.svg"/>
-</a>
         </td>
         
         <td align="center" valign="top">
