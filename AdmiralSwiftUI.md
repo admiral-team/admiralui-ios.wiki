@@ -195,7 +195,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436173-db43435f-53d5-4ed4-8ce4-fbb4165a0c72.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineSliderTab-SwiftUI">Underline Slider Tab</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineTab-SwiftUI">Underline Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
         </td>
     </tr>
