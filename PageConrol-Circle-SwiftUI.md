@@ -12,6 +12,10 @@ A horizontal page control logically corresponds to the Circle option, while ther
 public struct CirclePageControlStyle: ButtonStyle
 ```
 
+# Live example 
+
+<img width = "400" height = "650" src="https://user-images.githubusercontent.com/100690555/194084755-75d3fe48-6403-4eea-a3cb-8b856a93f066.gif"/>
+
 # Overview
 
 A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: Circle and Liner
