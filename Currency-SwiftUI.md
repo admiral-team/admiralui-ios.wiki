@@ -20,17 +20,35 @@ The component is mainly used to display exchange rates, but it can also be used 
 
 <img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194097673-5792e9d2-0e17-44fc-a082-a118ecf3b6b7.gif"/> 
 
-# Configure a `CurrencyView`
+# Configure a default `CurrencyView`
 
 ```
- CurrencyView(
-     currencyText: "USD",
-     buyText: "68,85",
-     sellText: "69,45",
-     image: nil,
-     firstCellType: .arrowUp,
-     secondCellType: .arrowDown
- )
+CurrencyView(currencyText: "USD", buyText: "8,65", sellText: "8,88")
+```
+
+# Configure an icons&flags `CurrencyView`
+
+```
+CurrencyView(
+   currencyText: "USD",
+   buyText: "68,65",
+   sellText: "67,88",
+   image: Image(uiImage: Asset.Currency.usa.image),
+   firstCellType: .arrowUp,
+   secondCellType: .arrowUp
+)
+```
+
+# Configure an icons `CurrencyView`
+
+```
+CurrencyView(currencyText: "USD", buyText: "8,65", sellText: "8,88", firstCellType: .arrowUp, secondCellType: .arrowUp)
+```
+
+# Configure a flags `CurrencyView`
+
+```
+CurrencyView(currencyText: "CNY", buyText: "68,65", sellText: "67,88", image: Image(uiImage: Asset.Currency.china.image))
 ```
 
 ## Contribution
