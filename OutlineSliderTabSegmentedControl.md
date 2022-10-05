@@ -34,6 +34,13 @@ segmentControl.contentInset = UIEdgeInsets(
     right: 16.0)
 ```
 
+# Handle a selection 
+
+You register the target-action methods for a segmented control using the _valueChanged_.
+
+```
+segmentControl.addTarget(self, action: #selector(segmentedValueChanged), for: .valueChanged)
+```
 
 ## Contribution
 
