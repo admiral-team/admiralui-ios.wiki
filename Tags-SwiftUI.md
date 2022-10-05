@@ -28,6 +28,11 @@ In the library, the component is presented in five types:
 
  Additionally, it is possible to change the composition of attributes through Variants. The width of the component depends on the content.
 
+# Live example 
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194041037-77c5cb24-3dac-4ca0-81c4-a655d2bba1e8.gif"/>
+
+
 # Configure a `TagControl`
 
 ```
