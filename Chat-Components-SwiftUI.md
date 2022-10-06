@@ -24,3 +24,15 @@
         </td>
     </tr>
 </table>
+<table>
+    <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadImageGridView">Image grid</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194316933-de818a9f-c021-45d3-9394-8a065201289e.svg"/>
+        </td>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Chat-UploadDocumentGrid">File grid</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194317130-96f348b8-808d-4160-869f-87c5bd3fadb2.svg"/>
+        </td>
+    </tr>
+</table>
