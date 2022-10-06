@@ -2,7 +2,7 @@
 
 An object that displays an editable text area in your interface.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194175841-d5c48729-ccb4-498c-a0da-ec550b4cfefa.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194260465-c890af0e-faa0-409d-b792-0f23eeb09920.svg"/>
 
 ***
 
