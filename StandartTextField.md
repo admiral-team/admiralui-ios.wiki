@@ -28,7 +28,7 @@ textField.info = "Info"
 
 Text field may be in four state.
 
-### Default state
+**Default**
 
 The normal state of the field in which the user can edit textfield
 
