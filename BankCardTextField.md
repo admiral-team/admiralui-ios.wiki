@@ -12,7 +12,7 @@ public class BankCardTextField: TextFieldInput, AnyAppThemable, AccessibilitySup
 
 # Overview
 
-Text field server for entering bank card number. Text field contains input text, placeholder, input text, helper text or error message, right view.
+Text field serves for entering bank card number. Text field contains input text, placeholder, input text, helper text or error message, right view.
 
 # Configure a Text Field
 
