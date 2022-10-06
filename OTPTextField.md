@@ -2,7 +2,7 @@
 
 An object that displays an editable text area in your interface. It serves for enter sms code.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194260465-c890af0e-faa0-409d-b792-0f23eeb09920.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194308205-7cfd1a91-5ea3-4aa6-a119-0f55ab5306e3.svg"/>
 
 ***
 
