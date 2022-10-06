@@ -2,8 +2,6 @@
 
 The label that marks and catalogs information to facilitate the search process.
 
-<img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190429115-5bad62fa-ed9c-4f54-a939-0c51b3159944.svg"/>
-
 <img width = "260" height = "150" src="https://user-images.githubusercontent.com/100690555/190428601-3ad4fbc8-2241-4cb2-bd9d-144e6cf17615.svg"/>
 
 ***
