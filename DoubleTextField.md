@@ -20,7 +20,7 @@ Complex element contains two textfield which inheritance class TextField. Also y
 
 For configuration text field need set two text field and property alignment, which means relation between them. Property alignment can be of three types. The first is set fixed width for first text field, the second type is set fixed width for second text field, The last is ratio between two text fields. If you set ratio 1, then width textfields will equal.
 
-About configuration text field you can see <a href = "https://github.com/admiral-team/admiralui-ios/wiki/TextField">here<\a>.
+About configuration text field you can see <a href = "https://github.com/admiral-team/admiralui-ios/wiki/TextField">here</a>.
 
 ```
 let firstTextField = TextField()
