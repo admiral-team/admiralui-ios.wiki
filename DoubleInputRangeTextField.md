@@ -39,6 +39,21 @@ doubleInputRangeTextField.trailingText = "₽"
 doubleInputRangeTextField.keyboardType = .numberPad
 ```
 
+# DoubleInputRangeTextFieldDelegate
+
+For handling change of DoubleInputRangeTextField, you need set delegate.
+```
+doubleInputRangeTextField.delegate = self
+```
+The delegate must adopt the  protocol `DoubleInputRangeTextFieldDelegate`.
+DoubleInputRangeTextFieldDelegate implements four methods:
+```
+@objc optional func inputRangeTextFieldSliderValue(_ slider: DoubleInputRangeTextField) -> Float
+@objc optional func inputRangeTextFieldSliderValueDidChange(_ slider: DoubleInputRangeTextField) -> String?
+@objc optional func inputRangeTextFieldSliderMinBorderDidChange(_ slider: DoubleInputRangeTextField) -> String?
+@objc optional func inputRangeTextFieldSliderMaxBorderDidChange(_ slider: DoubleInputRangeTextField) -> String?
+```
+
 ## Contribution
 
 You can help us to find bugs or ask us to add features.
