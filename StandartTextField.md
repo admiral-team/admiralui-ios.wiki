@@ -14,7 +14,7 @@ open class TextField: TextFieldInput, AnyAppThemable, AccessibilitySupport
 
 # Overview
 
-Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right icon.
+Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right view.
 
 # Configure a Text Field
 Configuration a text field the similar UITextField. This example show how set text for input text, text for placeholder and text for helper text label.
@@ -67,6 +67,27 @@ The disabled state disable user input and hide input text.
 ```
 textField.state = .disabled
 ```
+
+## Configure right view
+
+You have the option to set any view on right side text field. For example, you can set info button with icon in right view for describe text field.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
+
+```
+textField.trailingView = UIView()
+```
+
+## Handle changing text 
+
+Handling text in text field the similar UITextField. Need set delegate
+
+```
+textField.delegate = self
+```
+
+After you can implementation methods from protocol _TextFieldInputDelegate_.
+
 
 ## Contribution
 
