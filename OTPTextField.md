@@ -32,7 +32,7 @@ Text field may be in three state.
 
 The normal state of the field in which the user can edit textfield
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194308205-7cfd1a91-5ea3-4aa6-a119-0f55ab5306e3.svg"/>
 
 ```
 textField.state = .normal
@@ -42,7 +42,7 @@ textField.state = .normal
 
 The error state is useful to show the user an error.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293014-8c9151a4-f5ca-4765-baef-55212fa514a3.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194308102-7a615598-b388-4247-add2-8bb03a8666e1.svg"/>
 
 ```
 textField.state = .error
@@ -52,63 +52,10 @@ textField.state = .error
 
 The disabled state disable user input and hide input text.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293242-61ef667b-788e-4732-9ae3-3b0f7857949f.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194308353-00c35b11-8942-4d27-af30-4be108adbeb3.svg"/>
 
 ```
 textField.state = .disabled
-```
-
-
-Text field may be in four state.
-
-### Default
-
-The normal state of the field in which the user can edit textfield
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
-
-```
-textField.state = .normal
-```
-
-### Read Only
-
-The read only state disable user to modify textfield.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194292660-e7051652-2e33-4177-b15d-48001500547e.svg"/>
-
-```
-textField.state = .readOnly
-```
-
-### Error
-
-The error state is useful to show the user an error.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293014-8c9151a4-f5ca-4765-baef-55212fa514a3.svg"/>
-
-```
-textField.state = .error
-```
-
-### Disabled
-
-The disabled state disable user input and hide input text.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293242-61ef667b-788e-4732-9ae3-3b0f7857949f.svg"/>
-
-```
-textField.state = .disabled
-```
-
-## Configure right view
-
-You have the option to set any view on right side text field. For example, you can set info button with icon in right view for describe text field.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
-
-```
-textField.trailingView = UIView()
 ```
 
 ## Handle changing text 
