@@ -143,7 +143,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436572-52c78121-1057-4fc5-b9cd-37835910d2ec.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Slider</a><br/></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleInputRangeTextField">DoubleInputRangeTextField</a><br/></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190218873-70092b87-a1f8-427c-b9ed-5109ce5653f9.svg"/> 
        </td>
         <td align="center" valign="top">
