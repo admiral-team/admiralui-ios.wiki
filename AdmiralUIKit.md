@@ -55,7 +55,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Chips</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Chips">Chips</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428601-3ad4fbc8-2241-4cb2-bd9d-144e6cf17615.svg"/>
         </td>
         <td align="center" valign="top">
