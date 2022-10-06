@@ -14,7 +14,7 @@ public final class ChatBubbleView: UIView, AnyAppThemable
 
 # Overview
 
-The component displays sent and received text messages, it is presented in two versions: Outgoing (outgoing in interactive color) and Incoming (incoming in default color). It is possible to select the status of the message, you should pay attention to the sequence of messages, the last message needs to include the last message setting.
+The component displays sent and received text messages, it is presented in two versions: Outgoing (outgoing in interactive color) and Incoming (incoming in default color). You can change the presented version by changing `chatDirection` property.
 
 For a text message, you should set the maximum width to 260px by yourself by line wrapping. Also, for short messages in text message layers, it is possible to change the position of the status and time of departure.
 
