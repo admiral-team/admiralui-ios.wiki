@@ -38,17 +38,7 @@ The normal state of the field in which the user can edit textfield
 textField.state = .normal
 ```
 
-### Read Only state
-
-The normal state of the field in which the user can edit textfield.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194292660-e7051652-2e33-4177-b15d-48001500547e.svg"/>
-
-```
-textField.state = .readOnly
-```
-
-### Read Only state
+### Read Only
 
 The read only state disable user to modify textfield.
 
@@ -58,7 +48,7 @@ The read only state disable user to modify textfield.
 textField.state = .readOnly
 ```
 
-### Error state
+### Error
 
 The error state is useful to show the user an error.
 
@@ -68,7 +58,7 @@ The error state is useful to show the user an error.
 textField.state = .error
 ```
 
-### Disabled state
+### Disabled
 
 The disabled state disable user input and hide input text.
 
