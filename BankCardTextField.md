@@ -1,6 +1,6 @@
 ## Class 
 
-An object that displays an editable text area in your interface.  It serves for enter bank card.
+An object that displays an editable text area in your interface.  It serves for entering bank card.
 
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194310664-9a804a10-68dd-4b14-a941-725b84263335.svg"/>
 
