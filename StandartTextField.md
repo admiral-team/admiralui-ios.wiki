@@ -30,6 +30,7 @@ Text field may be in four state.
 ### Default
 
 The normal state of the field in which the user can edit textfield
+
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
 
 ```
@@ -38,6 +39,7 @@ textField.state = .normal
 
 ### Read Only
 The read only state disable user to modify textfield.
+
 <img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194292660-e7051652-2e33-4177-b15d-48001500547e.svg"/>
 
 ```
