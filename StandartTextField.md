@@ -14,16 +14,68 @@ open class TextField: TextFieldInput, AnyAppThemable, AccessibilitySupport
 
 # Overview
 
-Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields.
+Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right icon.
 
 # Configure a Text Field
-Configuration a text field the similar UITextField.
+Configuration a text field the similar UITextField. This example show how set text for input text, text for placeholder and text for helper text label.
 
 ```
 let textField = TextField()
 textField.text = "Text"
 textField.placeholder = "Placeholder"
 textField.info = "Info"
+```
+
+Text field may be in four state.
+
+### Default state
+
+The normal state of the field in which the user can edit textfield
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
+
+```
+textField.state = .normal
+```
+
+### Read Only state
+
+The normal state of the field in which the user can edit textfield.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194292660-e7051652-2e33-4177-b15d-48001500547e.svg"/>
+
+```
+textField.state = .readOnly
+```
+
+### Read Only state
+
+The read only state disable user to modify textfield.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194292660-e7051652-2e33-4177-b15d-48001500547e.svg"/>
+
+```
+textField.state = .readOnly
+```
+
+### Error state
+
+The error state is useful to show the user an error.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293014-8c9151a4-f5ca-4765-baef-55212fa514a3.svg"/>
+
+```
+textField.state = .error
+```
+
+### Disabled state
+
+The disabled state disable user input and hide input text.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293242-61ef667b-788e-4732-9ae3-3b0f7857949f.svg"/>
+
+```
+textField.state = .disabled
 ```
 
 ## Contribution
