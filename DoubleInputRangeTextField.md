@@ -25,17 +25,18 @@ The Input Range element can be used independently of the input field. Change the
 <img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194043215-bc7c78af-badd-4c3e-bf00-14c3d429caa6.gif"/> 
 
 # Configure a `DoubleInputRangeTextField`
+Configure DoubleInputRangeTextField with minimum and maximum values, lower and upper value, text on right from value
 
 ```
-        let doubleInputRangeTextField = DoubleInputRangeTextField()
-        doubleInputRangeTextField.name = "DoubleInputRangeTextField"
-        doubleInputRangeTextField.minimumValue = 10
-        doubleInputRangeTextField.maximumValue = 1000
-        doubleInputRangeTextField.lowerValue = 100
-        doubleInputRangeTextField.upperValue = 500
-        doubleInputRangeTextField.leadingText = "₽"
-        doubleInputRangeTextField.trailingText = "₽"
-        doubleInputRangeTextField.keyboardType = .numberPad
+let doubleInputRangeTextField = DoubleInputRangeTextField()
+doubleInputRangeTextField.name = "DoubleInputRangeTextField"
+doubleInputRangeTextField.minimumValue = 10
+doubleInputRangeTextField.maximumValue = 1000
+doubleInputRangeTextField.lowerValue = 100
+doubleInputRangeTextField.upperValue = 500
+doubleInputRangeTextField.leadingText = "₽"
+doubleInputRangeTextField.trailingText = "₽"
+doubleInputRangeTextField.keyboardType = .numberPad
 ```
 
 ## Contribution
