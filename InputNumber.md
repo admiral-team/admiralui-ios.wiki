@@ -1,6 +1,6 @@
 ## Class 
 
-A object that displays an editable text area with incrementing or decrementing a value and leading label text.
+A control that displays an editable text area with incrementing or decrementing a value and leading label text.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190223640-4b8c9c87-b603-4d51-a3fe-c7f8c3dca196.svg"/>
 
@@ -9,7 +9,7 @@ A object that displays an editable text area with incrementing or decrementing a
 # Declaration
 
 ```
-public struct InputNumber: View
+public class InputNumber: UIControl, AnyAppThemable, AccessibilitySupport
 ```
 
 # Overview
