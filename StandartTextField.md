@@ -2,31 +2,31 @@
 
 An object that displays an editable text area in your interface.
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194260465-c890af0e-faa0-409d-b792-0f23eeb09920.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194306344-f41abff2-30fa-49ec-a086-5ce6791e0e39.svg"/>
 
 ***
 
 # Declaration
 
 ```
-open class TextField: TextFieldInput, AnyAppThemable, AccessibilitySupport
+public class OTPTextField: TextFieldInput, AnyAppThemable, AccessibilitySupport
 ```
 
 # Overview
 
-Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right view.
+Text alignment of OTP text field is center. OTP text fields server for entering sms code.
 
-# Configure a Text Field
-Configuration a text field the similar UITextField. This example show how set text for input text, text for placeholder and text for helper text label.
+# Configure a OTP Text Field
+Configuration a OTP text field the similar UITextField. This example show how set text for input text, text for placeholder and text for info text label.
 
 ```
-let textField = TextField()
-textField.text = "Text"
-textField.placeholder = "Placeholder"
-textField.info = "Info"
+let textField = OTPTextField()
+textField.text = "1234"
+textField.placeholder = "SMC code"
+textField.info = "Additional text"
 ```
 
-Text field may be in four state.
+Text field may be in three state.
 
 ### Default
 
@@ -36,16 +36,6 @@ The normal state of the field in which the user can edit textfield
 
 ```
 textField.state = .normal
-```
-
-### Read Only
-
-The read only state disable user to modify textfield.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194292660-e7051652-2e33-4177-b15d-48001500547e.svg"/>
-
-```
-textField.state = .readOnly
 ```
 
 ### Error
@@ -66,16 +56,6 @@ The disabled state disable user input and hide input text.
 
 ```
 textField.state = .disabled
-```
-
-## Configure right view
-
-You have the option to set any view on right side text field. For example, you can set info button with icon in right view for describe text field.
-
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
-
-```
-textField.trailingView = UIView()
 ```
 
 ## Handle changing text 
