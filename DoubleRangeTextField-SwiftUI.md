@@ -22,7 +22,7 @@ The Input Range element can be used independently of the input field. Change the
 
 # Live example
 
-<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194043215-bc7c78af-badd-4c3e-bf00-14c3d429caa6.gif"/> 
+<img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194043215-bc7c78af-badd-4c3e-bf00-14c3d429caa6.gif"/> 
 
 # Configure a `DoubleInputRangeTextField`
 
