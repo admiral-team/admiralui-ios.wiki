@@ -9,20 +9,20 @@ An object that displays an editable text area in your interface. It serves for e
 # Declaration
 
 ```
-open class TextField: TextFieldInput, AnyAppThemable, AccessibilitySupport
+public class OTPTextField: TextFieldInput, AnyAppThemable, AccessibilitySupport
 ```
 
 # Overview
 
-Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right view.
+Alignment text of input text is center. Text field server for entering sms code.
 
 # Configure a Text Field
 Configuration a text field the similar UITextField. This example show how set text for input text, text for placeholder and text for helper text label.
 
 ```
-let textField = TextField()
-textField.text = "Text"
-textField.placeholder = "Placeholder"
+let textField = OTPTextField()
+textField.text = "1234"
+textField.placeholder = "Sms code"
 textField.info = "Info"
 ```
 
