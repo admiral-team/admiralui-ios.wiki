@@ -27,7 +27,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadImageGridView">Image grid</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UploadingImageGrid-SwiftUI">Image grid</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194316933-de818a9f-c021-45d3-9394-8a065201289e.svg"/>
         </td>
         <td align="center" valign="top">
