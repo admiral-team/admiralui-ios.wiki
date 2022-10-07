@@ -168,17 +168,21 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch">Switch</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch">Slider</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194561156-654309dd-87f8-4e83-8b81-5dc33d45d282.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/InputRangeTextField">InputRangeTextField</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194519039-c29e31b2-ec7a-4c74-8489-798c77147807.svg"/>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch">Switch</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
         </td>
     </tr>
 </table>
 <table>
     <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/InputRangeTextField">InputRangeTextField</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194519039-c29e31b2-ec7a-4c74-8489-798c77147807.svg"/>
+        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TagControl">Tags</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190429115-5bad62fa-ed9c-4f54-a939-0c51b3159944.svg"/>
@@ -195,6 +199,10 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ToolBar">Toolbar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436173-db43435f-53d5-4ed4-8ce4-fbb4165a0c72.svg"/>
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineSegmentedControl">Underline Slider Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
