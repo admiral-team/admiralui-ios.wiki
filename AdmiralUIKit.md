@@ -69,7 +69,7 @@
          </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleSlider">Double Slider</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194554063-41bff33c-611a-4211-9003-6e3fec9c92a3.svg"/> 
          </td>
          <td align="center" valign="top">
             <a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleTextField">Double Text Field</a><br/><br/>
