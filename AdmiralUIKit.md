@@ -68,7 +68,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194095198-d30b8825-b448-4b55-bc47-5f33b652dfbb.svg"/> 
          </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Double Slider</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleSlider">Double Slider</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
          </td>
          <td align="center" valign="top">
