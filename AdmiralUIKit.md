@@ -51,14 +51,14 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Chat-components">Chat components</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190437286-2c1e2935-18ff-4f4a-bb3e-10c740541512.svg"/>
         </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CheckBox">CheckBox</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433536-303a0bb4-646e-4d38-a8b0-0ac6f6616e2e.svg"/>
-        </td>
     </tr>
 </table>
 <table>
     <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CheckBox">CheckBox</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433536-303a0bb4-646e-4d38-a8b0-0ac6f6616e2e.svg"/>
+        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Chips">Chips</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428601-3ad4fbc8-2241-4cb2-bd9d-144e6cf17615.svg"/>
