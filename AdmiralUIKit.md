@@ -168,7 +168,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch">Slider</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Slider">Slider</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194561156-654309dd-87f8-4e83-8b81-5dc33d45d282.svg"/>
         </td>
         <td align="center" valign="top">
