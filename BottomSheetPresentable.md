@@ -2,7 +2,7 @@
 
 Interface presentation view controller that will be presented using the PanModal transition. 
 
-<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/191910261-8cbfcfd7-4d00-46e6-998d-44516ab3d274.svg"/>
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194644711-144b1372-9139-47a9-9a5e-70b54f9bb484.svg"/>
 
 ***
 
