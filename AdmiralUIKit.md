@@ -34,6 +34,11 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190205993-e9e0da2c-17fb-4841-8e09-ab94e926b527.svg"/>           
         </td>
         <td height = "140" align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CalendarView">Calendar</a></br></p>
+            </br>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/194424374-c490f86b-46e4-4a96-93a7-70848f218c2e.svg"/> 
+         </td>
+        <td height = "140" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/BankCardTextField">CardNumber</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223123-b60d0f8a-59de-49c7-9d11-b3444c070b68.svg"/> 
@@ -70,19 +75,15 @@
             <a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleTextField">Double Text Field</a><br/><br/>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td height = "140" align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/FeedbackInputControl">Feedback</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223553-6959550c-c970-4510-bbf6-f8524893d259.svg"/> 
          </td>
-    </tr>
-</table>
-<table>
-    <tr>
-         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Horizontal Calendar</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436479-c5e0f4d8-0e49-497d-b51e-c42b40752b08.svg"/>
-        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/IconTabsSegmentControl">Icon Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435123-22a40519-1936-486d-86ac-d1b6bfe0627a.svg"/>
@@ -197,14 +198,6 @@
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineSegmentedControl">Underline Slider Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
-        </td>
-    </tr>
-</table>
-<table>
-    <tr>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/VerticalCalendar">Vertical Calendar</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436294-5567e189-cd3b-4b7f-ae24-6d4a1140b77b.svg"/>
         </td>
     </tr>
 </table>
