@@ -171,13 +171,17 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TagControl">Tags</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190429115-5bad62fa-ed9c-4f54-a939-0c51b3159944.svg"/>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch">Slider</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194519039-c29e31b2-ec7a-4c74-8489-798c77147807.svg"/>
         </td>
     </tr>
 </table>
 <table>
     <tr>
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TagControl">Tags</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190429115-5bad62fa-ed9c-4f54-a939-0c51b3159944.svg"/>
+        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Text blocks</a></p>      
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226074-d4b941c5-a3f0-4018-96af-935bbe1884a3.svg"/>
@@ -194,6 +198,10 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineSegmentedControl">Underline Slider Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/VerticalCalendar">Vertical Calendar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436294-5567e189-cd3b-4b7f-ae24-6d4a1140b77b.svg"/>
