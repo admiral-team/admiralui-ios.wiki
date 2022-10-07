@@ -171,7 +171,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CustomSwitch">Slider</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/InputRangeTextField">InputRangeTextField</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194519039-c29e31b2-ec7a-4c74-8489-798c77147807.svg"/>
         </td>
     </tr>
