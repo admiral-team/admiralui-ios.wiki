@@ -14,7 +14,11 @@ public struct ShimmerView : View
 
 # Overview
 
-In the library, the component is presented in three versions, the desired size can be set independently.
+In the library, the component is presented in three versions, the desired size can be set independently. You can also control the animation cycle by setting public properties of `ShimmerView`.
+
+# Live example
+
+<img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194552373-f2a636a7-e78b-4777-90a9-2f205c3c75ae.gif"/>
 
 # Configure a `ShimmerView `
 
