@@ -67,7 +67,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194095198-d30b8825-b448-4b55-bc47-5f33b652dfbb.svg"/> 
          </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleRangeTextField-SwiftUI">Double Slider</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DoubleRangeTextField-SwiftUI">DoubleRangeTextField</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190218873-70092b87-a1f8-427c-b9ed-5109ce5653f9.svg"/> 
          </td>
          <td align="center" valign="top">
