@@ -21,7 +21,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226265-fd4f1be5-f507-4d50-a592-1cef00658535.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Bottom-sheet</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/BottomSheetPresentable">Bottom-sheet</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436665-677f7c98-44b9-463a-9f50-f7923d1dc73b.svg"/>
         </td>
     </tr>
