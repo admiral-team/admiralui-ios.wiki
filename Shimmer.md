@@ -14,7 +14,7 @@ final public class ShimmeringView: UIView, AnyAppThemable
 
 # Overview
 
-In the library, the component is presented in three versions, the desired size can be set independently.
+In the library, the component is presented in three versions, the desired size can be set independently. You can also control the animation cycle by setting public properties of `ShimmeringView`.
 
 # Live example
 
