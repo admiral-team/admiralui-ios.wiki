@@ -5,7 +5,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607322-23f28bd9-7788-45ad-b032-3137de500777.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Paragraph-SwiftUI">Paragraph</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Paragraph">Paragraph</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607457-f794e5aa-e094-4b9d-9481-7f9a4ac1f932.svg"/>
         </td>
         <td align="center" valign="top">
