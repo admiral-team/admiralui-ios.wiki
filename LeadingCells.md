@@ -15,7 +15,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769765-762859d6-6ac4-4fae-a033-b50f582f1413.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/IconListView">ImageName</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ImageNameListView">ImageName</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769776-4b278143-fddb-4927-af4e-8cbcf94d6e66.svg"/>
         </td>
     </tr>
