@@ -15,7 +15,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810063-273fd999-1eb0-4b03-8e32-765a46ff3a91.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/IconListView-SwiftUI">IconListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/IconListView">IconListView</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810218-8840bd3b-f305-4a1c-9271-872bf66ba433.svg"/>
         </td>
     </tr>
