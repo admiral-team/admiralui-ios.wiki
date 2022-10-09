@@ -11,7 +11,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769756-e1506b88-3913-4fc8-b8ef-734788dc1f6b.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CardListView">ImageCard</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ImageCardListView">ImageCard</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769765-762859d6-6ac4-4fae-a033-b50f582f1413.svg"/>
         </td>
         <td align="center" valign="top">
