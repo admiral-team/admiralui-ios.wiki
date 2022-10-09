@@ -3,7 +3,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ArrowListView-SwiftUI">ArrowListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ArrowListView">ArrowListView</a></p>
             <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/193809649-af50acec-6a46-4494-9806-031ef56200ac.svg"/>
         </td>
         <td align="center" valign="top">
