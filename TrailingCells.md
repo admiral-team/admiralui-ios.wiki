@@ -7,7 +7,7 @@
             <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/193809649-af50acec-6a46-4494-9806-031ef56200ac.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CheckBoxListView-SwiftUI">CheckBoxListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CheckBoxListView">CheckBoxListView</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193809942-f5ca8b1f-c9e5-40cb-a40e-26c9c79a9e0a.svg"/>
         </td>
         <td align="center" valign="top">
