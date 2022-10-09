@@ -7,7 +7,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193787501-48f7c28a-2060-4d02-b7a0-9ad7d47e7b5b.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleSubtitleListView-SwiftUI">TitleSubtitle</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleSubtitleListView">TitleSubtitle</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193789715-90676aed-6c8d-4c30-a487-b332247fc29c.svg"/>
         </td>
         <td align="center" valign="top">
