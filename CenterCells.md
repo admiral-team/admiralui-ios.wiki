@@ -21,7 +21,7 @@
     </tr>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleMoreDetailTextMessageListView-SwiftUI">TitleMoreDetail</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TitleMoreDetailTextMessageListView">TitleMoreDetail</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193788158-51f4521b-ff1c-4c41-9dd5-8715652c81cb.svg"/>
         </td>
     </tr>
