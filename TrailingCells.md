@@ -33,7 +33,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810748-9f585618-dc9f-4bb9-9bca-3d93a2759d2c.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SubtitleWithImageListView-SwiftUI">SubtitleWithImageListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SubtitleWithImageListView-UIKit">SubtitleWithImageListView</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810893-21a24b2b-a756-4198-81f0-e7b72b017e7d.svg"/>
         </td>
     </tr>
