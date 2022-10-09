@@ -3,7 +3,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ArrowListView">Image</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ImageListView">Image</a></p>
             <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/194769746-52d296c6-518a-4d2f-813e-882e78815e1e.svg"/>
         </td>
         <td align="center" valign="top">
