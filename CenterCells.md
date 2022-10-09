@@ -11,7 +11,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193789715-90676aed-6c8d-4c30-a487-b332247fc29c.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SubtitleTitleListView-SwiftUI">SubtitleTitle</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/SubtitleTitleListView">SubtitleTitle</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193790036-3ba88cb5-668b-4d65-abb0-f5431e88f50c.svg"/>
         </td>
         <td align="center" valign="top">
