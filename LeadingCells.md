@@ -7,7 +7,7 @@
             <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/194769746-52d296c6-518a-4d2f-813e-882e78815e1e.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CheckBoxListView">ImageBackground</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ImageBackgroundListView">ImageBackground</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/194769756-e1506b88-3913-4fc8-b8ef-734788dc1f6b.svg"/>
         </td>
         <td align="center" valign="top">
