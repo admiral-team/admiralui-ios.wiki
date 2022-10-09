@@ -11,7 +11,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193809942-f5ca8b1f-c9e5-40cb-a40e-26c9c79a9e0a.svg"/>
         </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CardListView-SwiftUI">CardListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/CardListView">CardListView</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193810063-273fd999-1eb0-4b03-8e32-765a46ff3a91.svg"/>
         </td>
         <td align="center" valign="top">
