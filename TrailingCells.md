@@ -21,7 +21,7 @@
     </tr>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DatePercentListView">DatePercentListView</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/DatePercentListView-UIKit">DatePercentListView</a></p>
             <img width = "150" height = "150" src="https://user-images.githubusercontent.com/100690555/193810489-94d18777-b77f-4d94-9e07-f6ef3334d821.svg"/>
         </td>
         <td align="center" valign="top">
