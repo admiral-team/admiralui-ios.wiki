@@ -1,7 +1,7 @@
 <table>
     <tr>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Headers-SwiftUI">Headers</a></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Headers">Headers</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/193607322-23f28bd9-7788-45ad-b032-3137de500777.svg"/>
         </td>
         <td align="center" valign="top">
