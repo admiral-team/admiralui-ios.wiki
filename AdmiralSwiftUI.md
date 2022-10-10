@@ -24,7 +24,10 @@
 </table>
 <table>
     <tr>
-
+        <td align="center" valign="top">
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Bottom navigation</a></p>
+            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435516-be1923e0-2327-4346-9f2d-b45fd8fee2da.svg"/>
+        </td>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Buttons-SwiftUI">Buttons</a></p>
             <br/>
