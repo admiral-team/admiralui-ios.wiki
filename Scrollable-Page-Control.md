@@ -12,14 +12,14 @@ An element displays a row of indicator ellipses, each of which represents a page
 public class ScrollablePageControl: UIView, AppThemeable
 ```
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194099757-2133b9d5-eed9-44da-ad7e-99d1bc31762d.gif"/>
+
 # Overview
 
 The scrolling row of indicators helps people navigate the list to find the page they want. Page controls can handle an arbitrary number of pages, making them particularly useful in situations where people can create custom lists.
 Page controls appear as a series of indicator ellipse by default, representing the available pages. A solid ellipse denotes the current page. Visually, these ellipses are always equidistant, and are clipped if too many appear onscreen.
-
-# Live example
-
-<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194099757-2133b9d5-eed9-44da-ad7e-99d1bc31762d.gif"/>
 
 # Configure a `ScrollablePageControl`
 Configuration a ScrollablePageControl with five indicators and first current page.
