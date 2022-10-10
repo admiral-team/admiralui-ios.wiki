@@ -12,6 +12,7 @@ A control for selecting range of values from two values.
 public class DoubleInputRangeTextField: UIView, AnyAppThemable, AccessibilitySupport
 ```
 
+
 # Overview
 
 DoubleRangeTextField allows you to select a value from the indicated range by swiping or using manual input.
