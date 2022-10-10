@@ -12,6 +12,10 @@ An ellipse view contains icon and text
 open class TagControl<T: UIView, V: UIView>: UIControl, AnyAppThemable, AccessibilitySupport
 ```
 
+# Live example 
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194041037-77c5cb24-3dac-4ca0-81c4-a655d2bba1e8.gif"/>
+
 # Overview
 
 The Chips and Tags component groups allow users to quickly enter information, make selections, filter content, or trigger actions. A group of such components should be displayed sequentially, and the content of each component should be short with a clear call to action, which can be supported by an additional graphic element (icon) or emoji.
