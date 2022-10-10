@@ -20,10 +20,6 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/BottomSheetPresentable">Bottom-sheet</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436665-677f7c98-44b9-463a-9f50-f7923d1dc73b.svg"/>
         </td>
-        <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Bottom navigation</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435516-be1923e0-2327-4346-9f2d-b45fd8fee2da.svg"/>
-        </td>
     </tr>
 </table>
 <table>
