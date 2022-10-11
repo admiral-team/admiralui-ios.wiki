@@ -1,6 +1,6 @@
 ## Class 
 
-A horizontal control that consists of multiple segments with custom view, each segment functioning as a discrete text button.
+A horizontal control made of multiple segments with icons and text.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190435210-a891be26-4750-461d-ae75-3a0f593a7f4a.svg"/>
 
