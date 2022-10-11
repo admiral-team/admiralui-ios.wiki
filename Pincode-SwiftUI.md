@@ -1,6 +1,6 @@
 ## Struct 
 
-A control of the entered user characters.
+A view with dots element for secure pin code entry
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190223308-7f000a2c-d23e-4f5d-9ec9-b01a618ebbb9.svg"/> 
 
@@ -14,7 +14,7 @@ public struct PinCodeKeyboard: View
 
 # Overview
 
-Used for secure password entry
+Pin code input field with the ability to enter from 2 to 10 values. It is possible to switch the state and number of values ​​of each input through variants.
 
 # Live example 
 
