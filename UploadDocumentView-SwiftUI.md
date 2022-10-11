@@ -22,16 +22,27 @@ The component that presents a view with loader for uploading and downloading tas
 
 # Configure a Upload Document 
 
-To create an upload document create the model with initial parameters 
+To create an upload document create the model with parameters 
 
 ```
 let testModel = UploadDocument(
-   state: .loading,
+   state: .default,
    direction: .left,
    fileName: "File.pdf",
    fileSize: "65,6 МБ",
    time: "14:52",
    status: .sent
+)
+UploadDocumentView(model: testModel)
+```
+
+*** 
+
+Active the uploading progress indicator by changing state to .loading
+
+```
+let testModel = UploadDocument(
+   state: .loading,
 )
 UploadDocumentView(model: testModel)
 ```
