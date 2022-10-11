@@ -14,7 +14,7 @@ public struct ActionBarView: View
 
 # Overview
 
-The component exists in various forms, and depending on the purpose, one or another option is used. You create a `ActionBarView` by providing an `actions` and `style`
+Swipe action can be displayed when an row on a table view swiped. The action can be displayed right and can be displayed with a custom tint color and a system image. You create a `ActionBarView` by providing an `actions` and `style`
 
 There is two available styles for ActionBarView:
 
