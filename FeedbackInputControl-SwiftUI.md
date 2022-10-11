@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A control for presenting star rating with touch and swipe actions.
 
@@ -15,6 +15,10 @@ public struct FeedbackInputControl: View
 # Overview
 
 Feedback control is ideal choice for receive feedback from user.
+
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/195095098-48ae8b1a-25b1-42ce-be66-6c3455f6d5d0.gif"/>
 
 # Configure a Feedback input control
 
