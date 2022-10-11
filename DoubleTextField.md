@@ -16,6 +16,10 @@ public class DoubleTextField<T1, T2>: UIView, AnyAppThemable, AccessibilitySuppo
 
 Complex element contains two textfield which inheritance class TextField. Also you can set width relation between textfields.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195093498-f110339c-d149-4d0d-af95-034c8b67c7be.gif"/>
+
 # Configure a Double text field
 
 For configuration text field need set two text field and property alignment, which means relation between them. Property alignment can be of three types. The first is set fixed width for first text field, the second type is set fixed width for second text field, The last is ratio between two text fields. If you set ratio 1, then width textfields will equal.
