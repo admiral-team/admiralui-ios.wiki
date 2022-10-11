@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A view that shows that a task is in progress.
 
@@ -14,7 +14,7 @@ public class ActivityIndicator: UIView, AnyAppThemable
 
 # Overview
 
-Circular progress indicator, which spins to indicate that the application is busy. You control when an activity indicator animates by calling the startAnimating() and stopAnimating() methods.
+Circular progress indicator, which spins to indicate that the application is busy.
 
 # Live example
 
