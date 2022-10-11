@@ -16,6 +16,10 @@ public struct StandardTab: View
 
 A horizontal control that consists of multiple segments, each segment functioning as a discrete text button. The component is used to switch between two or three tabs. StandardTab is presented in two versions without additional indentation.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195123914-b03ce852-d731-4b1c-91cb-81f8e7cf7d12.gif"/>
+
 ## Configure a `StandardTab`:
 ```
 @State private var selectedItem: Int = 0
