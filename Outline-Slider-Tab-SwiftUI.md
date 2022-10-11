@@ -20,7 +20,7 @@ A horizontal scrollable segmented control is a linear set of two or more segment
 
 <img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/195105346-3fbd8a03-283b-4b9a-94fd-8bf0c8ddc97c.gif"/>
 
-# Configure a `OutlineSliderTab`
+# Configure a Outline Slider Tab
 
 ```
  OutlineSliderTab(
