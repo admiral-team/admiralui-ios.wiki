@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-OutlineSliderTab - A horizontal control with scroll that consists of multiple segments, each segment functioning as a discrete text button.
+An object with horizontal control and scroll that consists of multiple segments, each segment functioning as a discrete text button.
 
 <img width = "400" height = "350" src="https://user-images.githubusercontent.com/100690555/190435347-da5f51f9-b24e-4600-bd01-ad75952faa90.svg"/>
 
