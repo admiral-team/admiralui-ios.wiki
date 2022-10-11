@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 An object that displays an editable text area in your interface.
 
