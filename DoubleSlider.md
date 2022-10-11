@@ -18,7 +18,7 @@ Component present a view with lower and upper thumb image with line of progress.
 
 # Live example
 
-<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195091459-a685dec9-4647-447b-849c-cc9867a30a0d.gif"/>
+<img width = "100" height = "700" src="https://user-images.githubusercontent.com/8963238/195091459-a685dec9-4647-447b-849c-cc9867a30a0d.gif"/>
 
 # Configure a `DoubleSlider`
 
