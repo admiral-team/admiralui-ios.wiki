@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-A custom control that toggles between on and off states.
+A control that offers a binary choice, such as on/off.
 
 <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433637-76f3f4c6-2ef3-4597-bf7b-e60cb4896a91.svg"/>
 
@@ -14,7 +14,7 @@ public struct CustomSwitch: View
 
 # Overview
 
-Switch Used in situations where it is necessary to switch between two equivalent states or enable a function. A view in the Default, Active, Disabled, and Disabled Active states. You can also select both separately and with text or on the right (individual components).
+Used to toggle the on/off state of a single setting. When a person manipulates the switch control (“flips” it), it triggers the valueChanged event.
 
 # Live example
 
