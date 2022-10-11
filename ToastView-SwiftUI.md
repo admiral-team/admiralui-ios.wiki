@@ -29,6 +29,11 @@ The second type is action type for presenting on bottom screen and toast view co
 
 <img width = "700" height = "400" src="https://user-images.githubusercontent.com/8963238/193405742-70d4f8dd-e858-4014-963f-ff7659acb830.svg"/>
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195115000-ff07cc1c-0e50-4951-a436-40007bbf99be.gif"/>
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195115333-ab1e9520-3d59-40cb-906d-4186824ff117.gif"/>
+
 # Configure a `ToastView`
 
 ```
