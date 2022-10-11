@@ -16,6 +16,10 @@ public struct OutlineSliderTab: View
 
 A horizontal scrollable segmented control is a linear set of two or more segments, each of which functions as a button. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
 
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/195105346-3fbd8a03-283b-4b9a-94fd-8bf0c8ddc97c.gif"/>
+
 # Configure a `OutlineSliderTab`
 
 ```
