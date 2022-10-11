@@ -18,28 +18,45 @@ Badge is a component that usually complements other components and shows quantit
 
 # Configure a `BadgeView`
 
-For configuration badge with style and image you need set value and image.
+For configuration badge view need set text.
 ```
 BadgeView(
    badgeStyle: .error,
-   value: 1,
-   content: {
-       AssetSymbol.Category.Outline.acuringFuture.image
-           .resizable()
-           .aspectRatio(contentMode: .fit)
-           .frame(width: 50.0, height: 50.0, alignment: .center)
-   }
+   value: 1
 )
 ```
 
-If you don't want show text of badge view. You can set text nil, then badge will present by point.
+***
+
+Also you can set style for background presentation. For example, if you want show badge with error, we recommend use style error.
 
 ```
 BadgeView(
-   badgeStyle: .default,
+   badgeStyle: .error,
    value: nil
 )
 ```
+
+<img width = "200" height = "150" src="https://user-images.githubusercontent.com/8963238/193580412-3ec386e7-0488-439f-bd53-e7df94d9493e.svg"/>
+
+***
+
+
+Also you can set an image by passing content property in the initializer.
+
+```
+ BadgeView(
+     badgeStyle: .default,
+     value: nil,
+     content: {
+            Image("Your image")
+             .resizable()
+             .aspectRatio(contentMode: .fit)
+             .frame(width: 50.0, height: 50.0, alignment: .center)
+     }
+ )
+```
+
 
 ## Contribution
 
