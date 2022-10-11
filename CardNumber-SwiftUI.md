@@ -20,15 +20,51 @@ Text field serves for entering bank card number. Text field contains input text,
 
 <img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195056200-ff26ed53-312f-4da4-9ac9-91eda1313e2b.gif"/>
 
-# Configure a `BankCardTextField`
+# Configure a Text Field
 
 ```
 BankCardTextField(
-     value: .constant("Text"),
-     state: .normal,
-     contentType: .numberPad,
+     value: .constant(""1111 2222 3333 4444""),
      placeholder: "1111 2222 3333 4444",
-     info: .constant("Info")
+     info: .constant("Additional text")
+)
+```
+
+Text field may be in three state.
+
+### Default
+
+The normal state of the field in which the user can edit textfield
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194311609-14bc7dd8-295c-49d4-9e2e-97e4ce44adc3.svg"/>
+
+```
+BankCardTextField(
+ state: .normal
+)
+```
+
+### Error
+
+The error state is useful to show the user an error.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194311875-721da1af-adb3-47f5-9272-3195865a9d69.svg"/>
+
+```
+BankCardTextField(
+ state: .error
+)
+```
+
+### Disabled
+
+The disabled state disable user input and hide input text.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194311994-9dc892d6-6f3b-42ab-aaf0-4f71bf39f5a7.svg"/>
+
+```
+BankCardTextField(
+ state: .disabled
 )
 ```
 
