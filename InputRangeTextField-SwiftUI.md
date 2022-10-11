@@ -17,6 +17,10 @@ public struct InputRangeTextField<T>: TextFieldInput, AccessabilitySupportUIKit,
 An input field with a slider allows you to select a value from the indicated range by swiping or using manual input.
 Any text value (rubles, dollars, days, years, etc.) can be added to the range. In this case, the value is substituted only in the input field. The Input Range element can be used independently of the input field. Change the position of the slider: In the layers, select Change kerning, then in the text options change the Letter Spacing (Kerning) parameter
 
+# Live example
+
+<img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194521277-8d0b1e9e-777f-40f2-921f-f3ecce458726.gif"/> 
+
 # Configure a `InputRangeTextField`
 
 ```
