@@ -68,7 +68,7 @@ BankCardTextField(
 )
 ```
 
-# Configure a `BankCardTextField` with text formatter
+# Configure a text field with text formatter
 
 ```
 BankCardTextField(
