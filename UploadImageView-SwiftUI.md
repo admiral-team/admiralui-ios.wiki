@@ -16,6 +16,10 @@ public struct UploadImageView: View
 
 The component displays sent and received messages containing photos with progress indicators and chat status. 
 
+# Live example
+
+<img width = "256" height = "136" src="https://user-images.githubusercontent.com/100690555/195087341-235f4bc8-d901-4ee0-b070-9c30b1571f2a.gif"/>
+
 # Configure a `UploadImageView`
 
 ```
