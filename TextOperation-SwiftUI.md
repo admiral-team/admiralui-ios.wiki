@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-The component displays sent and received messages showing operations on banking products. 
+A view with title, time description and status.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193514923-22cf6554-b152-403b-b11a-9090d13fc0c4.svg"/>
 
@@ -14,9 +14,15 @@ public struct TextOperationView: View
 
 # Overview
 
-The component that presents a rounded view with title, description and status.
+The component displays sent and received messages showing operations on banking products. 
 
-# Configure a `TextOperationView`
+# Live example
+
+<img width = "420" height = "750" src="https://user-images.githubusercontent.com/100690555/195084302-326b2d18-4846-461a-a665-4cde45b68f88.png"/>
+
+# Configure a Text Operation View
+
+Configure a text operation view with .success style 
 
 ```
 TextOperationView(
@@ -28,6 +34,19 @@ TextOperationView(
  description: "НПО «Ромашка»"
 )
 ```
+
+*** 
+
+Configure a text operation view with .error style 
+
+TextOperationView(
+ style: .error,
+ chatStatus: .receive,
+ direction: .left,
+ time: "21:21",
+ title: "+ 35 000 ₽",
+ description: "НПО «Ромашка»"
+)
 
 ## Contribution
 
