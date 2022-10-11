@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 The appearance and behavior of a toggle.
 
@@ -14,7 +14,7 @@ public struct RadioControl: View
 
 # Overview
 
-Used to select between a number of mutually exclusive values. When one radio button in a group is selected, the other radio buttons in the group cease to be selected. 
+Used to select between a number of mutually exclusive values. When one radio button in a group is selected, the other radio buttons in the group cease to be selected.
 
 # Live example
 
