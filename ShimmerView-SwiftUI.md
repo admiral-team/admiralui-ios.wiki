@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 An element that displays the loading of a row, an element, or an entire block
 
@@ -14,7 +14,7 @@ public struct ShimmerView : View
 
 # Overview
 
-In the library, the component is presented in three versions, the desired size can be set independently. You can also control the animation cycle by setting public properties of `ShimmerView`.
+The component can be used as loading indicator for banking products.
 
 # Live example
 
