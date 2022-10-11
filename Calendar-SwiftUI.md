@@ -76,6 +76,34 @@ CalendarView(
 )
 ```
 
+# Configure a horizontal calendar view
+
+For configuration horizontal calendar view need set type horizontal in constructor, also set _CalendarDataSource_ and _CalendarDelegate_ delegates and after call method reload data.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194427208-d2f31ebf-fd1e-4f7c-9aa7-9fac27c8fcad.svg"/>
+
+```
+CalendarView(
+   type: .horizontal,
+   startDate: startDate,
+   endDate: endDate,
+   monthYearDate: Date(),
+   notActiveAfterDate: Date(),
+   pointDates: [Date()]
+)
+```
+
+Horizontal calendar view setting the same as vertical calendar.
+
+# Handle date selection
+
+```
+CalendarView(
+   selectedStartDate: $selectedStartDate,
+   selectedEndDate: $selectedEndDate,
+)
+```
+
 ## Contribution
 
 You can help us to find bugs or ask us to add features.
