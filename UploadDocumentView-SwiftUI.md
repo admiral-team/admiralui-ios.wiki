@@ -16,6 +16,10 @@ public struct UploadDocumentView: View
 
 The component that presents a view with loader for uploading and downloading tasks.
 
+# Live example 
+
+<img width = "400" height = "80" src="https://user-images.githubusercontent.com/100690555/195085572-df6db3f9-c656-4bf7-b98c-c224c5cd970a.gif"/>
+
 # Configure a Upload Document 
 
 To create an upload document create the model with initial parameters 
