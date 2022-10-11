@@ -14,6 +14,10 @@ public class BankCardTextField: TextFieldInput, AnyAppThemable, AccessibilitySup
 
 Text field serves for entering bank card number. Text field contains input text, placeholder, input text, helper text or error message, right view.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195056200-ff26ed53-312f-4da4-9ac9-91eda1313e2b.gif"/>
+
 # Configure a Text Field
 
 Configuration a text field the similar UITextField. This example show how set text for input text, text for placeholder and text for helper text label.
