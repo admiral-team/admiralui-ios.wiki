@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 An element element with fixed height.
 
