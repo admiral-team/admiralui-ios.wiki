@@ -16,7 +16,7 @@ public struct InformerTab: View
 
 The component is used to switch between two or three tabs.
 
-# Configure a `InformerTab `
+# Configure a Informer Tab
 
 ```
 @State private var selectedItem: Int = 0
