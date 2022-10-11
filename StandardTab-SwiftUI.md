@@ -1,6 +1,6 @@
 ## Class 
 
-A horizontal control that consists of multiple segments, each segment functioning as a discrete text button.
+A horizontal control that consists of multiple segments, each segment functioning as a discrete button.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190433761-bf574960-ee0d-4030-aae3-9e06438035a7.svg"/>
 
@@ -14,7 +14,7 @@ public struct StandardTab: View
 
 # Overview
 
-A horizontal control that consists of multiple segments, each segment functioning as a discrete text button. The component is used to switch between two or three tabs. StandardTab is presented in two versions without additional indentation.
+A segmented control is a linear set of two or more segments, each of which functions as a button. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content. This control scaled to all with.
 
 # Live example
 
