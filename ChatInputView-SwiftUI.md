@@ -20,21 +20,40 @@ The component for typing a text message and sending message.
 
 <img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/195082580-d1072a3e-55a3-4c92-8c4a-1d43953f61cc.gif"/>
 
-# Configure a `ChatInput`
+# Configure a Chat Input
+
+Configure a chat input with default parameters:
 
 ```
  ChatInput(
      .constant("Text"),
-     contentType: .default,
-     returnKeyType: .send,
-     autocapitalizationType: .none,
-     autocorrectionType: .default,
-     isResponder: .constant(false),
      placeholder: "Введите сообщение",
      tapSendButton: {},
      tapFileButton: {},
      isShowFileButton: true
- )
+)
+```
+
+***
+
+Control an autocapitalizationType and autocorrectionType
+
+```
+ChatInput(
+  autocapitalizationType: .none,
+  autocorrectionType: .default,
+)
+```
+
+***
+
+Set maximum number of lines and max height of chat input
+
+```
+ChatInput(
+  maxHeight: 300,
+  maxNumberOfLines: 10,
+)
 ```
 
 ## Contribution
