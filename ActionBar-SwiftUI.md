@@ -29,6 +29,8 @@ There is two available styles for ActionBarView:
 
 # Configure a `ActionBarView` - Default
 
+For configuration ActionBar Default you must create ActionItemBarAction for presenting in Action bar. After you can configure Action bar with passed actions and `.default` style.
+
 ```
 let actions = [
   ActionItemBarAction(
@@ -48,6 +50,8 @@ ActionBarView(actions: actions, style: .default)
 ```
 
 # Configure a `ActionBarView` - Secondary
+
+For configuration ActionBar Secondary you must create ActionItemBarAction for presenting in Action bar. After you can configure Action bar with passed actions and `.secondary` style.
 
 ```
 let actions = [
