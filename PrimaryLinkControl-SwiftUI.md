@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 Visual elements that convey a specific action or intention in response to user interactions.
 
