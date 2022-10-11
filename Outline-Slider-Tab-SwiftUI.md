@@ -14,7 +14,7 @@ public struct OutlineSliderTab: View
 
 # Overview
 
-`OutlineSliderTab` - A horizontal control with scroll that consists of multiple segments, each segment functioning as a discrete text button. Has a border along the contour of the view. The component is used to switch between multiple tabs. OutlineSliderTab is presented in one version with already planned margins - 16 pixels on the left and 8 pixels on top and bottom. You have the ability to enable and disable tabs, change the order of selected tabs.
+A horizontal scrollable segmented control is a linear set of two or more segments, each of which functions as a button. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
 
 # Configure a `OutlineSliderTab`
 
