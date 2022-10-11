@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A header with header title and subtitle.
 
