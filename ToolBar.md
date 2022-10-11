@@ -26,10 +26,10 @@ Configure vertical ToolBar width four toolbar items and first selected item
 
 ```
 private let toolbar = Toolbar()
-private let item1 = ToolbarItem(title: "Оплатить", image: Asset.Toolbar.card.image)
-private let item2 = ToolbarItem(title: "Пополнить", image: Asset.Toolbar.getCash.image)
-private let item3 = ToolbarItem(title: "Подробнее", image: Asset.Toolbar.info.image)
-private let item4 = ToolbarItem(title: "Настройки", image: Asset.Toolbar.settings.image)
+private let item1 = ToolbarItem(title: "Pay", image: UIImage())
+private let item2 = ToolbarItem(title: "Add", image: UIImage())
+private let item3 = ToolbarItem(title: "More", image: UIImage())
+private let item4 = ToolbarItem(title: "Setting", image: UIImage())
 
 toolbar.setItems(items: [item1, item2, item3, item4])
 toolbar.style = .vertical
