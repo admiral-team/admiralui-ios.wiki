@@ -14,7 +14,7 @@ public struct CurrencyView: View
 
 # Overview
 
-The component is mainly used to display exchange rates, but it can also be used to display any tabular data. It is possible to change the number of lines in layers. You can also select any display of rows with icons through the right panel.
+The component is mainly used to display exchange rates, but it can also be used to display any tabular data.
 
 # Live example
 
