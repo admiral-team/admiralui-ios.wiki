@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A control that displays one or more buttons vertically or horizontally
 
