@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-The component that presents background image with loader for uploading and downloading tasks that contains photos.
+A view with background image with progress indicator and chat status.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193515087-936bfa5b-ade6-49c9-874a-cbc2c31b1b6f.svg"/>
 
@@ -14,21 +14,29 @@ public struct UploadImageView: View
 
 # Overview
 
-The component displays sent and received messages containing photos.
+The component displays sent and received messages containing photos with progress indicators and chat status. 
 
 # Configure a `UploadImageView`
 
 ```
 let testModel = UploadImageModel(
-        isLoading: .constant(true),
-        time: "14:52",
-        backgroundImage: nil,
-        uploadStatus: .read
+  isLoading: .constant(false),
+  time: "14:52",
+  backgroundImage: nil,
+  uploadStatus: .read
 )
-UploadImageView(
-   model: testModel,
-   cornersStyle: .rightSide
+UploadImageView(model: testModel, cornersStyle: .rightSide)
+```
+
+***
+
+Active the progress indicator
+
+```
+let testModel = UploadImageModel(
+  isLoading: .constant(true)
 )
+UploadImageView(model: testModel, cornersStyle: .rightSide)
 ```
 
 ## Contribution
