@@ -16,6 +16,10 @@ public protocol BottomSheetPresentable: AnyObject
 
 Interface serves for presenting view controller by PanModal transition. This view of controller is bottom sheet view. Bottom sheets are surfaces containing supplementary content that are anchored to the bottom of the screen. For example, you can see work bottom sheet in Apple maps.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195054493-20c3afe3-de7e-46ef-8c97-3892e60e34e0.gif"/>
+
 # Configure a Bottom Sheet
 
 For configuration PanModal transition in your controller need that your UIViewController comply with the protocol _BottomSheetPresentable_. After need implement property _panScrollable_, you need show our object which inhered UIViewScroll.
