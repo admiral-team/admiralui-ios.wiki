@@ -16,6 +16,10 @@ public class InformerTabSegmentedControl: TabSegmentedControl, SegmentControlCon
 
 A segmented control can display a title and subtitle. When you add and remove segments, you can request that the action be animated with sliding and fading effects.
 
+# Live example
+
+<img width = "400" height = "200" src="https://user-images.githubusercontent.com/8963238/195141061-6b9a5115-340e-4239-b9ef-34001d0ffe48.gif"/>
+
 # Configure an Informer Tab Segmented Control
 Configuration an informer tab segmented control the similar UISegmentedControl, but for useful we added constructor with title and subtitle.
 
