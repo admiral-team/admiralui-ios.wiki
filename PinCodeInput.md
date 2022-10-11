@@ -16,6 +16,10 @@ open class PinCodeInput: CodeInputControl, AnyAppThemable
 
 Pin code input field with the ability to enter from 2 to 10 values. It is possible to switch the state and number of values ​​of each input through variants.
 
+# Live example 
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194074927-088cc615-0fe1-4ff2-ab63-669311abd477.gif"/>
+
 # Configure a `PinCodeKeyboard`
 Configure PinCodeKeyboard with eight items count and method for enter secure text and remove secure text
 
