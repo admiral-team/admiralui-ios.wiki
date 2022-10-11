@@ -22,6 +22,10 @@ There are for available states:
  - disabled
  - readOnly
 
+# Live example
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/195138976-705cef10-c10e-4df4-ab6e-31c4b9c463b2.gif"/>
+
 # Configure a `OTPTextField `
 
 Text field may be in three state.
