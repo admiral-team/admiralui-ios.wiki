@@ -16,6 +16,10 @@ public class UnderlineSegmentedControl: BaseUnderlineSegmentedControl, AnyAppThe
 
 A scrollable horizontal segmented control is a linear set of two or more segments, each of which functions as a button. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194034091-829f843b-8586-45d1-8d81-9703a595415d.gif"/>
+
 # Configure a Underline Segmented Control
 Configuration a Underline Segmented Control the similar UISegmentedControl, but for useful we added constructor with titles.
 
