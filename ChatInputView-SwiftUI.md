@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-A view for chat input message and add files
+A view that displays the input text view with send button and file handle button.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193514853-8a0741a3-d8ca-4dc0-baad-a503c690c1e1.svg"/>
 
@@ -14,7 +14,11 @@ public struct ChatInput: View, AccessabilitySupportUIKit
 
 # Overview
 
-The component for typing a text message.
+The component for typing a text message and sending message.
+
+# Live example 
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/195082580-d1072a3e-55a3-4c92-8c4a-1d43953f61cc.gif"/>
 
 # Configure a `ChatInput`
 
