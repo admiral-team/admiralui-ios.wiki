@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A control for selecting a single value from a continuous range of values
 
