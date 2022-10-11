@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-The label that marks and catalogs information to facilitate the search process. When you click on a tag, all elements with this tag are loaded.
+A view that marks and catalogs information to facilitate the search process.
 
 <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190429115-5bad62fa-ed9c-4f54-a939-0c51b3159944.svg"/>
 
@@ -20,19 +20,7 @@ public struct TagControl: View
 
 The Chips and Tags component groups allow users to quickly enter information, make selections, filter content, or trigger actions. A group of such components should be displayed sequentially, and the content of each component should be short with a clear call to action, which can be supported by an additional graphic element (icon) or emoji.
 
-
-A label that marks and catalogs information to facilitate the search process. They can be either active (clickable) or inactive. 
-
-In the library, the component is presented in five types: 
-- Primary
-- Additional
-- Success
-- Attention
-- Error.
-
- Additionally, it is possible to change the composition of attributes through Variants. The width of the component depends on the content.
-
-# Configure a `TagControl`
+# Configure a Tag Control
 
 ```
 TagControl(
