@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A view object for present action bar.
 
