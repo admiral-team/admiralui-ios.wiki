@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 The component that let users select a date, or a range of dates
 
