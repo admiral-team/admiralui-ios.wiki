@@ -1,5 +1,7 @@
 ## Chat components
 
+The number of visual components that can be used for chat
+
 <table>
     <tr>
         <td align="center" valign="top">
