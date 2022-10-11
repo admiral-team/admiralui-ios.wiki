@@ -14,7 +14,7 @@ public struct InformerTab: View
 
 # Overview
 
-The component is used to switch between two or three tabs. Custom View has - an expanded informer component, the position of which under InformerTab.
+The component is used to switch between two or three tabs.
 
 # Configure a `InformerTab `
 
