@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-A control of the entered user characters. Used for secure password entry
+A control of the entered user characters.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190223308-7f000a2c-d23e-4f5d-9ec9-b01a618ebbb9.svg"/> 
 
@@ -14,7 +14,7 @@ public struct PinCodeKeyboard: View
 
 # Overview
 
-A control of the entered user characters. Used for secure password entry
+Used for secure password entry
 
 # Live example 
 
