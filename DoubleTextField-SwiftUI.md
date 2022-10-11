@@ -14,14 +14,7 @@ public struct DoubleTextField<T1, T2>: View where T1: TextFieldInput, T2: TextFi
 
 # Overview
 
-Double input in one line, presented in two dimensions 50/50 and 70/30 as a percentage.
-
-There are four available states:
-
-- normal
-- error
-- disabled
-- readOnly
+Complex element contains two textfield which inheritance class TextField. Also you can set width relation between textfields.
 
 # Live example
 
