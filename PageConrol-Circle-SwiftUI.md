@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-A horizontal page control logically corresponds to the Circle option, while there is an additional option to switch pages using a swipe of the whole page. Additionally, when using this option, it is necessary to provide for the use of the “Next” button.
+The view that display circle view with progress indicator.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190432019-33347b6d-96ea-45f2-9264-6d43716a43d0.svg"/>
 
@@ -18,8 +18,7 @@ public struct CirclePageControlStyle: ButtonStyle
 
 # Overview
 
-A group of components is used for navigation and indicates the number of possible pages (steps), the library is present in two versions: Circle and Liner
-
+A group of components is used for navigation and indicates the number of possible pages (steps).
 # Configure a `CirclePageControlStyle`
 
 ```
