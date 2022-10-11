@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 The component that shows a quantitative value, usually complements other components, for example, to show the number of alerts in the Bottom navigation or Toolbar section
 
@@ -14,37 +14,30 @@ public struct BadgeView<Content>: View where Content: View
 
 # Overview
 
-The Badge component shows a quantitative value, usually in addition to other components, for example, show the number of alerts in the Bottom navigation or Toolbar
+Badge is a component that usually complements other components and shows quantitative scores. For example, a tabs component can show the number of items in a bookmark. Or show the number of notifications in the notification panel.
 
-In the library, the component is presented in two sizes: S and M, in five types: Primary, Additional, Success, Attention and Error, as well as in two states of each: Default and Disabled, any of them can be used to display statuses and states, if necessary. In a single size - 16x16 px.
+# Configure a `BadgeView`
 
-# Configure a `BadgeView` with number 
-
+For configuration badge with style and image you need set value and image.
 ```
 BadgeView(
-   badgeStyle: .default,
+   badgeStyle: .error,
    value: 1,
    content: {
        AssetSymbol.Category.Outline.acuringFuture.image
            .resizable()
            .aspectRatio(contentMode: .fit)
-           .frame(width: 50.0, height: 50.0, alignment: /*@START_MENU_TOKEN@*/.center/*@END_MENU_TOKEN@*/)
+           .frame(width: 50.0, height: 50.0, alignment: .center)
    }
 )
 ```
 
-# Configure a `BadgeView` without number 
+If you don't want show text of badge view. You can set text nil, then badge will present by point.
 
 ```
 BadgeView(
    badgeStyle: .default,
-   value: nil,
-   content: {
-       AssetSymbol.Category.Outline.acuringFuture.image
-           .resizable()
-           .aspectRatio(contentMode: .fit)
-           .frame(width: 50.0, height: 50.0, alignment: /*@START_MENU_TOKEN@*/.center/*@END_MENU_TOKEN@*/)
-   }
+   value: nil
 )
 ```
 
