@@ -1,6 +1,6 @@
 ## Struct 
 
-A control that displays one or more buttons vertically or horizontally
+A control that displays one or more buttons vertically or horizontally edge of your interface.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190436173-db43435f-53d5-4ed4-8ce4-fbb4165a0c72.svg"/>
 
