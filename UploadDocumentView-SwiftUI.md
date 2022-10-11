@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-The component that presents a view with loader for uploading and downloading tasks.
+A view with progress indicator, title, status and file information.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193515043-ab3b2980-200b-4f7c-b605-fc2e1fa1ae4f.svg"/>
 
@@ -14,18 +14,20 @@ public struct UploadDocumentView: View
 
 # Overview
 
-The component displays sent and received file or documents.
+The component that presents a view with loader for uploading and downloading tasks.
 
-# Configure a `UploadDocument `
+# Configure a Upload Document 
+
+To create an upload document create the model with initial parameters 
 
 ```
 let testModel = UploadDocument(
-         state: .loading,
-         direction: .left,
-         fileName: "File.pdf",
-         fileSize: "65,6 МБ",
-         time: "14:52",
-         status: .sent
+   state: .loading,
+   direction: .left,
+   fileName: "File.pdf",
+   fileSize: "65,6 МБ",
+   time: "14:52",
+   status: .sent
 )
 UploadDocumentView(model: testModel)
 ```
