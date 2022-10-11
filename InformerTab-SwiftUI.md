@@ -16,6 +16,10 @@ public struct InformerTab: View
 
 The component is used to switch between two or three tabs.
 
+# Live example
+
+<img width = "400" height = "150" src="https://user-images.githubusercontent.com/8963238/195141061-6b9a5115-340e-4239-b9ef-34001d0ffe48.gif"/>
+
 # Configure a Informer Tab
 
 ```
