@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-A view for chat message.
+A view for chat message with title time and status
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/193514721-84935201-70a3-486f-9748-a16c92e05f95.svg"/>
 
@@ -14,21 +14,33 @@ public struct ChatBubbleView: View
 
 # Overview
 
-The component displays sent and received text messages, it is presented in two versions: Outgoing (outgoing in interactive color) and Incoming (incoming in default color). It is possible to select the status of the message, you should pay attention to the sequence of messages, the last message needs to include the Last message setting.
+The component displays sent and received text messages.
 
-For a text message, you should set the maximum width to 260px by yourself by line wrapping. Also, for short messages in text message layers, it is possible to change the position of the status and time of departure.
-
-# Configure a `ChatBubbleView`
+# Configure a Chat Bubble view
 
 ```
 ChatBubbleView(
-        text: "Hi, Andrey",
-        direction: .left,
-        time: "12:34",
-        status: .error,
-        name: "Антон"
+  text: "Text message",
+  time: "14:52",
+  name: "Татьяна"
 )
 ```
+<img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/195080885-7e79e47c-3d84-46df-979d-cc0d11bf4134.svg"/>
+
+***
+
+You can also set status of message by passing status property in the initializer:
+
+```
+ChatBubbleView(
+  text: "Text message",
+  time: "14:52",
+  name: "Татьяна",
+  status: .sent
+)
+```
+
+<img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/195080384-b0fdfc07-24b6-4a45-afc5-251e38e4fc64.svg"/>
 
 ## Contribution
 
