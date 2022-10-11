@@ -1,6 +1,6 @@
 ## Class 
 
-An object that displays an editable text area for enter sms code
+An object that displays an editable text area in your interface. It serves for entering bank card.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190223123-b60d0f8a-59de-49c7-9d11-b3444c070b68.svg"/> 
 
@@ -14,9 +14,7 @@ public struct BankCardTextField<T>: TextFieldInput, AccessabilitySupportUIKit, I
 
 # Overview
 
-An input field is a component for entering data in text form. It exists in various forms, depending on the purpose, one or another option is used. All components change their width depending on the device screen width. It does not have margins on the edges, but you can manually set the desired distance to 8 px / 16 px / 32 px through the Auto Layout settings. Component states are switched through the right Variants panel.
-
-The field for entering/scanning the card number.
+Text field serves for entering bank card number. Text field contains input text, placeholder, input text, helper text or error message, right view.
 
 # Configure a `BankCardTextField`
 
