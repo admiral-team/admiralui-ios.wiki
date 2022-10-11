@@ -1,6 +1,6 @@
 ## Class 
 
-A horizontal control that consists of multiple segments, each segment functioning as a  image with text. 
+A horizontal control made of multiple segments with icons. 
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190435123-22a40519-1936-486d-86ac-d1b6bfe0627a.svg"/>
 
@@ -14,7 +14,7 @@ public struct IconTab: View
 
 # Overview
 
-The component is used to switch between two or three tabs. It is presented in two versions without additional indentation.
+A horizontal control is a linear set of two or more segments, each of which functions as a circle button with image and text. Use a segmented control to provide closely related choices that affect an object, state, or view.
 
 # Configure a `IconTab`
 
