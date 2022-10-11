@@ -16,6 +16,10 @@ public class OTPTextField: TextFieldInput, AnyAppThemable, AccessibilitySupport
 
 Alignment text of input text is center. Text field serves for entering sms code.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195138976-705cef10-c10e-4df4-ab6e-31c4b9c463b2.gif"/>
+
 # Configure a Text Field
 Configuration a text field the similar UITextField. This example show how set text for input text, text for placeholder and text for helper text label.
 
