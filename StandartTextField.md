@@ -16,7 +16,7 @@ Text fields allow users to type text into an app. They are used to build forms, 
 
 # Live example
 
-<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195122476-f1653d19-547e-4b31-8377-cba6b0a6f781.gif"/>
+<img width = "400" height = "250" src="https://user-images.githubusercontent.com/8963238/195122476-f1653d19-547e-4b31-8377-cba6b0a6f781.gif"/>
 
 # Configure a Text Field
 
