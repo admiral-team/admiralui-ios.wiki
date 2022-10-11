@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-A view that display container with UploadingImageView components
+A view that display container with photos
 
 <img width = "300" height = "300" src="https://user-images.githubusercontent.com/100690555/194316933-de818a9f-c021-45d3-9394-8a065201289e.svg"/>
 
@@ -14,15 +14,15 @@ public struct UploadingImageGrid: View
 
 # Overview
 
-The component displays grid view with number of `UploadingImageView` components. This view can be located at the right edge and left edge. 
-
-The construction of this component occurs by passing number of models which are called `UploadImageItem`. You can also set the time and status of this component by setting public propertiers.
+The component displays grid view with number of photos. 
 
 # Live demo
 
 <img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194350193-348ba25e-684b-451f-a5ad-eb051cd93523.gif"/>
 
-# Configure a `UploadingImageGrid`
+# Configure a Uploading Image Grid
+
+To create uploading image grid configure an array with UploadImageModel
 
 ```
 let item = UploadImageModel(
@@ -33,7 +33,9 @@ let item = UploadImageModel(
 UploadingImageGrid(models: [item], direction: .left)
 ```
 
-# Changing the state of items 
+***
+
+Changing the state of items 
 
 ```
 let item = UploadImageModel(
@@ -41,6 +43,14 @@ let item = UploadImageModel(
   time: "14:52",
   backgroundImage: nil
 )
+UploadingImageGrid(models: [item], direction: .left)
+```
+
+***
+
+Changing the location of view, it can be left or right
+
+```
 UploadingImageGrid(models: [item], direction: .left)
 ```
 
