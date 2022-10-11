@@ -16,6 +16,10 @@ open class FeedbackInputControl: UIControl, AnyAppThemable
 
 Feedback control is ideal choice for receive feedback from user.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195095603-7e3d0819-868a-4b27-b221-4be4d3f8ee27.gif"/>
+
 # Configure a Feedback input control
 Configuration a Feedback input control the similar UIControl.
 
