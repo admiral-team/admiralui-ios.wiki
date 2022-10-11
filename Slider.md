@@ -22,6 +22,10 @@ Component present a view with thumb image and line of progress. You can also con
 let slider = Slider()
 ```
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195135274-c1301ebd-8108-45a8-ac7c-e093672a13af.gif"/>
+
 # Tracking slider value changes
 
 ```
