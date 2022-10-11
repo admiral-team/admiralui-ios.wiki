@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 The component is used to attract the user's attention as a message. A view with title, subtitle and image.
 
