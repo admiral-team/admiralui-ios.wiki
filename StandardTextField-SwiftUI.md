@@ -18,6 +18,10 @@ An input field is a component for entering data in text form. It exists in vario
 
 Standard input field. Optional label can be more than one line.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195122476-f1653d19-547e-4b31-8377-cba6b0a6f781.gif"/>
+
 # Configure a `StandardTextField`
 
 ```
