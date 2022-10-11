@@ -16,6 +16,10 @@ public class StandardSegmentedControl: PlainSegmentedControl, AnyAppThemable
 
 A segmented control is a linear set of two or more segments, each of which functions as a button. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195123914-b03ce852-d731-4b1c-91cb-81f8e7cf7d12.gif"/>
+
 # Configure a Standard Segmented Control
 Configuration a Standard Segmented Control the similar UISegmentedControl.
 
