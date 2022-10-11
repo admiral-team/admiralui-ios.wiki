@@ -138,7 +138,7 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190432225-7f327158-dc94-4d03-9875-d5bb14f0a4c1.svg"/>
         </td>
         <td height = "140" align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Pincode-SwiftUI">Pincode</a></br></p>
+            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/PinCodeKeyboard-SwiftUI">Pincode</a></br></p>
             </br>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190223308-7f000a2c-d23e-4f5d-9ec9-b01a618ebbb9.svg"/> 
          </td>
