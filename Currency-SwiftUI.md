@@ -1,6 +1,6 @@
 ## Class 
 
-The view for display currency
+An object that display any tabular data.
 
 <img width = "400" height = "400" src="https://user-images.githubusercontent.com/100690555/194095198-d30b8825-b448-4b55-bc47-5f33b652dfbb.svg"/> 
 
