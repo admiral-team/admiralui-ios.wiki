@@ -18,7 +18,7 @@ Complex element contains two textfield which inheritance class TextField. Also y
 
 # Live example
 
-<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195093498-f110339c-d149-4d0d-af95-034c8b67c7be.gif"/>
+<img width = "500" height = "700" src="https://user-images.githubusercontent.com/100690555/194083026-25500164-d4b4-45a1-89b4-31f017c972a9.gif"/> 
 
 # Configure a Double text field
 
