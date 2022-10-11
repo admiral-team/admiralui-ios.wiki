@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 An object that displays an editable text area for enter sms code
 
@@ -24,11 +24,47 @@ There are for available states:
 
 # Configure a `OTPTextField `
 
+Text field may be in three state.
+
+### Default
+
+The normal state of the field in which the user can edit textfield
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194308205-7cfd1a91-5ea3-4aa6-a119-0f55ab5306e3.svg"/>
+
 ```
- OTPTextField(
+OTPTextField(
     .constant("Text"),
     placeholder: "Placeholder",
-    state: .constant(.normal)
+    state: .constant(.noraml)
+)
+```
+
+### Error
+
+The error state is useful to show the user an error.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194308102-7a615598-b388-4247-add2-8bb03a8666e1.svg"/>
+
+```
+OTPTextField(
+    .constant("Text"),
+    placeholder: "Placeholder",
+    state: .constant(.error)
+)
+```
+
+### Disabled
+
+The disabled state disable user input and hide input text.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194308353-00c35b11-8942-4d27-af30-4be108adbeb3.svg"/>
+
+```
+OTPTextField(
+    .constant("Text"),
+    placeholder: "Placeholder",
+    state: .constant(.diabled)
 )
 ```
 
