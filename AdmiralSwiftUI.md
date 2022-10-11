@@ -155,10 +155,6 @@
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190215775-70b2327e-94bf-4de1-a955-486561e9e8a8.svg"/> 
        </td>
         <td align="center" valign="top">
-            <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Small-Informers-SwiftUI">Small informers</a></p>
-            <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190225894-fd797635-8c75-412a-9558-885d01581738.svg"/>
-        </td>
-        <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Spinner-SwiftUI">Spinner</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190431782-1fe31cec-7da3-47d6-a169-34d9612ac070.svg"/>
         </td>
@@ -166,14 +162,14 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/StandardTab-SwiftUI">Standart tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190433761-bf574960-ee0d-4030-aae3-9e06438035a7.svg"/>
         </td>
-    </tr>
-</table>
-<table>
-    <tr>
         <td align="center" valign="top">
             <a href = "https://github.com/admiral-team/admiralui-ios/wiki/StandardTextField-SwiftUI">Standart Text Field</a><br/><br/>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI-Controls">Static Notification</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428317-2105d857-0860-4dca-86b6-08821a28dcef.svg"/>
@@ -186,14 +182,14 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Tags-SwiftUI">Tags</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190429115-5bad62fa-ed9c-4f54-a939-0c51b3159944.svg"/>
         </td>
-    </tr>
-</table>
-<table>
-    <tr>
        <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/TextBlocks-SwiftUI">Text blocks</a></p>      
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190226074-d4b941c5-a3f0-4018-96af-935bbe1884a3.svg"/>
         </td>
+    </tr>
+</table>
+<table>
+    <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/ToastView-SwiftUI">Toast Notification</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190428086-75d66931-6883-4496-8cbb-c52b0bae1956.svg"/>
@@ -206,17 +202,12 @@
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/UnderlineTab-SwiftUI">Underline Tab</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190435414-a01f6c58-c1da-4ee3-a11d-d0a0f185fb50.svg"/>
         </td>
-    </tr>
-</table>
-<table>
-    <tr>
         <td align="center" valign="top">
             <p><a href = "https://github.com/admiral-team/admiralui-ios/wiki/Vertical-Calendar-SwiftUI">Vertical Calendar</a></p>
             <img width = "200" height = "150" src="https://user-images.githubusercontent.com/100690555/190436294-5567e189-cd3b-4b7f-ae24-6d4a1140b77b.svg"/>
         </td>
     </tr>
 </table>
-
 
 ## Contribution
 
