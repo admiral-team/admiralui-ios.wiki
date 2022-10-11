@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 An object that displays an alert message.
 
