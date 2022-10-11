@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A group of text components exists in several variants.
 
