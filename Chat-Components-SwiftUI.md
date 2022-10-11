@@ -1,5 +1,3 @@
-## Chat components
-
 The number of visual components that can be used for chat
 
 <table>
