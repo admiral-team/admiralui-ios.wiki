@@ -25,15 +25,15 @@ The control panel displays one to four control items at the bottom of the screen
 Configure vertical ToolBar width four toolbar items and first selected item
 
 ```
-    private let toolbar = Toolbar()
-    private let item1 = ToolbarItem(title: "Оплатить", image: Asset.Toolbar.card.image)
-    private let item2 = ToolbarItem(title: "Пополнить", image: Asset.Toolbar.getCash.image)
-    private let item3 = ToolbarItem(title: "Подробнее", image: Asset.Toolbar.info.image)
-    private let item4 = ToolbarItem(title: "Настройки", image: Asset.Toolbar.settings.image)
+private let toolbar = Toolbar()
+private let item1 = ToolbarItem(title: "Оплатить", image: Asset.Toolbar.card.image)
+private let item2 = ToolbarItem(title: "Пополнить", image: Asset.Toolbar.getCash.image)
+private let item3 = ToolbarItem(title: "Подробнее", image: Asset.Toolbar.info.image)
+private let item4 = ToolbarItem(title: "Настройки", image: Asset.Toolbar.settings.image)
 
-    toolbar.setItems(items: [item1, item2, item3, item4])
-    toolbar.style = .vertical
-    toolbar.selectedItem = 1
+toolbar.setItems(items: [item1, item2, item3, item4])
+toolbar.style = .vertical
+toolbar.selectedItem = 1
 ```
 
 # ToolbarDelegate
