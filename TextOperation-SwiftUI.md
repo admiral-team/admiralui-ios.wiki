@@ -39,6 +39,7 @@ TextOperationView(
 
 Configure a text operation view with .error style 
 
+```
 TextOperationView(
  style: .error,
  chatStatus: .receive,
@@ -47,6 +48,7 @@ TextOperationView(
  title: "+ 35 000 ₽",
  description: "НПО «Ромашка»"
 )
+```
 
 ## Contribution
 
