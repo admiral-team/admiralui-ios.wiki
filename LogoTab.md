@@ -16,6 +16,10 @@ public class LogoTab: PlainSegmentedControl, AnyAppThemable
 
 A segmented control is a linear set of two or more segments, each of which functions as a button with image. Use a segmented control to provide closely related choices that affect an object, state, or view. For example, a segmented control can help people switch between views in a toolbar. Avoid using a segmented control to enable actions, such as adding, removing, or editing content.
 
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194069835-d7c25428-c7aa-4876-b205-bca9d9e9b08b.gif"/>
+
 # Configure a Logo tab
 Configuration a Logo tab the similar UISegmentedControl, but for useful we added constructor with images.
 
@@ -23,10 +27,6 @@ Configuration a Logo tab the similar UISegmentedControl, but for useful we added
 let segmentControl = LogoTab(images: [UIImage(), UIImage()])
 segmentControl.selectedSegmentIndex = 0
 ```
-
-# Live example
-
-<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194069835-d7c25428-c7aa-4876-b205-bca9d9e9b08b.gif"/>
 
 # Handle a selection 
 
