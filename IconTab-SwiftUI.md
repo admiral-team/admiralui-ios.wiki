@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A horizontal control made of multiple segments with icons. 
 
