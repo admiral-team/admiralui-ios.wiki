@@ -24,6 +24,10 @@ let segmentControl = LogoTab(images: [UIImage(), UIImage()])
 segmentControl.selectedSegmentIndex = 0
 ```
 
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194069835-d7c25428-c7aa-4876-b205-bca9d9e9b08b.gif"/>
+
 # Handle a selection 
 
 You register the target-action methods for a segmented control using the _valueChanged_.
