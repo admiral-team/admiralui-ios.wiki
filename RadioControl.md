@@ -16,6 +16,10 @@ public class RadioControl: CheckControl
 
 Used to select between a number of mutually exclusive values. When one radio button in a group is selected, the other radio buttons in the group cease to be selected. 
 
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194073203-0e498759-802e-49df-9380-2e045bbc0280.gif"/>
+
 # Configure a RadioControl
 Class RadioControl inherit UIControl. Configuration selected state of RadioControl set isSelected property.
 
