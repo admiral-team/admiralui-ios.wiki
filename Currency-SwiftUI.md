@@ -1,6 +1,6 @@
 ## Class 
 
-An object that display any tabular data.
+An object that display any tabular data. It can be used for currency attachment.
 
 <img width = "400" height = "400" src="https://user-images.githubusercontent.com/100690555/194095198-d30b8825-b448-4b55-bc47-5f33b652dfbb.svg"/> 
 
@@ -20,13 +20,15 @@ The component is mainly used to display exchange rates, but it can also be used 
 
 <img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194097673-5792e9d2-0e17-44fc-a082-a118ecf3b6b7.gif"/> 
 
-# Configure a default `CurrencyView`
+# Configure a Currency View
 
 ```
 CurrencyView(currencyText: "USD", buyText: "8,65", sellText: "8,88")
 ```
 
-# Configure an icons with flags `CurrencyView`
+***
+
+You can also configure a Currency View with image and static icons of two types - up and down
 
 ```
 CurrencyView(
@@ -39,13 +41,9 @@ CurrencyView(
 )
 ```
 
-# Configure an icons `CurrencyView`
+***
 
-```
-CurrencyView(currencyText: "USD", buyText: "8,65", sellText: "8,88", firstCellType: .arrowUp, secondCellType: .arrowUp)
-```
-
-# Configure a flags `CurrencyView`
+Configure a CurrencyView with custom image
 
 ```
 CurrencyView(currencyText: "CNY", buyText: "68,65", sellText: "67,88", image: Image(uiImage: Asset.Currency.china.image))
