@@ -16,6 +16,10 @@ public class CheckBox: CheckControl
 
 Checkboxes allow the user to select one or more options from a set. Typically, you should present each checkbox option in a vertical list.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/8963238/195088998-ec926208-473e-460d-be89-d802b47a1ed1.gif"/>
+
 # Configure a CheckBox
 Class CheckBox inherit UIControl. Configuration selected state of Checkbox set isSelected property.
 
