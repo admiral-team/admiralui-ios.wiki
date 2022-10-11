@@ -1,4 +1,4 @@
-## Class 
+## Struct 
 
 A view with title and button (down).
 
