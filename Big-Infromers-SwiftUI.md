@@ -1,6 +1,6 @@
-## Class 
+## Struct 
 
-Informer is a component that used to show some information.
+A view contains title label, description label and link button.
 
 <img src="https://user-images.githubusercontent.com/100690555/193048381-1d44d9dd-3d47-4921-bbd8-a9bb0b44f7d1.svg"/>
 
@@ -14,16 +14,26 @@ public struct BigInformer: View
 
 # Overview
 
-The component is in four status colors, does not have a Pop-up. It consists of several elements that can be disabled in layers. Adapts to the width of the device screen. The maximum height of the component is 400 px.
+Informer is a component that used to show some information.
 
-# Configure a `BigInformer`
+# Configure a Big Informer View
+For configuration a big informer view need to set title text, description text and text for link button.
 
 ```
 BigInformer(
-  title: Constants.titleText,
-  subtitle: Constants.subtitleText,
-  link: Constants.linkText,
-  informerStyle: .success
+  title: "title",
+  subtitle: "description",
+  link: "link",
+)
+```
+
+Also you can set style background for big informer. For example, if you want show information with error we recommend use style _error_.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/193602796-b09448bc-82b7-44a4-94c4-37756c052c60.svg"/>
+
+```
+BigInformer(
+  style = .error
 )
 ```
 
