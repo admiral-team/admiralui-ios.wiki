@@ -21,6 +21,8 @@ public struct CirclePageControlStyle: ButtonStyle
 A group of components is used for navigation and indicates the number of possible pages (steps).
 # Configure a `CirclePageControlStyle`
 
+To create circle page control style you show pass the number of steps and style.
+
 ```
 Button(action: {}, label: {})
      .buttonStyle(CirclePageControlStyle(totalPages: 7, style: .additional))
