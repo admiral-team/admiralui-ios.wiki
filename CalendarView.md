@@ -16,6 +16,10 @@ public class CalendarView: UIView, AnyAppThemable
 
 Use a calendar view to show users specific dates that have additional information (for example, scheduled events) using decorations that you customize. You can also use a calendar view for users to select one specific date, multiple dates, or no date. Calendar can be two types: vertical and horizontal. Vertical calendar contains month views and it scrollable vertical. Horizontal calendar is complex element, which contains header, week view and month view. Header contains arrows buttons for switching months and button with year for changing year.
 
+# Live example
+
+<img width = "400" height = "700" src="https://user-images.githubusercontent.com/100690555/194031722-2fb61b95-410b-403f-ae9a-9c97306d873e.gif"/>
+
 # Configure a vertical calendar view
 
 For configuration vertical calendar view need set type vertical in constructor, also set _CalendarDataSource_ and _CalendarDelegate_ delegates and after call method reload data.
