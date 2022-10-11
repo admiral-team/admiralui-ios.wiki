@@ -20,7 +20,7 @@ Standard input field. Optional label can be more than one line.
 
 # Live example
 
-<img width = "400" height = "200" src="https://user-images.githubusercontent.com/8963238/195122476-f1653d19-547e-4b31-8377-cba6b0a6f781.gif"/>
+<img width = "400" height = "250" src="https://user-images.githubusercontent.com/8963238/195122476-f1653d19-547e-4b31-8377-cba6b0a6f781.gif"/>
 
 # Configure a `StandardTextField`
 
