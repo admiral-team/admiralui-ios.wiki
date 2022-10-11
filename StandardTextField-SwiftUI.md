@@ -1,6 +1,6 @@
 ## Class 
 
-An object that displays an editable text area
+An object that displays an editable text area in your interface.
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190206550-30e50efa-1673-4066-96d8-b333483c309d.svg" /> 
 
@@ -14,15 +14,15 @@ public struct StandardTextField<T>: TextFieldInput, AccessabilitySupportUIKit, I
 
 # Overview
 
-An input field is a component for entering data in text form. It exists in various forms, depending on the purpose, one or another option is used. All components change their width depending on the device screen width. It does not have margins on the edges, but you can manually set the desired distance to 8 px / 16 px / 32 px through the Auto Layout settings.
-
-Standard input field. Optional label can be more than one line.
+Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right icon. Text fields allow users to type text into an app. They are used to build forms, send messages, create search experiences, and more. In this recipe, explore how to create and style text fields. Text field contains input text, placeholder, input text, helper text or error message, right view.
 
 # Live example
 
 <img width = "400" height = "250" src="https://user-images.githubusercontent.com/8963238/195122476-f1653d19-547e-4b31-8377-cba6b0a6f781.gif"/>
 
 # Configure a `StandardTextField`
+
+This example show how set text for input text, text for placeholder and text for helper text label.
 
 ```
 StandardTextField(
@@ -31,6 +31,69 @@ StandardTextField(
      name: "Optional Label",
      state: .constant(.normal),
      info: .constant("Info")
+)
+```
+
+Text field may be in four state.
+
+### Default
+
+The normal state of the field in which the user can edit textfield
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
+
+```
+StandardTextField(
+  state: .constant(.normal)
+)
+```
+
+### Read Only
+The read only state disable user to modify textfield.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194292660-e7051652-2e33-4177-b15d-48001500547e.svg"/>
+
+```
+StandardTextField(
+  state: .constant(.readOnly)
+)
+```
+
+### Error
+
+The error state is useful to show the user an error.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293014-8c9151a4-f5ca-4765-baef-55212fa514a3.svg"/>
+
+```
+StandardTextField(
+  state: .constant(.error)
+)
+```
+
+### Disabled
+
+The disabled state disable user input and hide input text.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194293242-61ef667b-788e-4732-9ae3-3b0f7857949f.svg"/>
+
+```
+StandardTextField(
+  state: .constant(.disabled)
+)
+```
+
+## Configure right view
+
+You have the option to set any view on right side text field. For example, you can set info button with icon in right view for describe text field.
+
+<img width = "400" height = "300" src="https://user-images.githubusercontent.com/8963238/194291896-fd4e8316-1f29-4977-a5e5-8b03ce39bcba.svg"/>
+
+```
+StandardTextField(
+  trailingView: {
+     Image("")
+  }
 )
 ```
 
