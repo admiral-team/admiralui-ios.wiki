@@ -20,7 +20,7 @@ Used to toggle the on/off state of a single setting. When a person manipulates t
 
 <img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194072005-6b340967-e125-467e-a312-cbb88f1a9c60.gif"/>
 
-# Configure a Primary Button
+# Configure a Custom Switch
 Configuration a Custom switch the similar UISwitch.
 
 ```
