@@ -12,10 +12,6 @@ The label that marks and catalogs information to facilitate the search process.
 open class TagControl<T: UIView, V: UIView>: UIControl, AnyAppThemable, AccessibilitySupport
 ```
 
-# Live example 
-
-<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194041037-77c5cb24-3dac-4ca0-81c4-a655d2bba1e8.gif"/>
-
 # Overview
 
 **Tag** - a label that marks and catalogs information to facilitate the search process. 
@@ -23,6 +19,10 @@ open class TagControl<T: UIView, V: UIView>: UIControl, AnyAppThemable, Accessib
 They can be either active (clickable) or inactive. In the library, the component is presented in five types: Primary, Additional, Success, Attention and Error, in two states of each: default and disabled. Any of them can be used to display statuses and states, as needed.
 
 Additionally, it is possible to change the composition of attributes through Variants. The width of the component depends on the content.
+
+# Live example 
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194041037-77c5cb24-3dac-4ca0-81c4-a655d2bba1e8.gif"/>
 
 **Chips** -  the view that represents a list of selected filters, options, or any items from the list.
 
