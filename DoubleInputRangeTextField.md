@@ -12,6 +12,9 @@ A control for selecting range of values from two values.
 public class DoubleInputRangeTextField: UIView, AnyAppThemable, AccessibilitySupport
 ```
 
+# Live example
+
+<img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194043215-bc7c78af-badd-4c3e-bf00-14c3d429caa6.gif"/> 
 
 # Overview
 
@@ -20,10 +23,6 @@ DoubleRangeTextField allows you to select a value from the indicated range by sw
 Any text value (rubles, dollars, days, years, etc.) can be added to the range. In this case, the value is substituted only in the input field. 
 
 The Input Range element can be used independently of the input field. Change the position of the slider: In the layers, select Change kerning, then in the text options change the Letter Spacing (Kerning) parameter
-
-# Live example
-
-<img width = "420" height = "720" src="https://user-images.githubusercontent.com/100690555/194043215-bc7c78af-badd-4c3e-bf00-14c3d429caa6.gif"/> 
 
 # Configure a `DoubleInputRangeTextField`
 Configure DoubleInputRangeTextField with minimum and maximum values, lower and upper value, text on right from value
