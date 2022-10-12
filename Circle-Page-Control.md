@@ -12,13 +12,13 @@ Circle Page Control - An element with a button and a circular indicator that sho
 public class CirclePageControl: UIView, AnyAppThemable
 ```
 
-# Live example 
-
-<img width = "400" height = "650" src="https://user-images.githubusercontent.com/100690555/194084755-75d3fe48-6403-4eea-a3cb-8b856a93f066.gif"/>
-
 # Overview
 
 Circle PageControl may be needed to navigate to the next page of the view, for example by Onbording. Depending on the number of travelers, the circular indicator will be filled with color.
+
+# Live example 
+
+<img width = "400" height = "650" src="https://user-images.githubusercontent.com/100690555/194084755-75d3fe48-6403-4eea-a3cb-8b856a93f066.gif"/>
 
 # Configure a `CirclePageControl`
 Configuration a Circle PageControl with duration animation filling circular indicator
