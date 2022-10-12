@@ -12,14 +12,13 @@ A control that displays one or more buttons vertically or horizontally edge of y
 open class Toolbar: UIView, AnyAppThemable
 ```
 
-# Live example
-
-<img width = "400" height = "150" src="https://user-images.githubusercontent.com/100690555/194033156-429581c6-3b1e-486b-bfe3-b5bfcad57fa4.gif"/>
-
-
 # Overview
 
 The control panel displays one to four control items at the bottom of the screen. Each control point is represented by an icon and a text label. Touching one of the control icons takes the user to the control center associated with that icon.
+
+# Live example
+
+<img width = "400" height = "150" src="https://user-images.githubusercontent.com/100690555/194033156-429581c6-3b1e-486b-bfe3-b5bfcad57fa4.gif"/>
 
 # Configure a `ToolBar`
 Configure vertical ToolBar width four toolbar items and first selected item
