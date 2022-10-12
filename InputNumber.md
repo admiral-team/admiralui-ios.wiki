@@ -12,14 +12,12 @@ A control that displays an editable text area with incrementing or decrementing 
 public class InputNumber: UIControl, AnyAppThemable, AccessibilitySupport
 ```
 
-
-# Live example
-
-<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194042275-45e552cd-429c-4b2d-a371-3c25d6ef1d5f.gif"/>
-
 # Overview
 
 An input field with the ability to enter numerical values ​​by pressing with a given step.
+# Live example
+
+<img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194042275-45e552cd-429c-4b2d-a371-3c25d6ef1d5f.gif"/>
 
 # Live example
 
