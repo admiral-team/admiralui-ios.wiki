@@ -1,22 +1,26 @@
-## Class 
+# Design 
 
 The label that marks and catalogs information to facilitate the search process.
 
 <img width = "260" height = "150" src="https://user-images.githubusercontent.com/100690555/190428601-3ad4fbc8-2241-4cb2-bd9d-144e6cf17615.svg"/>
 
-***
 
 # Declaration
 
 ```
-open class TagControl<T: UIView, V: UIView>: UIControl, AnyAppThemable, AccessibilitySupport
+open class Chip @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = com.google.android.material.R.attr.chipStyle
+) : Chip(ContextThemeWrapper(context, R.style.AdmiralThemeOverlay_Chip), attrs, defStyleAttr),
+    ThemeObserver
 ```
 
 # Overview
 
-**Tag** - a label that marks and catalogs information to facilitate the search process. 
+**Chip** - a label that marks and catalogs information to facilitate the search process. 
 
-They can be either active (clickable) or inactive. In the library, the component is presented in five types: Primary, Additional, Success, Attention and Error, in two states of each: default and disabled. Any of them can be used to display statuses and states, as needed.
+They can be either active (clickable) or inactive.
 
 Additionally, it is possible to change the composition of attributes through Variants. The width of the component depends on the content.
 
@@ -24,37 +28,54 @@ Additionally, it is possible to change the composition of attributes through Var
 
 <img width = "420" height = "700" src="https://user-images.githubusercontent.com/100690555/194041037-77c5cb24-3dac-4ca0-81c4-a655d2bba1e8.gif"/>
 
-**Chips** -  the view that represents a list of selected filters, options, or any items from the list.
-
-**Chips** and **Tag** can be created by `TagControl`.
-
-# Configure a tag
-
-```
-let imageView = UIImageView(frame: CGRect(origin: .zero, size: 24))
-imageView.image = image
-let view = TagControl()
-view.style = .success
-view.setTitle("Title")
-view.leadingView = imageView
-```
+**ChipGroup** -  the view that represents a list of selected filters, options, or any items from the list.
 
 # Configure a chip
 
 ```
-let imageView = UIImageView(frame: CGRect(origin: .zero, size: 24))
-imageView.image = image
+<com.admiral.uikit.components.chip.ChipGroup
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
 
-let button = UIButton(frame: CGRect(origin: .zero, size: 24))
-button.setImage(buttonImage, for: .normal)
-let view = TagControl()
-view.style = .error
-view.setTitle("title")
-view.leadingView = imageView
-view.trailingView = button
+    <com.admiral.uikit.components.chip.Chip
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralText="Chip"
+        app:chipIcon="@drawable/admiral_ic_car_solid"
+        app:closeIconEnabled="true" />
+
+    <com.admiral.uikit.components.chip.Chip
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralText="Chip"
+        app:closeIconEnabled="true" />
+
+    <com.admiral.uikit.components.chip.Chip
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralText="@string/tags_chips_icons"
+        app:chipIcon="@drawable/admiral_ic_car_solid" />
+
+    <com.admiral.uikit.components.chip.Chip
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:chipIcon="@drawable/admiral_ic_car_solid" />
+
+    <com.admiral.uikit.components.tag.Tag
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralText="@string/tags_chips_emoji" />
+
+    <com.admiral.uikit.components.tag.Tag
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:admiralText="@string/tags_chips_flag"
+        app:chipIcon="@drawable/test_ic_france" />
+
+</com.admiral.uikit.components.chip.ChipGroup>
 ```
 
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).
