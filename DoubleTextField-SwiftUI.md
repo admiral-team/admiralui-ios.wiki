@@ -32,7 +32,7 @@ Complex element contains two textfield which inheritance class TextField. Also y
     android:layout_height="wrap_content"
     app:admiralLeftIcon="@drawable/admiral_ic_edit_outline"
     app:admiralLeftTextOptional="@string/text_fields_optional_label"
-    `app:admiralRatio="equal"`
+    app:admiralRatio="equal"
     app:admiralRightIcon="@drawable/admiral_ic_edit_outline"
     app:admiralRightTextOptional="label"
     app:admiralTextAdditional="Additional text" />
@@ -46,7 +46,7 @@ Complex element contains two textfield which inheritance class TextField. Also y
     android:layout_height="wrap_content"
     app:admiralLeftIcon="@drawable/admiral_ic_edit_outline"
     app:admiralLeftTextOptional="@string/text_fields_optional_label"
-    `app:admiralRatio="bigLeft"`
+    app:admiralRatio="bigLeft"
     app:admiralRightIcon="@drawable/admiral_ic_edit_outline"
     app:admiralRightTextOptional="label"
     app:admiralTextAdditional="Additional text" />
