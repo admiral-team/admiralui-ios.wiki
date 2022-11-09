@@ -1,15 +1,18 @@
-## Struct 
+# Design 
 
 An object that displays two editable text fields
 
 <img width = "300" height = "250" src="https://user-images.githubusercontent.com/100690555/190215350-2fca3652-cc4f-4ed8-badf-c274ebc47229.svg" /> 
 
-***
 
 # Declaration
 
 ```
-public struct DoubleTextField<T1, T2>: View where T1: TextFieldInput, T2: TextFieldInput
+class DoubleTextField @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : ConstraintLayout(context, attrs, defStyleAttr), ThemeObserver
 ```
 
 # Overview
@@ -24,32 +27,32 @@ Complex element contains two textfield which inheritance class TextField. Also y
 # Configure a `DoubleTextField` with 50/50 dimension
 
 ```
-@State private var state: TextInputState = .normal
-DoubleTextField(
-  firstTextField: StandardTextField($firstText, placeholder: "Placeholder", name: "Optional Label", state: $state),
-  secondTextField: StandardTextField($secondText, placeholder: "Placeholder", name: "Optional Label", state: $state),
-  alignment: .ratio(ration: 0.5),
-  info: "Info",
-  infoNumberOfLines: 1,
-  state: $state
-)
+<com.admiral.uikit.components.textfield.DoubleTextField
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:admiralLeftIcon="@drawable/admiral_ic_edit_outline"
+    app:admiralLeftTextOptional="@string/text_fields_optional_label"
+    `app:admiralRatio="equal"`
+    app:admiralRightIcon="@drawable/admiral_ic_edit_outline"
+    app:admiralRightTextOptional="label"
+    app:admiralTextAdditional="Additional text" />
 ```
 
 # Configure a `DoubleTextField` with 70/30 dimension 
 
 ```
-@State private var state: TextInputState = .error
-DoubleTextField(
-     firstTextField: StandardTextField($text, placeholder: "P1", name: "Optional Label", state: .constant(.normal)),
-     secondTextField: StandardTextField($textSecond, placeholder: "P2", name: "Optional Label", state: .constant(.normal)),
-     alignment: .ratio(ration: 0.7),
-     info: "Info",
-     infoNumberOfLines: 1,
-     state: .constant(.normal)
-)
+<com.admiral.uikit.components.textfield.DoubleTextField
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:admiralLeftIcon="@drawable/admiral_ic_edit_outline"
+    app:admiralLeftTextOptional="@string/text_fields_optional_label"
+    `app:admiralRatio="bigLeft"`
+    app:admiralRightIcon="@drawable/admiral_ic_edit_outline"
+    app:admiralRightTextOptional="label"
+    app:admiralTextAdditional="Additional text" />
 ```
 
-## Contribution
+# Contribution
 
 You can help us to find bugs or ask us to add features.
 - To start `issue` please use ready-made [templates](https://github.com/admiral-team/admiralui-ios/issues/new/choose).
