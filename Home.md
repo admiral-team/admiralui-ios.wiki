@@ -9,5 +9,8 @@
 - [Resources](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIResources) - The list of custom `Fonts`, `Assets`
  
 
+### Links:
+- [Components overview](https://github.com/admiral-team/admiralui-ios/blob/develop/Documentation/info/documentation.pdf)
+
 ### Development
 - [Contribution](https://github.com/admiral-team/admiralui-ios/wiki/Contribution)
