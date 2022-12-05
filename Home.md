@@ -10,7 +10,7 @@
  
 
 ### Links:
-- [Components overview](https://github.com/admiral-team/admiralui-ios/blob/develop/Documentation/info/documentation.pdf)
+- [Components status and overview](https://github.com/admiral-team/admiralui-ios/blob/develop/Documentation/info/documentation.pdf)
 
 ### Development
 - [Contribution](https://github.com/admiral-team/admiralui-ios/wiki/Contribution)
