@@ -508,6 +508,7 @@ All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`. Y
 <details>
 <summary>Example</summary>
   
+  **1. Create an instance of ColorPalette and FontPalette:**
   ```swift
   final class CustomColorPalette: ColorPalette {
 
@@ -553,6 +554,8 @@ By default `AdmiralTheme` support four system app themes:
 
 But you can create your own theme or expand an existing theme. Use the inheritance mechanism to expand the functionality `AppTheme`.
 
+
+  **2. Create an instance of AppTheme with created CustomColorPalette and FontPalette:**
   ```swift
 
   final class CustomAppTheme: AppTheme {
@@ -573,8 +576,7 @@ But you can create your own theme or expand an existing theme. Use the inheritan
   }
   ```
 
-Then add created custom AppTheme to your View:
-
+  **3. Add created custom AppTheme to your View::**
   ```swift
   struct ContentView: View {
 
