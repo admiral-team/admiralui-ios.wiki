@@ -499,15 +499,48 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 
 </details>
 
-## Creating and extending `AppTheme`:
-
+## Creating and extending `AppTheme`
+<details>
+<summary>SwiftUI</summary>
 `AppTheme` - the container that has list of colors and fonts. 
 
 All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`. You can expand both by using mechanism of inheritance.
   
   ```swift
-  class CustomColorPalette: ColorPalette {}
-  class CustomFontPalette: FontPalette {}  
+  final class CustomColorPalette: ColorPalette {
+
+    let customColor: AColor
+
+    init(customColor: AColor) {
+        super.init(
+            disabledAlpha: 0.5,
+            backgroundAccent: AColor(hexString: "#FFFFFF"),
+            backgroundAccentDark: AColor(color: .red),
+            ...
+        )
+        self.customColor = customColor
+    }
+  }
+
+  final class CustomColorPalette: FontPalette {
+
+     let customFont: AFont
+
+     init() {
+        super.init(
+            body1: AFont,
+            body2: AFont,
+            ...
+        )
+        self.customFont = .init(
+            name: "SFProText-Medium",
+            family: "SF Pro Text",
+            size: 14,
+            weight: 12,
+            letterSpacing: 4,
+            textStyle: .body
+        )
+    }
   ```
 
 By default `AdmiralTheme` support four system app themes:
@@ -519,8 +552,52 @@ By default `AdmiralTheme` support four system app themes:
 But you can create your own theme or expand an existing theme. Use the inheritance mechanism to expand the functionality `AppTheme`.
 
   ```swift
-  class CustomAppTheme: AppTheme {}
+
+  final class CustomAppTheme: AppTheme {
+
+    override init(
+        id: AppTheme.ThemeIdentifier,
+        displayName: String? = nil,
+        colors: ColorPalette,
+        fonts: FontPalette
+    ) {
+        super.init(id: id, colors: colors, fonts: fonts)
+    }
+
+    required init(from decoder: Decoder) throws {
+        fatalError("init(from:) has not been implemented")
+    }
+
+  }
   ```
+
+Then add created custom AppTheme to your View:
+
+  ```swift
+  struct ContentView: View {
+
+    @ObservedObject private var schemeProvider = SchemeProvider(
+        scheme: CustomScheme(
+            theme: CustomAppTheme(
+                id: "CustomAppTheme",
+                colors: CustomColorPalette(),
+                fonts: CustomFontPalette()
+            )
+        )
+    )
+
+    var body: some View {
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundColor(schemeProvider.scheme.bgColor.swiftUIColor)
+            Text("Hello, world!")
+        }
+        .padding()
+    }
+  }
+  ```
+</details>
 
 ## Saving themes:
 
