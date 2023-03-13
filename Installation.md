@@ -18,10 +18,10 @@ dependencies: [
 ```  
 
 #### Choice Frameworks:
-If you need UI components for UIKit, you must add library **AdmrialUIKit**.
-If you need UI components for SwiftUI, you must add library ** AdmiralSwiftUI**.
-If you need resource such as images, you must add library ** AdmiralUIResources**.
-If you need use color themes and service for dynamic change, you must add library ** AdmiralTheme**.
+* If you need UI components for UIKit, you must add library **AdmrialUIKit**.
+* If you need UI components for SwiftUI, you must add library ** AdmiralSwiftUI**.
+* If you need resource such as images, you must add library ** AdmiralUIResources**.
+* If you need use color themes and service for dynamic change, you must add library ** AdmiralTheme**.
 <img width="627" alt="Снимок экрана 2023-03-13 в 10 06 06" src="https://user-images.githubusercontent.com/8963238/224631668-444afd7f-6720-4741-8cdb-ec9d087d3230.png">
 
 
