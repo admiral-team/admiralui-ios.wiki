@@ -501,9 +501,13 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
 
 ## Creating and extending `AppTheme`
 
-`AppTheme` - the container that has list of colors and fonts. 
+`AppTheme` - the container that has list of colors and fonts.
 
 All colors allocated in `ColorPalette` object, all fonts are in `FontPallete`. You can expand both by using mechanism of inheritance.
+
+If you want to create your own `AppTheme` you should create `ColorPalette`, `FontPallete` and pass it in the initializer of custom `AppTheme`.
+
+Lets look at example:
 
 <details>
 <summary>Example</summary>
@@ -605,7 +609,7 @@ But you can create your own theme or expand an existing theme. Use the inheritan
 
 ## Saving themes:
 
-`AppTheme` support `Codable` protocol, it means that you can store it as you wish.
+`AppTheme` support `Codable` protocol, it means that you can store it as you wish(UserDefaults, CoreData and etc).
 
 If you do not want to implement your theme save mechanism, then you can use [AppThemeUserDefaultsStorage](https://github.com/admiral-team/admiralui-ios/blob/develop/Source/AdmiralTheme/Classes/CoreFoundation/ThemeStorage/AppThemeStorage.swift) that allow you to save, remove and select themes.
 
