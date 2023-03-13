@@ -8,6 +8,8 @@ You can install `AdmiralUI` by following package managers:
 ```
 File -> Swift Packages -> Add Package Dependency
 ```
+<img width="447" alt="Снимок экрана 2023-03-10 в 12 07 43" src="https://user-images.githubusercontent.com/100690555/224619940-e2304e55-b45d-4a9f-89b4-f4781e5bc1b6.png">
+
 #### Package.swift:
 ```
 dependencies: [
