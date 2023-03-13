@@ -277,9 +277,18 @@ In turn `SchemeProvider` - the object whose task is to store the `CustomSwitchSc
 Imagine the situation where you dont want to use the defaults settings(colors or fonts) of component like `CustomSwitch`. 
 
 In this tutorial we explain how to set custom visual settings of the component.
+
 <details>
   <summary>SwiftUI</summary>
+
+
+  There is two ways to do that:
+
+   - Using `SchemeProvider`
+   - Using `ManualSchemeProvider`
   
+  Lets look at example with `SchemeProvider`:
+
   **1. Initialize the `CustomSwitchScheme` with needed colors and font:**
 
   ```swift
@@ -380,11 +389,116 @@ This mechanism works because `AppThemeSchemeProvider` looks at theme change in `
         }
     }
   }
-
   ```
 
  ### Live example:
  <img src="https://user-images.githubusercontent.com/100690555/191956657-d64a6521-598b-4149-9052-46bf97ff9785.gif" width = "400" height = "650" align="middle">
+
+**3. Add `SchemeProvider` to the initializer of `CustomSwitch`:**
+
+
+  ```swift
+   @ObservedObject private var schemeProvider: SchemeProvider<CustomSwitchScheme>  
+ 
+   init() {
+        var scheme = CustomSwitchScheme(theme: .default)
+        scheme.font = AFont(
+           name: "SFProDisplay-Medium",
+           family: "SF Pro Display",
+           size: 22.0,
+           weight: 500,
+           letterSpacing: 0.0,
+           textStyle: .title3
+        )
+        scheme.tintColor = AColor(color: .red)
+        scheme.textColor = AColor(color: .black)
+        schemeProvider = SchemeProvider<CustomSwitchScheme>(scheme: scheme)
+  }
+  ```
+
+The second way is to set custom parameters of scheme is using `ManualSchemeProvider`:
+
+**1. Initialize `ManualSchemeProvider`:**
+
+  ```swift
+    @ObservedObject private var manualSchemeProvider = ManualSchemeProvider(
+        scheme: CustomSwitchScheme(theme: .default)
+    )
+  ```
+
+**2. Add `CustomSwitch` component to the body with created `ManualSchemeProvider`:**
+
+  ```swift
+    var body: some View {
+        VStack {
+            CustomSwitch(
+                isOn: $toggle,
+                schemeProvider: manualSchemeProvider
+            )
+        }
+        .padding()
+    }
+  ```
+
+**3. Update manualScheme provider when toggle changes:**
+
+  ```swift
+    var body: some View {
+        VStack {
+            CustomSwitch(
+                isOn: $toggle,
+                schemeProvider: manualSchemeProvider
+            ).onChange(of: toggle) { _ in
+                updateSwitcher()
+            }
+        }
+        .padding()
+    }
+
+    private func updateSwitcher() {
+        var switcherScheme = CustomSwitchScheme(theme: .default)
+        switcherScheme.tintColor = AColor(color: .green)
+        manualSchemeProvider.update(scheme: switcherScheme)
+    }
+  ```
+
+**4. Final code:**
+  ```swift
+  import SwiftUI
+  import AdmiralTheme
+  import AdmiralSwiftUI
+
+  struct ContentView: View {
+
+    @ObservedObject private var manualSchemeProvider = ManualSchemeProvider(
+        scheme: CustomSwitchScheme(theme: .default)
+    )
+
+    @State private var toggle = false
+
+    var body: some View {
+        VStack {
+            CustomSwitch(
+                isOn: $toggle,
+                schemeProvider: manualSchemeProvider
+            ).onChange(of: toggle) { _ in
+                updateSwitcher()
+            }
+        }
+        .padding()
+    }
+
+    private func updateSwitcher() {
+        var switcherScheme = CustomSwitchScheme(theme: .default)
+        switcherScheme.tintColor = AColor(color: .green)
+        manualSchemeProvider.update(scheme: switcherScheme)
+    }
+  }
+  ```
+
+ ### Live example:
+ <img src="https://user-images.githubusercontent.com/100690555/224618417-6d28a10b-b70d-4c44-866b-42531e289587.gif" width = "400" height = "750" align="middle">
+
 
 </details>
 <details>
