@@ -56,11 +56,13 @@ pod install
 
 ### Nexus 
 
-#### 1. Add file `.netrc` to the home directory
+#### 1. Add file `.netrc` to the home directory to store your credentials for private repository in Nexus.
 
 #### 2. Add url, username and password to the `.netrc` and save:
 
 <img width="680" alt="Снимок экрана 2023-03-17 в 18 11 58" src="https://user-images.githubusercontent.com/100690555/225945133-4410ede2-e6e1-4f72-b4c4-0f3cd6c07ed9.png">
+
+You should ask the admin for a Nexus link.
 
 #### 3. Create package and add it to the project:
 
