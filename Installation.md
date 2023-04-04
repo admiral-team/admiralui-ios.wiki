@@ -143,3 +143,32 @@ The `checksum` of the `binaryTarget` can be found in package info <strong>sha256
 
 #### 5. Build the project and run.
 
+### Connect SPM with binaryTarget 
+
+1. Start by creating a new Swift Package Manager project or open an existing one.
+2. In the Package.swift file, add the binaryTarget declaration for each binary framework that you want to include in your project. In the example code provided, there are five binary targets defined: AdmiralSwiftUI, AdmiralTheme, AdmiralUIResources, AdmiralUIKit, and AdmiralCore.
+3. Each binaryTarget declaration should include the following parameters:
+* name: The name of the binary target.
+* url: The URL where the binary framework can be downloaded.
+* checksum: The SHA-256 checksum of the downloaded binary.
+You can find the required checksum in the file 
+https://github.com/admiral-team/admiralui-ios/blob/main/checksum.json
+
+4. After adding the binaryTarget declarations, specify the targets that will use the binary targets. In the example code provided, the Admiral target depends on four other targets, including the five binary targets defined earlier.
+5. Save your changes to the Package.swift file.
+6. Open your Xcode project and select the project file in the project navigator.
+7. In the main pane, select the project or target that you want to add the binary targets to.
+8. In the "General" tab, scroll down to the "Frameworks, Libraries, and Embedded Content" section.
+9. Click the "+" button to add a new framework or library.
+10. Select "Add Other" from the drop-down menu.
+11. Click the "Add Files" button.
+12. Navigate to the directory where your binary frameworks are located.
+13. Select the binary framework that you want to add and click "Open".
+
+<img width="981" alt="Снимок экрана 2023-04-04 в 10 05 20" src="https://user-images.githubusercontent.com/8963238/229714284-b44516f5-8652-4e93-8032-bec3da12fbd6.png">
+
+So you can see an example:
+https://github.com/admiral-team/admiralui-ios/tree/main/Examples/AdmiralSPMRecource
+
+Finally, build and run your project to make sure everything is working correctly.
+That's it! You have successfully connected SPM with binaryTarget in your project.
