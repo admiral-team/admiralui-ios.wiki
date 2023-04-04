@@ -151,6 +151,7 @@ The `checksum` of the `binaryTarget` can be found in package info <strong>sha256
 * name: The name of the binary target.
 * url: The URL where the binary framework can be downloaded.
 * checksum: The SHA-256 checksum of the downloaded binary.
+
 You can find the required checksum in the file 
 https://github.com/admiral-team/admiralui-ios/blob/main/checksum.json
 
