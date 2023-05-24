@@ -12,6 +12,15 @@ iOS Symbols are categorized into different groups based on their usage, such as 
 
 Developers can leverage Symbols in their iOS applications by using system-provided APIs to incorporate these graphical elements into their user interfaces. This allows them to create visually appealing and intuitive interfaces while adhering to the design guidelines and aesthetics of the iOS platform.
 
+# Setup
+
+To use the AdmiralSymbols library in your iOS project, you need to add the appropriate import statement at the beginning of your Swift file. Here's the import statement you should include:
+```
+import AdmiralSymbols
+```
+
+Ensure that you have properly installed and integrated the AdmiralSymbols library into your project before adding the import statement. Additionally, make sure to import AdmiralSymbols in any Swift file where you intend to use the library's symbols or functionality.
+
 # Example
 
 In this example, the AdmiralSymbols library is being used to access a specific symbol called "info" from the "Service" category and "Outline" style. The symbol is then converted into a Swift UIImage using the .swiftUIImage property.
