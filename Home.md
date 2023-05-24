@@ -7,6 +7,7 @@
 - [UIKit](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIKit) - The list of `UIKit` ui components
 - [Themization](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralTheme) - The dynamic change of app theming
 - [Resources](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIResources) - The list of custom `Fonts`, `Assets`
+- [AdmiralSymbols](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSymbols) - The collection of symbols organized into different categories
  
 
 ### Links:
