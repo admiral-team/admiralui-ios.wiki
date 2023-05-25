@@ -8,7 +8,7 @@
 - [Themization](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralTheme) - The dynamic change of app theming
 - [Resources](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralUIResources) - The list of custom `Fonts`, `Assets`
 - [AdmiralSymbols](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSymbols) - The collection of symbols organized into different categories
- 
+- [AdmiralImages](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralImages) - The collection of images organized into different categories
 
 ### Links:
 - [Components status and overview](https://github.com/admiral-team/admiralui-ios/blob/develop/Documentation/info/documentation.pdf)
