@@ -20,7 +20,8 @@ dependencies: [
 #### Choice Frameworks:
 * If you need UI components for UIKit, you must add library **AdmrialUIKit**.
 * If you need UI components for SwiftUI, you must add library **AdmiralSwiftUI**.
-* If you need resource such as images, you must add library **AdmiralUIResources**.
+* If you need resource such as symbols, you must add library **AdmiralSymbols**.
+* If you need resource such as images, you must add library **AdmiralImages**.
 * If you need use color themes and service for dynamic change, you must add library **AdmiralTheme**.
 <img width="627" alt="Снимок экрана 2023-03-13 в 10 06 06" src="https://user-images.githubusercontent.com/8963238/224631668-444afd7f-6720-4741-8cdb-ec9d087d3230.png">
 
@@ -30,20 +31,23 @@ dependencies: [
 * UIKit:
 ```
 pod 'AdmiralTheme', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
-pod 'AdmiralUIResources', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
+pod 'AdmiralImages', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
+pod 'AdmiralSymbols', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 pod 'AdmiralUIKit', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 pod 'AdmiralCore', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 ```
 * SwiftUI:
 ```
 pod 'AdmiralTheme', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
-pod 'AdmiralUIResources', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
+pod 'AdmiralImages', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
+pod 'AdmiralSymbols', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 pod 'AdmiralSwiftUI', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 ```
 * SwiftUI and UIKit:
 ```
 pod 'AdmiralTheme', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
-pod 'AdmiralUIResources', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
+pod 'AdmiralImages', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
+pod 'AdmiralSymbols', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 pod 'AdmiralSwiftUI', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 pod 'AdmiralUIKit', :git => 'https://github.com/admiral-team/admiralui-ios.git', :branch => 'main'
 ```
@@ -91,14 +95,14 @@ Don't forget to add created package to the `FrameWorks, Libraries and Embedded C
     checksum: "the sha256 hash"
   )
 
-  let admiralCore: Target = .binaryTarget(
-    name: "AdmiralCore",
+  let admiralSymbols: Target = .binaryTarget(
+    name: "AdmiralSymbols",
     url: "the url path of the zip archive",
     checksum: "the sha256 hash"
   )
 
-  let admiralUIRessources: Target = .binaryTarget(
-    name: "AdmiralUIResources",
+  let admiralUIImages: Target = .binaryTarget(
+    name: "AdmiralImages",
     url: "the url path of the zip archive",
     checksum: "the sha256 hash"
   )
@@ -113,7 +117,8 @@ Don't forget to add created package to the `FrameWorks, Libraries and Embedded C
             name: "Admiral",
             targets: [
                 "Admiral",
-                "AdmiralUIResources",
+                "AdmiralSymbols",
+                "AdmiralImages",
                 "AdmiralTheme",
                 "AdmiralSwiftUI"
             ]
@@ -127,7 +132,8 @@ Don't forget to add created package to the `FrameWorks, Libraries and Embedded C
         ),
         admiralSwiftUI,
         admiralTheme,
-        admiralUIRessources
+        admiralSymbols,
+        admiralUIImages
     ]
   )
 ```
