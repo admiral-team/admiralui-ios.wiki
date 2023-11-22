@@ -1,7 +1,6 @@
 ### Get Started:
 - [Installation](https://github.com/admiral-team/admiralui-ios/wiki/Installation)
 - [Start using](https://github.com/admiral-team/admiralui-ios/wiki/Start%20using)
-- [Design system guide](https://github.com/admiral-team/admiralui-ios/blob/develop/Documentation/info/documentation.pdf)
 
 ### Components:
 - [SwiftUI](https://github.com/admiral-team/admiralui-ios/wiki/AdmiralSwiftUI) - The list of `SwiftUI` ui components 
